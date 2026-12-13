@@ -1,0 +1,103 @@
+
+/* Highlighted vocabulary */
+
+.sv-word {
+    color: #ddba59;
+    font-weight: 700;
+    cursor: pointer;
+    border-bottom: 1px dashed #f5e279;
+    transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.sv-word:hover,
+.sv-word:focus-visible {
+    color: #ffffff;
+    text-shadow: 0 0 10px #ffe675;
+    outline: none;
+}
+
+/* Vocabulary popup */
+
+.sv-popup {
+    position: fixed;
+    z-index: 9999;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%);
+    width: min(390px, calc(100% - 28px));
+    padding: 24px;
+    border: 1px solid rgba(255, 238, 165, 0.4);
+    border-radius: 20px;
+    background: rgba(18, 15, 35, 0.96);
+    color: #ffffff;
+    box-shadow: 0 0 30px rgba(220, 210, 75, 0.25);
+    backdrop-filter: blur(16px);
+    animation: svAppear 0.2s ease;
+}
+
+.sv-popup[hidden] {
+    display: none;
+}
+
+.sv-word-title {
+    color: #ffe7a5;
+    font-size: 25px;
+    margin: 0 0 15px;
+}
+
+.sv-popup p {
+    line-height: 1.8;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.sv-meaning {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.sv-pronunciation {
+    color: #f5ce70;
+}
+
+.sv-example {
+    color: #b8eaff;
+}
+
+.sv-translation {
+    color: #d0c6e7;
+}
+
+.sv-close {
+    position: absolute;
+    top: 10px;
+    right: 13px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+@keyframes svAppear {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+@media (max-width: 600px) {
+    .sv-popup {
+        bottom: 12px;
+        padding: 20px;
+    }
+
+    .sv-word-title {
+        font-size: 22px;
+    }
+}

@@ -7,44 +7,311 @@
     
 </head>
 <title>LingoVerse</title>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-<body>
-    <nav class="navbar navbar-expand-lg bg-darkblue border-bottom border-body" data-bs-theme="dark">
-  <div class="container-fluid">
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <a style="font-size:26px;font-weight:bold; " class="navbar-brand" href="#">LingoVerse</a>
-    <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Link</a>
-        </li>
-      </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit" style="color: #0dcaf0;">Search</button>
-    
 
-      </form>
-    </div>
-  </div>
-</nav>
- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LingoVerse</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --cyan: #54e6f2;
+      --blue: #638bff;
+      --glass: rgba(255,255,255,.075);
+      --glass-border: rgba(255,255,255,.16);
+      --text: #f5f8ff;
+      --muted: #aab8d2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 10% 10%, #243e75 0%, transparent 42%),
+        radial-gradient(ellipse at 90% 80%, #173d61 0%, transparent 40%),
+        linear-gradient(135deg, #080f21, #101c38 55%, #091326);
+      background-attachment: fixed;
+    }
+
+    /* Background light effects */
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: .25;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    body::before {
+      background: #35dce9;
+      top: 100px;
+      left: -100px;
+    }
+
+    body::after {
+      background: #6565ff;
+      bottom: 0;
+      right: -100px;
+    }
+
+    /* Navbar */
+
+    .navbar-wrapper {
+      position: sticky;
+      top: 15px;
+      z-index: 1000;
+      padding: 15px 20px;
+    }
+
+    .glass-navbar {
+      max-width: 1250px;
+      margin: auto;
+      padding: 12px 20px;
+      border: 1px solid var(--glass-border);
+      border-radius: 22px;
+      background: rgba(255,255,255,.075);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      box-shadow:
+        0 12px 40px rgba(0,0,0,.2),
+        inset 0 1px 0 rgba(255,255,255,.1);
+    }
+
+    /* Logo */
+
+    .navbar-brand {
+      color: white !important;
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -1.2px;
+      white-space: nowrap;
+    }
+
+    .logo-highlight {
+      background: linear-gradient(90deg, #54e6f2, #7d9dff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Navigation links */
+
+    .navbar-nav {
+      gap: 7px;
+      align-items: center;
+    }
+
+    .navbar-nav .nav-link {
+      color: #c1cce1 !important;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 15px !important;
+      border-radius: 12px;
+      transition: all .3s ease;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: var(--cyan) !important;
+      background: rgba(84,230,242,.09);
+    }
+
+    /* Custom hamburger */
+
+    .navbar-toggler {
+      width: 43px;
+      height: 43px;
+      border: 1px solid var(--glass-border);
+      border-radius: 13px;
+      background: rgba(255,255,255,.08);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      box-shadow: none !important;
+    }
+
+    .navbar-toggler span {
+      width: 19px;
+      height: 2px;
+      border-radius: 5px;
+      background: white;
+      transition: .3s;
+    }
+
+    /* Main mobile menu */
+
+    @media (max-width: 991.98px) {
+
+      .navbar-wrapper {
+        padding: 10px 12px;
+        top: 8px;
+      }
+
+      .glass-navbar {
+        padding: 11px 14px;
+        border-radius: 19px;
+      }
+
+      .navbar-brand {
+        font-size: 22px;
+      }
+
+      .navbar-collapse {
+        margin-top: 15px;
+        padding: 15px;
+        border-radius: 17px;
+        border: 1px solid var(--glass-border);
+        background: rgba(12,25,49,.88);
+        backdrop-filter: blur(25px);
+        -webkit-backdrop-filter: blur(25px);
+        box-shadow: 0 15px 35px rgba(0,0,0,.22);
+      }
+
+      .navbar-nav {
+        align-items: stretch;
+        gap: 5px;
+      }
+
+      .navbar-nav .nav-link {
+        padding: 13px 15px !important;
+        font-size: 14px;
+        border: 1px solid transparent;
+      }
+
+      .navbar-nav .nav-link:hover,
+      .navbar-nav .nav-link.active {
+        background: rgba(84,230,242,.10);
+        border-color: rgba(84,230,242,.12);
+      }
+
+    }
+
+    /* Small mobile */
+
+    @media (max-width: 380px) {
+      .navbar-wrapper {
+        padding-left: 9px;
+        padding-right: 9px;
+      }
+
+      .glass-navbar {
+        padding: 10px 11px;
+      }
+
+      .navbar-brand {
+        font-size: 20px;
+      }
+    }
+
+    /* Tablet and desktop */
+
+    @media (min-width: 992px) and (max-width: 1100px) {
+      .navbar-brand {
+        font-size: 22px;
+  
+      }
+
+      .navbar-nav .nav-link {
+        padding: 10px 10px !important;
+        
+      }
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar-wrapper">
+
+    <nav class="navbar navbar-expand-lg glass-navbar">
+
+      <!-- Logo -->
+
+      <a class="navbar-brand" href="#">
+        Lingo<span class="logo-highlight">Verse</span>
+      </a>
+
+      <!-- Mobile Toggle -->
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+      </button>
+
+      <!-- Navigation -->
+       
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+
+        <ul class="navbar-nav mx-auto">
+
+          <li class="nav-item" >
+            <a class="nav-link active" href="#">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#AI mode">AI mode</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#Your progress">Your progress</a>
+          </li>
+
+
+        </ul>
+
+
+    </nav>
+
+  </header>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
     <div>
 
         <br>
         <br>
-        <h1 class="title" style="text-align: center; color: #0dcaf0; font-size:clamp(2rem,6vw,4rem);">
-             ~LET'S GET STARTED~
+        <h1 class="title" style="text-align: center; color: #0dcaf0; font-size:clamp(2rem,6vw,4rem);font-family:crosel;">
+             ~lETS DIVE IN~
         </h1>
-        <h2 style="text-align: center; color: rgb(245, 158, 223); font-size: 150%; text-shadow: 20px">Learn languages through books, stories, and real-world reading.</h2>
+        <h2 style="text-align: center; color: rgb(245, 158, 223); font-size: 100%; text-shadow: 20px">Explore stories. Expand your world.</h2>
     </div>
-    <br>
-    <br>
+  
       <style>
         body {
             
@@ -54,14 +321,12 @@
             background-position: top
         }
     </style>
-
-    <br>
-    <br>
+   
     <div class="btn-lan">
     <button 
         onclick="window.location.href='kr.html'"
     type="button"
-    style="width:250px; height: 200px; font-size:xx-large; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"
+    style="width:220px; height: 170px; font-size:xx-large; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"
     class="btn btn-outline-info btn-korean">
     Korean
 </button>
@@ -69,7 +334,7 @@
 <button
     onclick="window.location.href='es.html'"
     type="button"
-    style="width:250px; height: 200px; font-size:xx-large; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"
+    style="width:220px; height: 170px; font-size:xx-large; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"
     class="btn btn-outline-info btn-spanish">
 
     Spanish
@@ -79,7 +344,7 @@
 <button  
       onclick="window.location.href='en.html'"
     type="button"
-    style="width:250px; height: 200px; font-size:xx-large; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"
+    style="width:220px; height: 170px; font-size:xx-large; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"
     class="btn btn-outline-info btn-english">
     English
 </button>
@@ -89,10 +354,8 @@
     <br>
     <br>
     <footer class="footer">
-<h4 class="ln">LingoVerse v1.0</h4>
+<h4 class="ln">LingoVerse v2.0</h4>
 <br>
- <p>Learn languages through stories and books.</p>
- <br>
 <div class="footer-stats">
 
     <div class="stat">
@@ -119,12 +382,6 @@
 
 
     <p>© 2026 All Rights Reserved</p>
-    <br>
-        <div class="footer-links">
-        <a href="#">About</a>
-        <a href="#">Contact</a>
-    </div>
-    
 </footer>
 
   

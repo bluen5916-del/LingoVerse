@@ -1,0 +1,171 @@
+
+/* =====================================
+   LINGOVERSE - KOREAN SMART VOCABULARY
+===================================== */
+
+/* کلمات قابل کلیک */
+.kv-word {
+    color: #d679e8;
+    font-weight: 700;
+    cursor: pointer;
+    border-bottom: 1px dashed #e879b9;
+    transition: color 0.2s ease, background 0.2s ease;
+    border-radius: 4px;
+    padding: 1px 2px;
+}
+
+.kv-word:hover {
+    color: #d177e7;
+    text-shadow: 0 0 10px #802ab3;
+    outline: none;
+}
+
+/* پنجره واژه‌نامه */
+.kv-popup {
+    position: fixed;
+    left: 50%;
+    bottom: 25px;
+    transform: translate(-50%, 20px);
+
+    width: min(90%, 380px);
+    padding: 24px;
+
+    background: #111827;
+    color: #f9fafb;
+
+    border: 1px solid rgba(181, 96, 250, 0.5);
+    border-radius: 18px;
+
+    box-shadow:
+        0 0 15px rgba(100, 59, 246, 0.15),
+        0 10px 35px rgba(0, 0, 0, 0.4);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    z-index: 9999;
+
+    transition:
+        opacity 0.25s ease,
+        transform 0.25s ease,
+        visibility 0.25s ease;
+}
+
+/* نمایش پنجره */
+.kv-popup.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* عنوان کلمه کره‌ای */
+.kv-word-title {
+    color: #d65b9f;
+    font-size: 30px;
+    font-weight: 800;
+    text-align: center;
+    margin: 0 0 15px;
+    font-family: sans-serif;
+}
+.kv-example {
+    background: rgba(72, 4, 160, 0.774);
+    border-left: 3px solid #9d43f1;
+
+    padding: 12px;
+    border-radius: 8px;
+
+    color: #dbeafe;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 12px 0;
+}
+
+
+/* بخش‌های اطلاعات */
+.kv-meaning,
+.kv-romanization,
+.kv-pronunciation,
+.kv-example,
+.kv-translation {
+    margin: 10px 0;
+    padding: 11px 13px;
+    border-radius: 10px;
+    background: #111827;
+    line-height: 1.8;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+/* برچسب اطلاعات */
+.kv-popup strong {
+    color: #9b32c5;
+}
+
+/* مثال کره‌ای */
+.kv-example {
+    direction: ltr;
+    text-align: left;
+    font-family: sans-serif;
+}
+
+/* ترجمه فارسی */
+.kv-translation,
+.kv-meaning,
+.kv-pronunciation {
+    direction: rtl;
+    text-align: right;
+}
+
+/* دکمه بستن */
+.kv-close {
+    position: absolute;
+    top: 10px;
+    right: 13px;
+
+    border: none;
+    background: transparent;
+    color: #bd4d8b;
+
+    font-size: 23px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.kv-close:hover {
+    color: #72328f;
+}
+
+/* موبایل */
+@media (max-width: 600px) {
+    .kv-popup {
+        bottom: 10px;
+        width: calc(100% - 20px);
+        padding: 19px 15px;
+        border-radius: 15px;
+        max-height: 70vh;
+    }
+
+    .kv-word-title {
+        font-size: 26px;
+    }
+
+    .kv-meaning,
+    .kv-romanization,
+    .kv-pronunciation,
+    .kv-example,
+    .kv-translation {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+/* کاهش انیمیشن برای تنظیمات دسترس‌پذیری */
+@media (prefers-reduced-motion: reduce) {
+    .kv-word,
+    .kv-popup,
+    .kv-close {
+        transition: none;
+    }
+}

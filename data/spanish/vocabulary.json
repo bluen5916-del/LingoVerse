@@ -1,0 +1,3685 @@
+[
+  {
+    "id": "es_nervioso_001",
+    "word": "nervioso",
+    "variants": ["nervioso", "nerviosa", "nerviosos", "nerviosas"],
+    "meaning": "مضطرب، نگران",
+    "pronunciation": "نِربیوسو",
+    "example": "Daniel estaba muy nervioso.",
+    "example_translation": "دنیل خیلی مضطرب بود."
+  },
+  {
+    "id": "es_mochila_001",
+    "word": "mochila",
+    "variants": ["mochila", "mochilas"],
+    "meaning": "کوله‌پشتی",
+    "pronunciation": "موچیلا",
+    "example": "Llevo una mochila nueva.",
+    "example_translation": "یک کوله‌پشتی جدید همراه دارم."
+  },
+  {
+    "id": "es_companero_001",
+    "word": "compañero",
+    "variants": ["compañero", "compañera", "compañeros", "compañeras"],
+    "meaning": "همکلاسی، همراه",
+    "pronunciation": "کومپانیِرو",
+    "example": "Mis compañeros son amables.",
+    "example_translation": "همکلاسی‌هایم مهربان هستند."
+  },
+  {
+    "id": "es_pensar_001",
+    "word": "pensar",
+    "variants": ["pensaba", "pensar", "piensa"],
+    "meaning": "فکر کردن",
+    "pronunciation": "پِنسار",
+    "example": "Daniel pensaba en sus amigos.",
+    "example_translation": "دنیل به دوستانش فکر می‌کرد."
+  },
+  {
+    "id": "es_caminar_001",
+    "word": "caminar",
+    "variants": ["caminar", "caminaba", "caminaron"],
+    "meaning": "راه رفتن",
+    "pronunciation": "کامـینار",
+    "example": "Caminamos juntos.",
+    "example_translation": "ما با هم راه می‌رویم."
+  },
+  {
+    "id": "es_horario_001",
+    "word": "horario",
+    "variants": ["horario", "horarios"],
+    "meaning": "برنامه زمانی، ساعت‌بندی",
+    "pronunciation": "اوراریو",
+    "example": "Daniel miró su horario.",
+    "example_translation": "دنیل برنامه زمانی‌اش را نگاه کرد."
+  },
+  {
+    "id": "es_perdido_001",
+    "word": "perdido",
+    "variants": ["perdido", "perdida", "perdidos", "perdidas"],
+    "meaning": "گم‌شده",
+    "pronunciation": "پِردیدو",
+    "example": "Estoy perdido.",
+    "example_translation": "من گم شده‌ام."
+  },
+  {
+    "id": "es_informatica_001",
+    "word": "informática",
+    "variants": ["informática"],
+    "meaning": "علوم کامپیوتر، فناوری اطلاعات",
+    "pronunciation": "اینفورماتیکا",
+    "example": "Estudio informática.",
+    "example_translation": "من علوم کامپیوتر می‌خوانم."
+  },
+  {
+    "id": "es_preocupado_001",
+    "word": "preocupado",
+    "variants": ["preocupado", "preocupada", "preocupados", "preocupadas"],
+    "meaning": "نگران",
+    "pronunciation": "پرِئوکوپادو",
+    "example": "Estoy preocupado por el examen.",
+    "example_translation": "من نگران امتحان هستم."
+  },
+  {
+    "id": "es_explorar_001",
+    "word": "explorar",
+    "variants": ["explorar", "exploraré"],
+    "meaning": "کشف کردن، گشت‌وگذار کردن",
+    "pronunciation": "اِکسپلورار",
+    "example": "Podemos explorar la universidad.",
+    "example_translation": "می‌توانیم دانشگاه را بگردیم و کشف کنیم."
+  },
+ 
+  {
+    "id": "es_sueno_001",
+    "word": "sueño",
+    "variants": ["sueño", "sueños"],
+    "meaning": "رویا، آرزو",
+    "pronunciation": "سوئِنیو",
+    "example": "Tengo muchos sueños.",
+    "example_translation": "من آرزوهای زیادی دارم."
+  },
+{
+  "id": "es_semana_001",
+  "word": "semana",
+  "variants": ["semana", "semanas"],
+  "meaning": "هفته",
+  "pronunciation": "سِمانا",
+  "example": "Después de varias semanas.",
+  "example_translation": "بعد از چند هفته."
+},
+{
+  "id": "es_confianza_001",
+  "word": "confianza",
+  "variants": ["confianza"],
+  "meaning": "اعتماد، اعتمادبه‌نفس",
+  "pronunciation": "کُنفیانسا",
+  "example": "Camina con confianza.",
+  "example_translation": "با اعتمادبه‌نفس راه می‌رود."
+},
+{
+  "id": "es_biblioteca_001",
+  "word": "biblioteca",
+  "variants": ["biblioteca", "bibliotecas"],
+  "meaning": "کتابخانه",
+  "pronunciation": "بیبلیوتِکا",
+  "example": "Voy a la biblioteca.",
+  "example_translation": "به کتابخانه می‌روم."
+},
+{
+  "id": "es_favorito_001",
+  "word": "favorito",
+  "variants": ["favorito", "favorita", "favoritos", "favoritas"],
+  "meaning": "مورد علاقه",
+  "pronunciation": "فابوریتو",
+  "example": "Es mi lugar favorito.",
+  "example_translation": "این مکان مورد علاقه من است."
+},
+{
+  "id": "es_emocionado_001",
+  "word": "emocionado",
+  "variants": ["emocionado", "emocionada", "emocionados", "emocionadas"],
+  "meaning": "هیجان‌زده",
+  "pronunciation": "اِموسیونادو",
+  "example": "Estoy muy emocionado.",
+  "example_translation": "خیلی هیجان‌زده هستم."
+},
+{
+  "id": "es_dudar_001",
+  "word": "dudar",
+  "variants": ["dudar", "dudó", "dudas"],
+  "meaning": "تردید داشتن، شک کردن",
+  "pronunciation": "دودار",
+  "example": "Daniel dudó un poco.",
+  "example_translation": "دنیل کمی تردید کرد."
+},
+{
+  "id": "es_idea_001",
+  "word": "idea",
+  "variants": ["idea", "ideas"],
+  "meaning": "ایده، فکر",
+  "pronunciation": "ایدِئا",
+  "example": "Tengo una idea genial.",
+  "example_translation": "یک ایده عالی دارم."
+},
+{
+  "id": "es_recordar_001",
+  "word": "recordar",
+  "variants": ["recordar", "recuerdas", "recuerda"],
+  "meaning": "به یاد آوردن",
+  "pronunciation": "رِکوردار",
+  "example": "¿Recuerdas mi nombre?",
+  "example_translation": "اسم من را به یاد داری؟"
+},
+
+{
+  "id": "es_tecnologia_001",
+  "word": "tecnología",
+  "variants": ["tecnología", "tecnologías"],
+  "meaning": "فناوری، تکنولوژی",
+  "pronunciation": "تِکنولوخیا",
+  "example": "La tecnología cambia el mundo.",
+  "example_translation": "فناوری دنیا را تغییر می‌دهد."
+},
+{
+  "id": "es_ser_humano_001",
+  "word": "ser humano",
+  "variants": ["ser humano", "seres humanos"],
+  "meaning": "انسان، موجود انسانی",
+  "pronunciation": "سِر اومانو",
+  "example": "Los seres humanos necesitan aprender.",
+  "example_translation": "انسان‌ها نیاز دارند یاد بگیرند."
+},
+{
+  "id": "es_guardar_001",
+  "word": "guardar",
+  "variants": ["guardar", "guardaban"],
+  "meaning": "ذخیره کردن، نگه داشتن",
+  "pronunciation": "گوآردار",
+  "example": "Quiero guardar mis recuerdos.",
+  "example_translation": "می‌خواهم خاطراتم را ذخیره کنم."
+},
+{
+  "id": "es_vender_001",
+  "word": "vender",
+  "variants": ["vender", "venderse"],
+  "meaning": "فروختن",
+  "pronunciation": "بِندِر",
+  "example": "Quiero vender mi coche.",
+  "example_translation": "می‌خواهم ماشینم را بفروشم."
+},
+{
+  "id": "es_borrar_001",
+  "word": "borrar",
+  "variants": ["borrar", "borraban", "borraban"],
+  "meaning": "پاک کردن، حذف کردن",
+  "pronunciation": "بورّار",
+  "example": "Puedes borrar el archivo.",
+  "example_translation": "می‌توانی فایل را پاک کنی."
+},
+{
+  "id": "es_recuerdo_001",
+  "word": "recuerdo",
+  "variants": ["recuerdo", "recuerdos"],
+  "meaning": "خاطره، یاد",
+  "pronunciation": "رِکوئردو",
+  "example": "Tengo muchos recuerdos felices.",
+  "example_translation": "خاطرات خوش زیادی دارم."
+},
+{
+  "id": "es_existir_001",
+  "word": "existir",
+  "variants": ["existir", "existían"],
+  "meaning": "وجود داشتن",
+  "pronunciation": "اِکسیستیر",
+  "example": "Existen lugares especiales.",
+  "example_translation": "مکان‌های خاصی وجود دارند."
+},
+{
+  "id": "es_especial_001",
+  "word": "especial",
+  "variants": ["especial", "especiales"],
+  "meaning": "خاص، ویژه",
+  "pronunciation": "اِسپِسیال",
+  "example": "Este lugar es especial.",
+  "example_translation": "این مکان خاص است."
+},
+{
+  "id": "es_llamado_001",
+  "word": "llamado",
+  "variants": ["llamado", "llamada", "llamados", "llamadas"],
+  "meaning": "نامیده‌شده، به نام",
+  "pronunciation": "یامادو",
+  "example": "Un lugar llamado Hotel de Recuerdos.",
+  "example_translation": "مکانی به نام هتل خاطرات."
+},
+{
+  "id": "es_famoso_001",
+  "word": "famoso",
+  "variants": ["famoso", "famosa", "famosos", "famosas"],
+  "meaning": "معروف، مشهور",
+  "pronunciation": "فاموسو",
+  "example": "Es un hotel famoso.",
+  "example_translation": "این یک هتل معروف است."
+},
+{
+  "id": "es_momento_001",
+  "word": "momento",
+  "variants": ["momento", "momentos"],
+  "meaning": "لحظه",
+  "pronunciation": "مومِنتو",
+  "example": "Fue un momento feliz.",
+  "example_translation": "لحظه خوشحالی بود."
+},
+{
+  "id": "es_feliz_001",
+  "word": "feliz",
+  "variants": ["feliz", "felices"],
+  "meaning": "خوشحال، شاد",
+  "pronunciation": "فِلیس",
+  "example": "Tengo recuerdos felices.",
+  "example_translation": "خاطرات خوشحالی دارم."
+},
+{
+  "id": "es_doloroso_001",
+  "word": "doloroso",
+  "variants": ["doloroso", "dolorosa", "dolorosos", "dolorosas"],
+  "meaning": "دردناک، ناراحت‌کننده",
+  "pronunciation": "دولوروسو",
+  "example": "Fue un recuerdo doloroso.",
+  "example_translation": "خاطره دردناکی بود."
+},
+{
+  "id": "es_pasado_001",
+  "word": "pasado",
+  "variants": ["pasado", "pasada", "pasados", "pasadas"],
+  "meaning": "گذشته",
+  "pronunciation": "پاسادو",
+  "example": "No quiero pensar en el pasado.",
+  "example_translation": "نمی‌خواهم به گذشته فکر کنم."
+},
+{
+  "id": "es_archivo_001",
+  "word": "archivo",
+  "variants": ["archivo", "archivos"],
+  "meaning": "فایل، پرونده، بایگانی",
+  "pronunciation": "آرچیوو",
+  "example": "Abre el archivo en la computadora.",
+  "example_translation": "فایل را در کامپیوتر باز کن."
+},
+{
+  "id": "es_memoria_001",
+  "word": "memoria",
+  "variants": ["memoria", "memorias"],
+  "meaning": "حافظه، خاطره",
+  "pronunciation": "مِموریا",
+  "example": "La memoria es importante.",
+  "example_translation": "حافظه مهم است."
+},
+{
+  "id": "es_cliente_001",
+  "word": "cliente",
+  "variants": ["cliente", "clientes"],
+  "meaning": "مشتری",
+  "pronunciation": "کلیِنته",
+  "example": "El cliente necesita ayuda.",
+  "example_translation": "مشتری به کمک نیاز دارد."
+},
+{
+  "id": "es_misterioso_001",
+  "word": "misterioso",
+  "variants": ["misterioso", "misteriosa", "misteriosos", "misteriosas"],
+  "meaning": "مرموز، اسرارآمیز",
+  "pronunciation": "میستِریوسو",
+  "example": "Una mujer misteriosa entró.",
+  "example_translation": "یک زن مرموز وارد شد."
+},
+{
+  "id": "es_abrigo_001",
+  "word": "abrigo",
+  "variants": ["abrigo", "abrigos"],
+  "meaning": "پالتو، کت گرم",
+  "pronunciation": "آبریگو",
+  "example": "Llevo un abrigo negro.",
+  "example_translation": "یک پالتوی مشکی پوشیده‌ام."
+},
+{
+  "id": "es_negro_001",
+  "word": "negro",
+  "variants": ["negro", "negra", "negros", "negras"],
+  "meaning": "سیاه، مشکی",
+  "pronunciation": "نِگرو",
+  "example": "Mi abrigo es negro.",
+  "example_translation": "پالتوی من مشکی است."
+},
+{
+  "id": "es_alrededor_001",
+  "word": "alrededor",
+  "variants": ["alrededor"],
+  "meaning": "اطراف، پیرامون",
+  "pronunciation": "آلرِدِدور",
+  "example": "Miró alrededor.",
+  "example_translation": "به اطراف نگاه کرد."
+},
+{
+  "id": "es_pedir_001",
+  "word": "pedir",
+  "variants": ["pedir", "pidió"],
+  "meaning": "درخواست کردن، خواستن",
+  "pronunciation": "پِدیر",
+  "example": "Quiero pedir ayuda.",
+  "example_translation": "می‌خواهم درخواست کمک کنم."
+},
+{
+  "id": "es_asentir_001",
+  "word": "asentir",
+  "variants": ["asintió", "asentir"],
+  "meaning": "با سر تأیید کردن، سر تکان دادن",
+  "pronunciation": "آسِنتیر",
+  "example": "Ella asintió con la cabeza.",
+  "example_translation": "او با سر تأیید کرد."
+},
+{
+  "id": "es_peticion_001",
+  "word": "petición",
+  "variants": ["petición", "peticiones"],
+  "meaning": "درخواست",
+  "pronunciation": "پِتیسیون",
+  "example": "Recibió una petición extraña.",
+  "example_translation": "او یک درخواست عجیب دریافت کرد."
+},
+{
+  "id": "es_diferente_001",
+  "word": "diferente",
+  "variants": ["diferente", "diferentes"],
+  "meaning": "متفاوت، فرق‌دار",
+  "pronunciation": "دیفِرِنته",
+  "example": "Esta historia es diferente.",
+  "example_translation": "این داستان متفاوت است."
+},
+{
+  "id": "es_normalmente_001",
+  "word": "normalmente",
+  "variants": ["normalmente"],
+  "meaning": "معمولاً",
+  "pronunciation": "نورمالمِنته",
+  "example": "Normalmente trabajo por la noche.",
+  "example_translation": "معمولاً شب‌ها کار می‌کنم."
+},
+{
+  "id": "es_triste_001",
+  "word": "triste",
+  "variants": ["triste", "tristes"],
+  "meaning": "غمگین، ناراحت",
+  "pronunciation": "تریسته",
+  "example": "Fue un día triste.",
+  "example_translation": "روز غمگینی بود."
+},
+{
+  "id": "es_computadora_001",
+  "word": "computadora",
+  "variants": ["computadora", "computadoras"],
+  "meaning": "کامپیوتر، رایانه",
+  "pronunciation": "کومپوتادورا",
+  "example": "Uso una computadora.",
+  "example_translation": "از یک کامپیوتر استفاده می‌کنم."
+},
+{
+  "id": "es_nombre_001",
+  "word": "nombre",
+  "variants": ["nombre", "nombres"],
+  "meaning": "نام، اسم",
+  "pronunciation": "نومبره",
+  "example": "Mi nombre es Ethan.",
+  "example_translation": "نام من ایتن است."
+},
+{
+  "id": "es_imposible_001",
+  "word": "imposible",
+  "variants": ["imposible", "imposibles"],
+  "meaning": "غیرممکن",
+  "pronunciation": "ایمپوسیبل",
+  "example": "Eso parece imposible.",
+  "example_translation": "آن غیرممکن به نظر می‌رسد."
+},
+
+{
+  "id": "es_pasar_002",
+  "word": "pasar",
+  "variants": ["pasó", "pasar"],
+  "meaning": "گذراندن، اتفاق افتادن",
+  "pronunciation": "پاسار",
+  "example": "Pasé varios días aquí.",
+  "example_translation": "چند روز را اینجا گذراندم."
+},
+{
+  "id": "es_contar_001",
+  "word": "contar",
+  "variants": ["contar", "contado", "contaba"],
+  "meaning": "تعریف کردن، گفتن، شمردن",
+  "pronunciation": "کونتار",
+  "example": "Quiero contar una historia.",
+  "example_translation": "می‌خواهم یک داستان تعریف کنم."
+},
+{
+  "id": "es_feliz_001",
+  "word": "feliz",
+  "variants": ["feliz", "felices"],
+  "meaning": "خوشحال، شاد",
+  "pronunciation": "فِلیس",
+  "example": "Fueron momentos felices.",
+  "example_translation": "آن‌ها لحظات شادی بودند."
+},
+{
+  "id": "es_dificil_001",
+  "word": "difícil",
+  "variants": ["difícil", "difíciles"],
+  "meaning": "سخت، دشوار",
+  "pronunciation": "دیفیسیل",
+  "example": "Los días difíciles también enseñan.",
+  "example_translation": "روزهای سخت هم آموزش می‌دهند."
+},
+{
+  "id": "es_ensenar_001",
+  "word": "enseñar",
+  "variants": ["enseñar", "enseñaban"],
+  "meaning": "آموزش دادن، یاد دادن",
+  "pronunciation": "اِنسِنیار",
+  "example": "La vida puede enseñar mucho.",
+  "example_translation": "زندگی می‌تواند چیزهای زیادی یاد بدهد."
+},
+{
+  "id": "es_crecer_001",
+  "word": "crecer",
+  "variants": ["crecer", "crezcan"],
+  "meaning": "رشد کردن، بزرگ شدن",
+  "pronunciation": "کرِسِر",
+  "example": "Las experiencias nos ayudan a crecer.",
+  "example_translation": "تجربه‌ها به ما کمک می‌کنند رشد کنیم."
+},
+{
+  "id": "es_noche_001",
+  "word": "noche",
+  "variants": ["noche", "noches"],
+  "meaning": "شب",
+  "pronunciation": "نوچه",
+  "example": "Una noche encontré un mensaje.",
+  "example_translation": "یک شب پیامی پیدا کردم."
+},
+{
+  "id": "es_revisar_001",
+  "word": "revisar",
+  "variants": ["revisar", "revisaba"],
+  "meaning": "بررسی کردن، بازبینی کردن",
+  "pronunciation": "رِبیسار",
+  "example": "Voy a revisar el archivo.",
+  "example_translation": "می‌خواهم فایل را بررسی کنم."
+},
+{
+  "id": "es_archivo_001",
+  "word": "archivo",
+  "variants": ["archivo", "archivos"],
+  "meaning": "فایل، پرونده، بایگانی",
+  "pronunciation": "آرچیوو",
+  "example": "El archivo contiene información.",
+  "example_translation": "فایل حاوی اطلاعات است."
+},
+{
+  "id": "es_encontrar_001",
+  "word": "encontrar",
+  "variants": ["encontrar", "encontró", "encontrarnos"],
+  "meaning": "پیدا کردن، یافتن",
+  "pronunciation": "اِنکونترار",
+  "example": "Encontré un mensaje.",
+  "example_translation": "یک پیام پیدا کردم."
+},
+{
+  "id": "es_ultimo_001",
+  "word": "último",
+  "variants": ["último", "última", "últimos", "últimas"],
+  "meaning": "آخرین، پایانی",
+  "pronunciation": "اولتیمو",
+  "example": "Este es el último mensaje.",
+  "example_translation": "این آخرین پیام است."
+},
+{
+  "id": "es_mensaje_001",
+  "word": "mensaje",
+  "variants": ["mensaje", "mensajes"],
+  "meaning": "پیام",
+  "pronunciation": "مِنساخه",
+  "example": "Recibí un mensaje importante.",
+  "example_translation": "یک پیام مهم دریافت کردم."
+},
+{
+  "id": "es_escondido_001",
+  "word": "escondido",
+  "variants": ["escondido", "escondida", "escondidos", "escondidas"],
+  "meaning": "پنهان، مخفی",
+  "pronunciation": "اِسکوندیدو",
+  "example": "Encontré una carta escondida.",
+  "example_translation": "یک نامه پنهان پیدا کردم."
+},
+{
+  "id": "es_version_001",
+  "word": "versión",
+  "variants": ["versión", "versiones"],
+  "meaning": "نسخه",
+  "pronunciation": "بِرسیون",
+  "example": "Esta es una nueva versión.",
+  "example_translation": "این یک نسخه جدید است."
+},
+{
+  "id": "es_futuro_001",
+  "word": "futuro",
+  "variants": ["futuro", "futura", "futuros", "futuras"],
+  "meaning": "آینده",
+  "pronunciation": "فوتورو",
+  "example": "Quiero cambiar mi futuro.",
+  "example_translation": "می‌خواهم آینده‌ام را تغییر بدهم."
+},
+{
+  "id": "es_leer_001",
+  "word": "leer",
+  "variants": ["leer", "leyó"],
+  "meaning": "خواندن",
+  "pronunciation": "لِئِر",
+  "example": "Leí el mensaje varias veces.",
+  "example_translation": "پیام را چندین بار خواندم."
+},
+{
+  "id": "es_varias_001",
+  "word": "varios",
+  "variants": ["varios", "varias"],
+  "meaning": "چندین، چند تا",
+  "pronunciation": "باریوس",
+  "example": "Tengo varias ideas.",
+  "example_translation": "چندین ایده دارم."
+},
+{
+  "id": "es_verdad_001",
+  "word": "verdad",
+  "variants": ["verdad"],
+  "meaning": "حقیقت، واقعیت",
+  "pronunciation": "بِرداد",
+  "example": "Finalmente entendí la verdad.",
+  "example_translation": "سرانجام حقیقت را فهمیدم."
+},
+{
+  "id": "es_guardar_001",
+  "word": "guardar",
+  "variants": ["guardar", "guardaba"],
+  "meaning": "ذخیره کردن، نگه داشتن",
+  "pronunciation": "گوآردار",
+  "example": "Quiero guardar mis recuerdos.",
+  "example_translation": "می‌خواهم خاطراتم را نگه دارم."
+},
+{
+  "id": "es_escapar_001",
+  "word": "escapar",
+  "variants": ["escapar", "escapar de"],
+  "meaning": "فرار کردن، گریختن",
+  "pronunciation": "اِسکاپار",
+  "example": "No podemos escapar del pasado.",
+  "example_translation": "نمی‌توانیم از گذشته فرار کنیم."
+},
+{
+  "id": "es_experiencia_001",
+  "word": "experiencia",
+  "variants": ["experiencia", "experiencias"],
+  "meaning": "تجربه",
+  "pronunciation": "اِکسپِریِنثیا",
+  "example": "Cada experiencia nos enseña algo.",
+  "example_translation": "هر تجربه چیزی به ما یاد می‌دهد."
+},
+{
+  "id": "es_borrar_001",
+  "word": "borrar",
+  "variants": ["borrar", "borrar completamente"],
+  "meaning": "پاک کردن، حذف کردن",
+  "pronunciation": "بورار",
+  "example": "No quiero borrar este archivo.",
+  "example_translation": "نمی‌خواهم این فایل را پاک کنم."
+},
+{
+  "id": "es_completamente_001",
+  "word": "completamente",
+  "variants": ["completamente"],
+  "meaning": "کاملاً، به‌طور کامل",
+  "pronunciation": "کومپِلِتامِنته",
+  "example": "No lo entiendo completamente.",
+  "example_translation": "آن را کاملاً درک نمی‌کنم."
+},
+{
+  "id": "es_superar_001",
+  "word": "superar",
+  "variants": ["superar", "superar el dolor"],
+  "meaning": "غلبه کردن، پشت سر گذاشتن",
+  "pronunciation": "سوپِرار",
+  "example": "Podemos superar las dificultades.",
+  "example_translation": "می‌توانیم بر دشواری‌ها غلبه کنیم."
+},
+{
+  "id": "es_quien_001",
+  "word": "quién",
+  "variants": ["quién", "quiénes"],
+  "meaning": "چه کسی",
+  "pronunciation": "کیِن",
+  "example": "Recuerda quién eres.",
+  "example_translation": "به یاد داشته باش چه کسی هستی."
+},
+{
+  "id": "es_cambiar_001",
+  "word": "cambiar",
+  "variants": ["cambiar", "cambió", "cambiar"],
+  "meaning": "تغییر دادن، عوض کردن",
+  "pronunciation": "کامبیار",
+  "example": "Quiero cambiar el futuro.",
+  "example_translation": "می‌خواهم آینده را تغییر بدهم."
+},
+{
+  "id": "es_esperar_001",
+  "word": "esperar",
+  "variants": ["esperar", "espero"],
+  "meaning": "امیدوار بودن، انتظار کشیدن",
+  "pronunciation": "اِسپِرار",
+  "example": "Espero verte mañana.",
+  "example_translation": "امیدوارم فردا تو را ببینم."
+},
+{
+  "id": "es_volver_001",
+  "word": "volver",
+  "variants": ["volver", "volver a"],
+  "meaning": "برگشتن، دوباره انجام دادن",
+  "pronunciation": "بولبِر",
+  "example": "Quiero volver algún día.",
+  "example_translation": "می‌خواهم یک روز برگردم."
+},
+{
+  "id": "es_encontrarse_001",
+  "word": "encontrarse",
+  "variants": ["encontrarse", "encontrarnos"],
+  "meaning": "یکدیگر را ملاقات کردن",
+  "pronunciation": "اِنکونترارسِه",
+  "example": "Podemos encontrarnos mañana.",
+  "example_translation": "می‌توانیم فردا یکدیگر را ملاقات کنیم."
+},
+{
+  "id": "es_puerta_001",
+  "word": "puerta",
+  "variants": ["puerta", "puertas"],
+  "meaning": "در، درب",
+  "pronunciation": "پوئرتا",
+  "example": "La puerta está abierta.",
+  "example_translation": "در باز است."
+},
+{
+  "id": "es_aceptar_001",
+  "word": "aceptar",
+  "variants": ["aceptar", "aceptaban"],
+  "meaning": "پذیرفتن، قبول کردن",
+  "pronunciation": "آسِپتار",
+  "example": "Debemos aceptar nuestros errores.",
+  "example_translation": "باید اشتباهاتمان را بپذیریم."
+},
+{
+  "id": "es_historia_001",
+  "word": "historia",
+  "variants": ["historia", "historias"],
+  "meaning": "داستان، تاریخ",
+  "pronunciation": "ایستوریا",
+  "example": "Cada persona tiene una historia.",
+  "example_translation": "هر شخصی داستانی دارد."
+},
+{
+  "id": "es_ano_001",
+  "word": "año",
+  "variants": ["año", "años"],
+  "meaning": "سال",
+  "pronunciation": "آنيو",
+  "example": "Han pasado muchos años.",
+  "example_translation": "سال‌های زیادی گذشته است."
+},
+{
+  "id": "es_frase_001",
+  "word": "frase",
+  "variants": ["frase", "frases"],
+  "meaning": "جمله، عبارت",
+  "pronunciation": "فراسِه",
+  "example": "Recuerdo una frase importante.",
+  "example_translation": "یک جمله مهم را به یاد دارم."
+},
+
+{
+  "id": "es_dia_001",
+  "word": "día",
+  "variants": ["día", "días"],
+  "meaning": "روز",
+  "pronunciation": "دیا",
+  "example": "Tengo mucho trabajo hoy.",
+  "example_translation": "امروز کار زیادی دارم."
+},
+{
+  "id": "es_energia_001",
+  "word": "energía",
+  "variants": ["energía"],
+  "meaning": "انرژی، نیرو",
+  "pronunciation": "اِنِرخیا",
+  "example": "No tengo mucha energía.",
+  "example_translation": "انرژی زیادی ندارم."
+},
+{
+  "id": "es_despertarse_001",
+  "word": "despertarse",
+  "variants": ["despertarse", "despertó"],
+  "meaning": "بیدار شدن",
+  "pronunciation": "دِسپِرتارسِه",
+  "example": "Me despierto temprano.",
+  "example_translation": "زود بیدار می‌شوم."
+},
+{
+  "id": "es_fiebre_001",
+  "word": "fiebre",
+  "variants": ["fiebre"],
+  "meaning": "تب",
+  "pronunciation": "فیِبره",
+  "example": "Tengo fiebre.",
+  "example_translation": "تب دارم."
+},
+{
+  "id": "es_dolor_001",
+  "word": "dolor",
+  "variants": ["dolor", "dolores"],
+  "meaning": "درد",
+  "pronunciation": "دولور",
+  "example": "Tengo dolor de cabeza.",
+  "example_translation": "سردرد دارم."
+},
+{
+  "id": "es_garganta_001",
+  "word": "garganta",
+  "variants": ["garganta"],
+  "meaning": "گلو",
+  "pronunciation": "گارگانتا",
+  "example": "Me duele la garganta.",
+  "example_translation": "گلویم درد می‌کند."
+},
+{
+  "id": "es_mirarse_001",
+  "word": "mirarse",
+  "variants": ["mirarse", "miraba"],
+  "meaning": "به خود نگاه کردن",
+  "pronunciation": "میرارسِه",
+  "example": "Me miro al espejo.",
+  "example_translation": "به خودم در آینه نگاه می‌کنم."
+},
+{
+  "id": "es_espejo_001",
+  "word": "espejo",
+  "variants": ["espejo", "espejos"],
+  "meaning": "آینه",
+  "pronunciation": "اِسپِخو",
+  "example": "El espejo está limpio.",
+  "example_translation": "آینه تمیز است."
+},
+{
+  "id": "es_decidir_001",
+  "word": "decidir",
+  "variants": ["decidir", "decidió"],
+  "meaning": "تصمیم گرفتن",
+  "pronunciation": "دِسیدیر",
+  "example": "Decidí estudiar español.",
+  "example_translation": "تصمیم گرفتم اسپانیایی بخوانم."
+},
+{
+  "id": "es_medico_001",
+  "word": "médico",
+  "variants": ["médico", "médica", "médicos", "médicas"],
+  "meaning": "پزشک، دکتر",
+  "pronunciation": "مِدیکو",
+  "example": "Voy al médico.",
+  "example_translation": "به دکتر می‌روم."
+},
+{
+  "id": "es_esperar_001",
+  "word": "esperar",
+  "variants": ["esperar", "esperar", "esperando"],
+  "meaning": "منتظر ماندن",
+  "pronunciation": "اِسپِرار",
+  "example": "Tengo que esperar.",
+  "example_translation": "باید منتظر بمانم."
+},
+{
+  "id": "es_clinica_001",
+  "word": "clínica",
+  "variants": ["clínica", "clínicas"],
+  "meaning": "درمانگاه، کلینیک",
+  "pronunciation": "کلینیکا",
+  "example": "La clínica está cerca.",
+  "example_translation": "درمانگاه نزدیک است."
+},
+{
+  "id": "es_puerta_001",
+  "word": "puerta",
+  "variants": ["puerta", "puertas"],
+  "meaning": "در، درب",
+  "pronunciation": "پوئرتا",
+  "example": "Abre la puerta.",
+  "example_translation": "در را باز کن."
+},
+{
+  "id": "es_ultimo_001",
+  "word": "últimamente",
+  "variants": ["últimamente"],
+  "meaning": "اخیراً، این اواخر",
+  "pronunciation": "اولتیمامِنته",
+  "example": "Últimamente estoy cansado.",
+  "example_translation": "اخیراً خسته هستم."
+},
+{
+  "id": "es_nota_001",
+  "word": "nota",
+  "variants": ["nota", "notas"],
+  "meaning": "یادداشت",
+  "pronunciation": "نوتا",
+  "example": "Escribo algunas notas.",
+  "example_translation": "چند یادداشت می‌نویسم."
+},
+{
+  "id": "es_sintoma_001",
+  "word": "síntoma",
+  "variants": ["síntoma", "síntomas"],
+  "meaning": "علامت، نشانه بیماری",
+  "pronunciation": "سینتوما",
+  "example": "Tengo varios síntomas.",
+  "example_translation": "چند علامت دارم."
+},
+{
+  "id": "es_examinar_001",
+  "word": "examinar",
+  "variants": ["examinar", "examinó"],
+  "meaning": "معاینه کردن، بررسی کردن",
+  "pronunciation": "اِکسامینار",
+  "example": "El médico me va a examinar.",
+  "example_translation": "دکتر قرار است مرا معاینه کند."
+},
+{
+  "id": "es_cuidadosamente_001",
+  "word": "cuidadosamente",
+  "variants": ["cuidadosamente"],
+  "meaning": "با دقت، بادقت زیاد",
+  "pronunciation": "کوئیدادوسامِنته",
+  "example": "Lee cuidadosamente.",
+  "example_translation": "با دقت بخوان."
+},
+{
+  "id": "es_parecer_001",
+  "word": "parecer",
+  "variants": ["parecer", "parece"],
+  "meaning": "به نظر رسیدن",
+  "pronunciation": "پارِسِر",
+  "example": "Parece una buena idea.",
+  "example_translation": "به نظر ایده خوبی می‌آید."
+},
+{
+  "id": "es_infeccion_001",
+  "word": "infección",
+  "variants": ["infección", "infecciones"],
+  "meaning": "عفونت",
+  "pronunciation": "اینفِکسیون",
+  "example": "La infección necesita atención médica.",
+  "example_translation": "عفونت به مراقبت پزشکی نیاز دارد."
+},
+{
+  "id": "es_leve_001",
+  "word": "leve",
+  "variants": ["leve", "leves"],
+  "meaning": "خفیف، ملایم",
+  "pronunciation": "لِبه",
+  "example": "Tiene una infección leve.",
+  "example_translation": "او عفونت خفیفی دارد."
+},
+{
+  "id": "es_grave_001",
+  "word": "grave",
+  "variants": ["grave", "graves"],
+  "meaning": "جدی، شدید",
+  "pronunciation": "گراوِه",
+  "example": "No parece algo grave.",
+  "example_translation": "به نظر چیز جدی‌ای نمی‌آید."
+},
+{
+  "id": "es_suspirar_001",
+  "word": "suspirar",
+  "variants": ["suspirar", "suspiró"],
+  "meaning": "آه کشیدن",
+  "pronunciation": "سوسپیرار",
+  "example": "Suspiró aliviado.",
+  "example_translation": "با آسودگی آهی کشید."
+},
+{
+  "id": "es_aliviado_001",
+  "word": "aliviado",
+  "variants": ["aliviado", "aliviada", "aliviados", "aliviadas"],
+  "meaning": "آسوده، راحت‌شده",
+  "pronunciation": "آلیبیادو",
+  "example": "Me siento aliviado.",
+  "example_translation": "احساس آسودگی می‌کنم."
+},
+{
+  "id": "es_volver_001",
+  "word": "volver",
+  "variants": ["volver", "vuelve", "volver"],
+  "meaning": "برگشتن",
+  "pronunciation": "بولبِر",
+  "example": "Quiero volver a casa.",
+  "example_translation": "می‌خواهم به خانه برگردم."
+},
+{
+  "id": "es_beber_001",
+  "word": "beber",
+  "variants": ["beber", "beber"],
+  "meaning": "نوشیدن",
+  "pronunciation": "بِبِر",
+  "example": "Necesito beber agua.",
+  "example_translation": "باید آب بنوشم."
+},
+{
+  "id": "es_cuidarse_001",
+  "word": "cuidarse",
+  "variants": ["cuidarse", "cuidarme"],
+  "meaning": "مراقب خود بودن",
+  "pronunciation": "کوئیدارسِه",
+  "example": "Voy a cuidarme.",
+  "example_translation": "می‌خواهم مراقب خودم باشم."
+},
+{
+  "id": "es_receta_001",
+  "word": "receta",
+  "variants": ["receta", "recetas"],
+  "meaning": "نسخه پزشکی",
+  "pronunciation": "رِسِتا",
+  "example": "El médico me dio una receta.",
+  "example_translation": "دکتر یک نسخه به من داد."
+},
+{
+  "id": "es_instruccion_001",
+  "word": "instrucción",
+  "variants": ["instrucción", "instrucciones"],
+  "meaning": "دستور، راهنمایی",
+  "pronunciation": "اینستروکسیون",
+  "example": "Sigue las instrucciones.",
+  "example_translation": "دستورالعمل‌ها را دنبال کن."
+},
+{
+  "id": "es_mejorar_001",
+  "word": "mejorar",
+  "variants": ["mejorar", "mejoras"],
+  "meaning": "بهتر شدن، بهبود یافتن",
+  "pronunciation": "مِخورار",
+  "example": "Espero mejorar pronto.",
+  "example_translation": "امیدوارم زود بهتر شوم."
+},
+{
+  "id": "es_salud_001",
+  "word": "salud",
+  "variants": ["salud"],
+  "meaning": "سلامتی",
+  "pronunciation": "سالود",
+  "example": "La salud es importante.",
+  "example_translation": "سلامتی مهم است."
+},
+
+{
+  "id": "es_alegria_001",
+  "word": "alegría",
+  "variants": ["alegría"],
+  "meaning": "شادی، خوشحالی",
+  "pronunciation": "آلِگریا",
+  "example": "La alegría no dura para siempre.",
+  "example_translation": "شادی همیشه دوام ندارد."
+},
+{
+  "id": "es_doloroso_001",
+  "word": "doloroso",
+  "variants": ["doloroso", "dolorosa", "dolorosos", "dolorosas"],
+  "meaning": "دردناک، رنج‌آور",
+  "pronunciation": "دولوروسو",
+  "example": "Fue un momento doloroso.",
+  "example_translation": "لحظه دردناکی بود."
+},
+{
+  "id": "es_esconder_001",
+  "word": "esconder",
+  "variants": ["esconder", "escondido", "escondida"],
+  "meaning": "پنهان کردن، مخفی کردن",
+  "pronunciation": "اِسکوندِر",
+  "example": "Algo está escondido.",
+  "example_translation": "چیزی پنهان شده است."
+},
+{
+  "id": "es_factura_001",
+  "word": "factura",
+  "variants": ["factura", "facturas"],
+  "meaning": "صورت‌حساب، فاکتور",
+  "pronunciation": "فاکتورا",
+  "example": "Tengo que pagar las facturas.",
+  "example_translation": "باید صورت‌حساب‌ها را پرداخت کنم."
+},
+{
+  "id": "es_casarse_001",
+  "word": "casarse",
+  "variants": ["casarse", "casado", "casada"],
+  "meaning": "ازدواج کردن",
+  "pronunciation": "کاسارسِه",
+  "example": "Ella se ha casado.",
+  "example_translation": "او ازدواج کرده است."
+},
+{
+  "id": "es_carabinero_001",
+  "word": "carabinero",
+  "variants": ["carabinero", "carabinera", "carabineros"],
+  "meaning": "مأمور کارابینیری؛ نیروی نظامی یا پلیس در برخی کشورهای اسپانیایی‌زبان",
+  "pronunciation": "کارابینِرو",
+  "example": "El carabinero trabaja en la frontera.",
+  "example_translation": "مأمور کارابینیری در مرز کار می‌کند."
+},
+{
+  "id": "es_preguntar_001",
+  "word": "preguntar",
+  "variants": ["preguntar", "preguntó"],
+  "meaning": "پرسیدن، سؤال کردن",
+  "pronunciation": "پرِگونتار",
+  "example": "Me preguntó mi nombre.",
+  "example_translation": "اسمم را از من پرسید."
+},
+{
+  "id": "es_tiempo_002",
+  "word": "hace tiempo",
+  "variants": ["hace tiempo"],
+  "meaning": "مدتی پیش، مدت‌ها قبل",
+  "pronunciation": "آسِ تیِمپو",
+  "example": "Lo vi hace tiempo.",
+  "example_translation": "مدتی پیش او را دیدم."
+},
+{
+  "id": "es_conmiseracion_001",
+  "word": "conmiseración",
+  "variants": ["conmiseración"],
+  "meaning": "ترحم، دلسوزی",
+  "pronunciation": "کونمیسِراسیون",
+  "example": "Lo miró con conmiseración.",
+  "example_translation": "با ترحم به او نگاه کرد."
+},
+{
+  "id": "es_infeliс_001",
+  "word": "infeliz",
+  "variants": ["infeliz", "infelices"],
+  "meaning": "بدبخت، بیچاره، ناخشنود",
+  "pronunciation": "اینفِلیس",
+  "example": "No quiero ser infeliz.",
+  "example_translation": "نمی‌خواهم بدبخت باشم."
+},
+{
+  "id": "es_viaje_001",
+  "word": "viaje",
+  "variants": ["viaje", "viajes"],
+  "meaning": "سفر",
+  "pronunciation": "بیاهِه",
+  "example": "El viaje fue largo.",
+  "example_translation": "سفر طولانی بود."
+},
+{
+  "id": "es_preocupar_001",
+  "word": "preocupar",
+  "variants": ["preocupar", "preocupaban"],
+  "meaning": "نگران کردن",
+  "pronunciation": "پرِئوکوپار",
+  "example": "Las facturas me preocupan.",
+  "example_translation": "صورت‌حساب‌ها مرا نگران می‌کنند."
+},
+{
+  "id": "es_contratista_001",
+  "word": "contratista",
+  "variants": ["contratista", "contratistas"],
+  "meaning": "پیمانکار",
+  "pronunciation": "کونتراتیسـتا",
+  "example": "El contratista construyó una casa.",
+  "example_translation": "پیمانکار خانه‌ای ساخت."
+},
+{
+  "id": "es_sombra_001",
+  "word": "sombra",
+  "variants": ["sombra", "sombras"],
+  "meaning": "سایه",
+  "pronunciation": "سومبرا",
+  "example": "La sombra del árbol es grande.",
+  "example_translation": "سایه درخت بزرگ است."
+},
+{
+  "id": "es_aparecer_001",
+  "word": "aparecer",
+  "variants": ["aparecer", "aparece"],
+  "meaning": "ظاهر شدن، پدیدار شدن",
+  "pronunciation": "آپارسِر",
+  "example": "Una persona apareció.",
+  "example_translation": "یک نفر ظاهر شد."
+},
+{
+  "id": "es_banquete_001",
+  "word": "banquete",
+  "variants": ["banquete", "banquetes"],
+  "meaning": "ضیافت، مهمانی بزرگ",
+  "pronunciation": "بانکِته",
+  "example": "Asistieron a un banquete.",
+  "example_translation": "آن‌ها در یک ضیافت شرکت کردند."
+},
+{
+  "id": "es_difunto_001",
+  "word": "difunto",
+  "variants": ["difunto", "difunta", "difuntos", "difuntas"],
+  "meaning": "درگذشته، مرحوم",
+  "pronunciation": "دیفونتو",
+  "example": "Era un amigo difunto.",
+  "example_translation": "او دوستی درگذشته بود."
+},
+{
+  "id": "es_estadistico_001",
+  "word": "estadístico",
+  "variants": ["estadístico", "estadística"],
+  "meaning": "آماری، مربوط به آمار",
+  "pronunciation": "اِستادیستیکو",
+  "example": "El análisis estadístico fue útil.",
+  "example_translation": "تحلیل آماری مفید بود."
+},
+{
+  "id": "es_porcentaje_001",
+  "word": "porcentaje",
+  "variants": ["porcentaje", "porcentajes"],
+  "meaning": "درصد",
+  "pronunciation": "پورسِنتاخِه",
+  "example": "El porcentaje es alto.",
+  "example_translation": "درصد بالاست."
+},
+{
+  "id": "es_parroco_001",
+  "word": "párroco",
+  "variants": ["párroco", "párrocos"],
+  "meaning": "کشیش مسئول یک کلیسا یا منطقه مذهبی",
+  "pronunciation": "پارّوکو",
+  "example": "El párroco habló con la gente.",
+  "example_translation": "کشیش با مردم صحبت کرد."
+},
+{
+  "id": "es_cubo_001",
+  "word": "cubo",
+  "variants": ["cubo", "cubos"],
+  "meaning": "سطل",
+  "pronunciation": "کوبو",
+  "example": "El cubo está lleno de agua.",
+  "example_translation": "سطل پر از آب است."
+},
+{
+  "id": "es_agua_001",
+  "word": "agua",
+  "variants": ["agua"],
+  "meaning": "آب",
+  "pronunciation": "آگوا",
+  "example": "Necesito un poco de agua.",
+  "example_translation": "کمی آب لازم دارم."
+},
+{
+  "id": "es_hisopo_001",
+  "word": "hisopo",
+  "variants": ["hisopo", "hisopos"],
+  "meaning": "آب‌پاش یا وسیله پاشیدن آب مقدس در مراسم مذهبی",
+  "pronunciation": "ایسوپو",
+  "example": "El sacerdote usó un hisopo.",
+  "example_translation": "کشیش از آب‌پاش مذهبی استفاده کرد."
+},
+{
+  "id": "es_en_cambio_001",
+  "word": "en cambio",
+  "variants": ["en cambio"],
+  "meaning": "در مقابل، از سوی دیگر",
+  "pronunciation": "اِن کامبیو",
+  "example": "Yo estudio; él, en cambio, trabaja.",
+  "example_translation": "من درس می‌خوانم؛ اما او کار می‌کند."
+},
+{
+  "id": "es_gusto_001",
+  "word": "gusto",
+  "variants": ["gusto", "gustos"],
+  "meaning": "سلیقه، ذوق",
+  "pronunciation": "گوستو",
+  "example": "Tenemos gustos diferentes.",
+  "example_translation": "ما سلیقه‌های متفاوتی داریم."
+},
+{
+  "id": "es_macabro_001",
+  "word": "macabro",
+  "variants": ["macabro", "macabra", "macabros", "macabras"],
+  "meaning": "هولناک، مرگ‌محور",
+  "pronunciation": "ماکابرو",
+  "example": "Era una historia macabra.",
+  "example_translation": "داستانی هولناک بود."
+},
+{
+  "id": "es_construir_001",
+  "word": "construir",
+  "variants": ["construir", "construido"],
+  "meaning": "ساختن، بنا کردن",
+  "pronunciation": "کونستروئیر",
+  "example": "Construyeron un edificio.",
+  "example_translation": "آن‌ها ساختمانی ساختند."
+},
+{
+  "id": "es_cementerio_001",
+  "word": "cementerio",
+  "variants": ["cementerio", "cementerios"],
+  "meaning": "قبرستان",
+  "pronunciation": "سِمِنتِریو",
+  "example": "El cementerio está lejos.",
+  "example_translation": "قبرستان دور است."
+},
+{
+  "id": "es_sepულcro_001",
+  "word": "sepulcro",
+  "variants": ["sepulcro", "sepulcros"],
+  "meaning": "مقبره، آرامگاه",
+  "pronunciation": "سِپولکرو",
+  "example": "Visitaron un sepulcro antiguo.",
+  "example_translation": "آن‌ها از یک مقبره قدیمی بازدید کردند."
+},
+{
+  "id": "es_trasladar_001",
+  "word": "trasladar",
+  "variants": ["trasladar", "trasladado", "trasladados"],
+  "meaning": "جابه‌جا کردن، انتقال دادن",
+  "pronunciation": "تراسلادار",
+  "example": "Tuvieron que trasladar los muebles.",
+  "example_translation": "آن‌ها مجبور شدند وسایل را جابه‌جا کنند."
+},
+{
+  "id": "es_cadaver_001",
+  "word": "cadáver",
+  "variants": ["cadáver", "cadáveres"],
+  "meaning": "جسد",
+  "pronunciation": "کادابِر",
+  "example": "La palabra cadáver aparece en el texto.",
+  "example_translation": "واژه جسد در متن آمده است."
+},
+{
+  "id": "es_hueso_001",
+  "word": "hueso",
+  "variants": ["hueso", "huesos"],
+  "meaning": "استخوان",
+  "pronunciation": "وئِسو",
+  "example": "El cuerpo tiene muchos huesos.",
+  "example_translation": "بدن استخوان‌های زیادی دارد."
+},
+{
+  "id": "es_cuerpo_001",
+  "word": "cuerpo",
+  "variants": ["cuerpo", "cuerpos"],
+  "meaning": "بدن، پیکر",
+  "pronunciation": "کوئِرپو",
+  "example": "El cuerpo necesita descanso.",
+  "example_translation": "بدن به استراحت نیاز دارد."
+},
+{
+  "id": "es_recien_001",
+  "word": "recién",
+  "variants": ["recién"],
+  "meaning": "به‌تازگی، تازه",
+  "pronunciation": "رِسیِن",
+  "example": "Llegó recién.",
+  "example_translation": "او همین حالا رسید."
+},
+{
+  "id": "es_descripcion_001",
+  "word": "descripción",
+  "variants": ["descripción", "descripciones"],
+  "meaning": "توصیف، شرح",
+  "pronunciation": "دِسکریپسیون",
+  "example": "La descripción fue clara.",
+  "example_translation": "توصیف واضح بود."
+},
+{
+  "id": "es_traslado_001",
+  "word": "traslado",
+  "variants": ["traslado", "traslados"],
+  "meaning": "جابه‌جایی، انتقال",
+  "pronunciation": "تراسلادو",
+  "example": "El traslado fue rápido.",
+  "example_translation": "جابه‌جایی سریع بود."
+},
+{
+  "id": "es_sin_duda_001",
+  "word": "sin duda",
+  "variants": ["sin duda"],
+  "meaning": "بدون شک",
+  "pronunciation": "سین دودا",
+  "example": "Sin duda, es importante.",
+  "example_translation": "بدون شک مهم است."
+},
+{
+  "id": "es_ardor_001",
+  "word": "ardor",
+  "variants": ["ardor"],
+  "meaning": "شور و حرارت، اشتیاق شدید",
+  "pronunciation": "آردور",
+  "example": "Habló con ardor.",
+  "example_translation": "با شور و حرارت صحبت کرد."
+},
+{
+  "id": "es_medieval_001",
+  "word": "medieval",
+  "variants": ["medieval", "medievales"],
+  "meaning": "قرون‌وسطایی",
+  "pronunciation": "مِدیِبال",
+  "example": "Es un edificio medieval.",
+  "example_translation": "این یک ساختمان قرون‌وسطایی است."
+},
+{
+  "id": "es_tierra_001",
+  "word": "tierra",
+  "variants": ["tierra", "tierras"],
+  "meaning": "خاک، زمین",
+  "pronunciation": "تیِرا",
+  "example": "La tierra está húmeda.",
+  "example_translation": "خاک مرطوب است."
+},
+{
+  "id": "es_trozo_001",
+  "word": "trozo",
+  "variants": ["trozo", "trozos"],
+  "meaning": "تکه، قطعه",
+  "pronunciation": "تروثو",
+  "example": "Queda un trozo de madera.",
+  "example_translation": "یک تکه چوب باقی مانده است."
+},
+{
+  "id": "es_habito_001",
+  "word": "hábito",
+  "variants": ["hábito", "hábitos"],
+  "meaning": "لباس مذهبی، عادت",
+  "pronunciation": "آبیتو",
+  "example": "El monje llevaba un hábito.",
+  "example_translation": "راهب لباس مذهبی پوشیده بود."
+},
+{
+  "id": "es_podrido_001",
+  "word": "podrido",
+  "variants": ["podrido", "podrida", "podridos", "podridas"],
+  "meaning": "پوسیده، گندیده",
+  "pronunciation": "پودریدو",
+  "example": "La madera está podrida.",
+  "example_translation": "چوب پوسیده است."
+},
+{
+  "id": "es_madera_001",
+  "word": "madera",
+  "variants": ["madera"],
+  "meaning": "چوب",
+  "pronunciation": "مادِرا",
+  "example": "La mesa es de madera.",
+  "example_translation": "میز از چوب ساخته شده است."
+},
+{
+  "id": "es_ataud_001",
+  "word": "ataúd",
+  "variants": ["ataúd", "ataúdes"],
+  "meaning": "تابوت",
+  "pronunciation": "آتائود",
+  "example": "La palabra ataúd aparece en el relato.",
+  "example_translation": "واژه تابوت در روایت آمده است."
+},
+{
+  "id": "es_pabulo_001",
+  "word": "pábulo",
+  "variants": ["pábulo"],
+  "meaning": "خوراک یا زمینه برای چیزی؛ در اینجا به معنای دستاویز و ماده اولیه برای صحبت",
+  "pronunciation": "پابولو",
+  "example": "Eso dio pábulo a los rumores.",
+  "example_translation": "آن موضوع به شایعات دامن زد."
+},
+{
+  "id": "es_charla_001",
+  "word": "charla",
+  "variants": ["charla", "charlas"],
+  "meaning": "گپ، گفت‌وگو",
+  "pronunciation": "چارلا",
+  "example": "Tuvimos una charla interesante.",
+  "example_translation": "گفت‌وگوی جالبی داشتیم."
+},
+{
+  "id": "es_pintoresco_001",
+  "word": "pintoresco",
+  "variants": ["pintoresco", "pintoresca", "pintorescos", "pintorescas"],
+  "meaning": "رنگارنگ، جالب و عجیب",
+  "pronunciation": "پینتورِسکو",
+  "example": "Es un pueblo pintoresco.",
+  "example_translation": "این روستایی دیدنی و جالب است."
+},
+{
+  "id": "es_relatar_001",
+  "word": "relatar",
+  "variants": ["relatar", "relataba"],
+  "meaning": "روایت کردن، تعریف کردن",
+  "pronunciation": "رِلاتار",
+  "example": "Le gusta relatar historias.",
+  "example_translation": "او دوست دارد داستان تعریف کند."
+},
+{
+  "id": "es_enterrar_001",
+  "word": "enterrar",
+  "variants": ["enterrar", "enterrado", "enterrada"],
+  "meaning": "دفن کردن، به خاک سپردن",
+  "pronunciation": "اِنترار",
+  "example": "El cuerpo fue enterrado.",
+  "example_translation": "جسد دفن شد."
+},
+{
+  "id": "es_detalle_001",
+  "word": "detalle",
+  "variants": ["detalle", "detalles"],
+  "meaning": "جزئیات",
+  "pronunciation": "دِتایه",
+  "example": "Recuerdo cada detalle.",
+  "example_translation": "هر جزئیاتی را به یاد دارم."
+},
+{
+  "id": "es_terrible_001",
+  "word": "terrible",
+  "variants": ["terrible", "terribles"],
+  "meaning": "وحشتناک، بسیار بد",
+  "pronunciation": "تِریبل",
+  "example": "Fue una experiencia terrible.",
+  "example_translation": "تجربه وحشتناکی بود."
+},
+{
+  "id": "es_sencillo_001",
+  "word": "sencillo",
+  "variants": ["sencillo", "sencilla", "sencillos", "sencillas"],
+  "meaning": "ساده، بی‌تکلف",
+  "pronunciation": "سِنسـییو",
+  "example": "Es una persona sencilla.",
+  "example_translation": "او فردی ساده و بی‌تکلف است."
+},
+{
+  "id": "es_pelo_001",
+  "word": "pelo",
+  "variants": ["pelo", "pelos"],
+  "meaning": "مو",
+  "pronunciation": "پِلو",
+  "example": "Tiene el pelo corto.",
+  "example_translation": "موهای کوتاهی دارد."
+},
+{
+  "id": "es_punta_001",
+  "word": "punta",
+  "variants": ["punta", "puntas"],
+  "meaning": "نوک، سر؛ در عبارت ponerse los pelos de punta یعنی مو به تن سیخ شدن",
+  "pronunciation": "پونتا",
+  "example": "La historia me puso los pelos de punta.",
+  "example_translation": "داستان مو به تنم سیخ کرد."
+},
+
+{
+  "id": "es_brillante_001",
+  "word": "brillante",
+  "variants": ["brillante", "brillantes"],
+  "meaning": "درخشان، برجسته",
+  "pronunciation": "بری‌یانته",
+  "example": "Es un científico brillante.",
+  "example_translation": "او یک دانشمند برجسته است."
+},
+{
+  "id": "es_cientifico_001",
+  "word": "científico",
+  "variants": ["científico", "científica", "científicos", "científicas"],
+  "meaning": "دانشمند، علمی",
+  "pronunciation": "سیِنتیفیکو",
+  "example": "Muchos científicos trabajan aquí.",
+  "example_translation": "دانشمندان زیادی اینجا کار می‌کنند."
+},
+{
+  "id": "es_decada_001",
+  "word": "década",
+  "variants": ["década", "décadas"],
+  "meaning": "دهه",
+  "pronunciation": "دِکادا",
+  "example": "Vivió allí durante una década.",
+  "example_translation": "او به مدت یک دهه آنجا زندگی کرد."
+},
+{
+  "id": "es_investigar_001",
+  "word": "investigar",
+  "variants": ["investigar", "investigó", "investigando"],
+  "meaning": "تحقیق کردن، بررسی کردن",
+  "pronunciation": "این‌بِستیگار",
+  "example": "Quiero investigar este tema.",
+  "example_translation": "می‌خواهم درباره این موضوع تحقیق کنم."
+},
+{
+  "id": "es_generacion_001",
+  "word": "generación",
+  "variants": ["generación", "generaciones"],
+  "meaning": "نسل",
+  "pronunciation": "خِنِراسیون",
+  "example": "Una nueva generación de tecnología.",
+  "example_translation": "نسل جدیدی از فناوری."
+},
+{
+  "id": "es_inteligencia_001",
+  "word": "inteligencia",
+  "variants": ["inteligencia"],
+  "meaning": "هوش",
+  "pronunciation": "اینتِلیخِنسیـا",
+  "example": "La inteligencia artificial avanza.",
+  "example_translation": "هوش مصنوعی پیشرفت می‌کند."
+},
+{
+  "id": "es_artificial_001",
+  "word": "artificial",
+  "variants": ["artificial", "artificiales"],
+  "meaning": "مصنوعی",
+  "pronunciation": "آرتیفِسیال",
+  "example": "Es un corazón artificial.",
+  "example_translation": "این یک قلب مصنوعی است."
+},
+{
+  "id": "es_corazon_001",
+  "word": "corazón",
+  "variants": ["corazón", "corazones"],
+  "meaning": "قلب",
+  "pronunciation": "کوراسون",
+  "example": "El corazón es importante.",
+  "example_translation": "قلب مهم است."
+},
+{
+  "id": "es_capaz_001",
+  "word": "capaz",
+  "variants": ["capaz", "capaces"],
+  "meaning": "قادر، توانا",
+  "pronunciation": "کاپاس",
+  "example": "Es capaz de aprender.",
+  "example_translation": "او قادر به یادگیری است."
+},
+{
+  "id": "es_adaptarse_001",
+  "word": "adaptarse",
+  "variants": ["adaptarse", "adaptar"],
+  "meaning": "سازگار شدن، تطبیق دادن",
+  "pronunciation": "آداپتارسِه",
+  "example": "Puede adaptarse al cambio.",
+  "example_translation": "می‌تواند با تغییر سازگار شود."
+},
+{
+  "id": "es_dueno_001",
+  "word": "dueño",
+  "variants": ["dueño", "dueña", "dueños", "dueñas"],
+  "meaning": "صاحب، مالک",
+  "pronunciation": "دوئِنیو",
+  "example": "El dueño del perro está aquí.",
+  "example_translation": "صاحب سگ اینجاست."
+},
+{
+  "id": "es_imposible_001",
+  "word": "imposible",
+  "variants": ["imposible", "imposibles"],
+  "meaning": "غیرممکن",
+  "pronunciation": "ایمپوسیبل",
+  "example": "Nada es imposible.",
+  "example_translation": "هیچ‌چیزی غیرممکن نیست."
+},
+{
+  "id": "es_mantener_001",
+  "word": "mantener",
+  "variants": ["mantener", "mantenerse"],
+  "meaning": "حفظ کردن، نگه داشتن",
+  "pronunciation": "مانتِنِر",
+  "example": "Debemos mantener la calma.",
+  "example_translation": "باید آرامش خود را حفظ کنیم."
+},
+{
+  "id": "es_vivo_001",
+  "word": "vivo",
+  "variants": ["vivo", "viva", "vivos", "vivas"],
+  "meaning": "زنده",
+  "pronunciation": "بیبو",
+  "example": "El paciente está vivo.",
+  "example_translation": "بیمار زنده است."
+},
+{
+  "id": "es_acuerdo_001",
+  "word": "acuerdo",
+  "variants": ["acuerdo"],
+  "meaning": "موافقت، توافق",
+  "pronunciation": "آکوئردو",
+  "example": "Estoy de acuerdo contigo.",
+  "example_translation": "با تو موافقم."
+},
+{
+  "id": "es_copia_001",
+  "word": "copia",
+  "variants": ["copia", "copias"],
+  "meaning": "کپی، نسخه",
+  "pronunciation": "کوپیا",
+  "example": "Esta es una copia del documento.",
+  "example_translation": "این یک نسخه از سند است."
+},
+{
+  "id": "es_invento_001",
+  "word": "invento",
+  "variants": ["invento", "inventos"],
+  "meaning": "اختراع",
+  "pronunciation": "این‌بِنتو",
+  "example": "Este invento es increíble.",
+  "example_translation": "این اختراع باورنکردنی است."
+},
+{
+  "id": "es_dispositivo_001",
+  "word": "dispositivo",
+  "variants": ["dispositivo", "dispositivos"],
+  "meaning": "دستگاه",
+  "pronunciation": "دیسپوسیتیبو",
+  "example": "El dispositivo funciona bien.",
+  "example_translation": "دستگاه خوب کار می‌کند."
+},
+{
+  "id": "es_latido_001",
+  "word": "latido",
+  "variants": ["latido", "latidos"],
+  "meaning": "ضربان قلب",
+  "pronunciation": "لاتیدو",
+  "example": "Puedo escuchar los latidos.",
+  "example_translation": "می‌توانم ضربان‌ها را بشنوم."
+},
+{
+  "id": "es_detectar_001",
+  "word": "detectar",
+  "variants": ["detectar", "detectó", "detectando"],
+  "meaning": "تشخیص دادن، شناسایی کردن",
+  "pronunciation": "دِتِکتار",
+  "example": "El sistema puede detectar errores.",
+  "example_translation": "سیستم می‌تواند خطاها را تشخیص دهد."
+},
+{
+  "id": "es_modificar_001",
+  "word": "modificar",
+  "variants": ["modificar", "modifica"],
+  "meaning": "تغییر دادن، اصلاح کردن",
+  "pronunciation": "مودیفیکار",
+  "example": "Podemos modificar el diseño.",
+  "example_translation": "می‌توانیم طراحی را تغییر دهیم."
+},
+{
+  "id": "es_funcionamiento_001",
+  "word": "funcionamiento",
+  "variants": ["funcionamiento"],
+  "meaning": "عملکرد، طرز کار",
+  "pronunciation": "فونکیونامیِنتو",
+  "example": "El funcionamiento es sencillo.",
+  "example_translation": "عملکرد آن ساده است."
+},
+{
+  "id": "es_estado_001",
+  "word": "estado",
+  "variants": ["estado", "estados"],
+  "meaning": "وضعیت، حالت",
+  "pronunciation": "اِستادو",
+  "example": "Su estado es estable.",
+  "example_translation": "وضعیت او پایدار است."
+},
+{
+  "id": "es_comunidad_001",
+  "word": "comunidad",
+  "variants": ["comunidad", "comunidades"],
+  "meaning": "جامعه، اجتماع",
+  "pronunciation": "کومونیداد",
+  "example": "La comunidad científica.",
+  "example_translation": "جامعه علمی."
+},
+{
+  "id": "es_avanzado_001",
+  "word": "avanzado",
+  "variants": ["avanzado", "avanzada", "avanzados", "avanzadas"],
+  "meaning": "پیشرفته",
+  "pronunciation": "آبان‌سادو",
+  "example": "Es una máquina avanzada.",
+  "example_translation": "این یک ماشین پیشرفته است."
+},
+{
+  "id": "es_maquina_001",
+  "word": "máquina",
+  "variants": ["máquina", "máquinas"],
+  "meaning": "ماشین، دستگاه",
+  "pronunciation": "ماکینا",
+  "example": "La máquina funciona perfectamente.",
+  "example_translation": "ماشین کاملاً درست کار می‌کند."
+},
+{
+  "id": "es_prueba_001",
+  "word": "prueba",
+  "variants": ["prueba", "pruebas"],
+  "meaning": "آزمایش، امتحان",
+  "pronunciation": "پروئبا",
+  "example": "La primera prueba fue exitosa.",
+  "example_translation": "اولین آزمایش موفق بود."
+},
+{
+  "id": "es_paciente_001",
+  "word": "paciente",
+  "variants": ["paciente", "pacientes"],
+  "meaning": "بیمار",
+  "pronunciation": "پاسیِنته",
+  "example": "El paciente está descansando.",
+  "example_translation": "بیمار در حال استراحت است."
+},
+{
+  "id": "es_enfermedad_001",
+  "word": "enfermedad",
+  "variants": ["enfermedad", "enfermedades"],
+  "meaning": "بیماری",
+  "pronunciation": "اِنفِرمِداد",
+  "example": "Tiene una enfermedad.",
+  "example_translation": "او یک بیماری دارد."
+},
+{
+  "id": "es_cardiaco_001",
+  "word": "cardíaco",
+  "variants": ["cardíaco", "cardíaca", "cardíacos", "cardíacas"],
+  "meaning": "قلبی، مربوط به قلب",
+  "pronunciation": "کاردیاکو",
+  "example": "Tiene un problema cardíaco.",
+  "example_translation": "او یک مشکل قلبی دارد."
+},
+{
+  "id": "es_incurable_001",
+  "word": "incurable",
+  "variants": ["incurable", "incurables"],
+  "meaning": "درمان‌ناپذیر",
+  "pronunciation": "اینکورابل",
+  "example": "Es una enfermedad incurable.",
+  "example_translation": "این یک بیماری درمان‌ناپذیر است."
+},
+{
+  "id": "es_aceptar_001",
+  "word": "aceptar",
+  "variants": ["aceptar", "aceptó"],
+  "meaning": "پذیرفتن، قبول کردن",
+  "pronunciation": "آسِپتار",
+  "example": "Aceptó la invitación.",
+  "example_translation": "او دعوت را پذیرفت."
+},
+{
+  "id": "es_participar_001",
+  "word": "participar",
+  "variants": ["participar"],
+  "meaning": "شرکت کردن",
+  "pronunciation": "پارتیسیپار",
+  "example": "Quiero participar en el proyecto.",
+  "example_translation": "می‌خواهم در پروژه شرکت کنم."
+},
+{
+  "id": "es_experimento_001",
+  "word": "experimento",
+  "variants": ["experimento", "experimentos"],
+  "meaning": "آزمایش علمی",
+  "pronunciation": "اِکسپِریمِنتو",
+  "example": "El experimento fue interesante.",
+  "example_translation": "آزمایش جالب بود."
+},
+{
+  "id": "es_operacion_001",
+  "word": "operación",
+  "variants": ["operación", "operaciones"],
+  "meaning": "عمل جراحی، عملیات",
+  "pronunciation": "اوپِراسیون",
+  "example": "La operación terminó bien.",
+  "example_translation": "عمل جراحی به‌خوبی تمام شد."
+},
+{
+  "id": "es_debil_001",
+  "word": "débil",
+  "variants": ["débil", "débiles"],
+  "meaning": "ضعیف",
+  "pronunciation": "دِبیل",
+  "example": "Habló con una voz débil.",
+  "example_translation": "با صدای ضعیفی صحبت کرد."
+},
+{
+  "id": "es_recuperar_001",
+  "word": "recuperar",
+  "variants": ["recuperar", "recuperó", "recuperando"],
+  "meaning": "بهبود یافتن، بازیابی کردن",
+  "pronunciation": "رِکوپِرار",
+  "example": "Quiere recuperar su salud.",
+  "example_translation": "می‌خواهد سلامتی خود را بازیابد."
+},
+{
+  "id": "es_comportamiento_001",
+  "word": "comportamiento",
+  "variants": ["comportamiento", "comportamientos"],
+  "meaning": "رفتار",
+  "pronunciation": "کومپورتامیِنتو",
+  "example": "Su comportamiento es extraño.",
+  "example_translation": "رفتارش عجیب است."
+},
+{
+  "id": "es_inesperado_001",
+  "word": "inesperado",
+  "variants": ["inesperado", "inesperada", "inesperados", "inesperadas"],
+  "meaning": "غیرمنتظره",
+  "pronunciation": "اینِسپِرادو",
+  "example": "Fue un resultado inesperado.",
+  "example_translation": "نتیجه غیرمنتظره‌ای بود."
+},
+{
+  "id": "es_perder_001",
+  "word": "perder",
+  "variants": ["perder", "perdió", "perdido"],
+  "meaning": "گم کردن، از دست دادن",
+  "pronunciation": "پِردِر",
+  "example": "No quiero perder mi libro.",
+  "example_translation": "نمی‌خواهم کتابم را گم کنم."
+},
+{
+  "id": "es_viejo_001",
+  "word": "viejo",
+  "variants": ["viejo", "vieja", "viejos", "viejas"],
+  "meaning": "قدیمی، پیر",
+  "pronunciation": "بیِخو",
+  "example": "Encontré una fotografía vieja.",
+  "example_translation": "یک عکس قدیمی پیدا کردم."
+},
+{
+  "id": "es_llorar_001",
+  "word": "llorar",
+  "variants": ["llorar", "llorando"],
+  "meaning": "گریه کردن",
+  "pronunciation": "یورار",
+  "example": "No quiero llorar.",
+  "example_translation": "نمی‌خواهم گریه کنم."
+},
+{
+  "id": "es_quedarse_001",
+  "word": "quedarse",
+  "variants": ["quedarse", "quedó"],
+  "meaning": "ماندن، باقی ماندن",
+  "pronunciation": "کِدارسِه",
+  "example": "Se quedó en casa.",
+  "example_translation": "او در خانه ماند."
+},
+{
+  "id": "es_quieto_001",
+  "word": "quieto",
+  "variants": ["quieto", "quieta", "quietos", "quietas"],
+  "meaning": "بی‌حرکت، ساکت",
+  "pronunciation": "کیِتو",
+  "example": "El niño se quedó quieto.",
+  "example_translation": "بچه بی‌حرکت ماند."
+},
+{
+  "id": "es_pantalla_001",
+  "word": "pantalla",
+  "variants": ["pantalla", "pantallas"],
+  "meaning": "صفحه نمایش",
+  "pronunciation": "پانتایا",
+  "example": "Mira la pantalla.",
+  "example_translation": "به صفحه نمایش نگاه کن."
+},
+{
+  "id": "es_error_001",
+  "word": "error",
+  "variants": ["error", "errores"],
+  "meaning": "خطا، اشتباه",
+  "pronunciation": "اِرور",
+  "example": "No encontré ningún error.",
+  "example_translation": "هیچ خطایی پیدا نکردم."
+},
+{
+  "id": "es_mensaje_001",
+  "word": "mensaje",
+  "variants": ["mensaje", "mensajes"],
+  "meaning": "پیام",
+  "pronunciation": "مِنساخه",
+  "example": "Recibí un mensaje.",
+  "example_translation": "یک پیام دریافت کردم."
+},
+{
+  "id": "es_sentimiento_001",
+  "word": "sentimiento",
+  "variants": ["sentimiento", "sentimientos"],
+  "meaning": "احساس، عاطفه",
+  "pronunciation": "سِنتیمیِنتو",
+  "example": "Es un sentimiento especial.",
+  "example_translation": "این یک احساس خاص است."
+},
+{
+  "id": "es_describir_001",
+  "word": "describir",
+  "variants": ["describir", "describió"],
+  "meaning": "توصیف کردن",
+  "pronunciation": "دِسکری‌بیر",
+  "example": "Puedes describir lo que pasó.",
+  "example_translation": "می‌توانی چیزی را که اتفاق افتاد توصیف کنی."
+},
+
+{
+  "id": "es_viernes_001",
+  "word": "viernes",
+  "variants": ["viernes"],
+  "meaning": "جمعه",
+  "pronunciation": "بیِرنِس",
+  "example": "El viernes voy al parque.",
+  "example_translation": "جمعه به پارک می‌روم."
+},
+{
+  "id": "es_tarde_001",
+  "word": "tarde",
+  "variants": ["tarde", "tardes"],
+  "meaning": "بعدازظهر، عصر",
+  "pronunciation": "تارده",
+  "example": "Estudio por la tarde.",
+  "example_translation": "بعدازظهر درس می‌خوانم."
+},
+{
+  "id": "es_melodia_001",
+  "word": "melodía",
+  "variants": ["melodía", "melodías"],
+  "meaning": "ملودی، آهنگ",
+  "pronunciation": "مِلُدیا",
+  "example": "Esta melodía es bonita.",
+  "example_translation": "این ملودی زیباست."
+},
+{
+  "id": "es_sonido_001",
+  "word": "sonido",
+  "variants": ["sonido", "sonidos"],
+  "meaning": "صدا",
+  "pronunciation": "سونیدو",
+  "example": "Escuché un sonido extraño.",
+  "example_translation": "صدای عجیبی شنیدم."
+},
+{
+  "id": "es_diferente_001",
+  "word": "diferente",
+  "variants": ["diferente", "diferentes"],
+  "meaning": "متفاوت، متفاوت بودن",
+  "pronunciation": "دیفِرِنته",
+  "example": "Tu idea es diferente.",
+  "example_translation": "ایده تو متفاوت است."
+},
+{
+  "id": "es_guitarra_001",
+  "word": "guitarra",
+  "variants": ["guitarra", "guitarras"],
+  "meaning": "گیتار",
+  "pronunciation": "گیتارا",
+  "example": "Toco la guitarra.",
+  "example_translation": "گیتار می‌نوازم."
+},
+{
+  "id": "es_dejar_001",
+  "word": "dejar",
+  "variants": ["dejar", "dejó"],
+  "meaning": "گذاشتن، رها کردن، دست کشیدن",
+  "pronunciation": "دِخار",
+  "example": "Dejó de tocar.",
+  "example_translation": "دست از نواختن کشید."
+},
+{
+  "id": "es_alrededor_001",
+  "word": "alrededor",
+  "variants": ["alrededor"],
+  "meaning": "اطراف، دور و بر",
+  "pronunciation": "آلرِدِدور",
+  "example": "Miró alrededor.",
+  "example_translation": "به اطراف نگاه کرد."
+},
+{
+  "id": "es_arbol_001",
+  "word": "árbol",
+  "variants": ["árbol", "árboles"],
+  "meaning": "درخت",
+  "pronunciation": "آربول",
+  "example": "El chico está bajo un árbol.",
+  "example_translation": "پسر زیر یک درخت است."
+},
+{
+  "id": "es_mezclar_001",
+  "word": "mezclar",
+  "variants": ["mezclar", "mezclarse"],
+  "meaning": "ترکیب کردن، مخلوط شدن",
+  "pronunciation": "مِسکلار",
+  "example": "Podemos mezclar las ideas.",
+  "example_translation": "می‌توانیم ایده‌ها را ترکیب کنیم."
+},
+{
+  "id": "es_darse_cuenta_001",
+  "word": "darse cuenta",
+  "variants": ["darse cuenta"],
+  "meaning": "متوجه شدن، پی بردن",
+  "pronunciation": "دارسه کوئنتا",
+  "example": "No me di cuenta.",
+  "example_translation": "متوجه نشدم."
+},
+{
+  "id": "es_ambos_001",
+  "word": "ambos",
+  "variants": ["ambos", "ambas"],
+  "meaning": "هر دو",
+  "pronunciation": "آمبوس",
+  "example": "Ambos estudian música.",
+  "example_translation": "هر دوی آن‌ها موسیقی می‌خوانند."
+},
+{
+  "id": "es_crear_001",
+  "word": "crear",
+  "variants": ["crear", "creando"],
+  "meaning": "خلق کردن، ایجاد کردن",
+  "pronunciation": "کرِآر",
+  "example": "Quiero crear una canción.",
+  "example_translation": "می‌خواهم یک آهنگ خلق کنم."
+},
+{
+  "id": "es_quedarse_001",
+  "word": "quedarse",
+  "variants": ["quedarse", "quedaron"],
+  "meaning": "ماندن، باقی ماندن",
+  "pronunciation": "کِدارسه",
+  "example": "Nos quedamos en silencio.",
+  "example_translation": "در سکوت ماندیم."
+},
+{
+  "id": "es_silencio_001",
+  "word": "silencio",
+  "variants": ["silencio"],
+  "meaning": "سکوت",
+  "pronunciation": "سیلِنسیو",
+  "example": "Todo quedó en silencio.",
+  "example_translation": "همه‌چیز در سکوت فرو رفت."
+},
+{
+  "id": "es_planear_001",
+  "word": "planear",
+  "variants": ["planear", "planeado"],
+  "meaning": "برنامه‌ریزی کردن",
+  "pronunciation": "پلانِآر",
+  "example": "No estaba planeado.",
+  "example_translation": "برنامه‌ریزی نشده بود."
+},
+{
+  "id": "es_reirse_001",
+  "word": "reírse",
+  "variants": ["reírse", "rio"],
+  "meaning": "خندیدن",
+  "pronunciation": "رِیرسه",
+  "example": "Ella se rio mucho.",
+  "example_translation": "او خیلی خندید."
+},
+{
+  "id": "es_sonar_002",
+  "word": "sonar",
+  "variants": ["suena"],
+  "meaning": "به نظر رسیدن، صدا دادن",
+  "pronunciation": "سونار",
+  "example": "La canción suena bien.",
+  "example_translation": "آهنگ خوب به نظر می‌رسد."
+},
+{
+  "id": "es_bastante_001",
+  "word": "bastante",
+  "variants": ["bastante", "bastantes"],
+  "meaning": "نسبتاً، به‌اندازه کافی، خیلی",
+  "pronunciation": "باستانته",
+  "example": "Suena bastante bien.",
+  "example_translation": "خیلی خوب به نظر می‌رسد."
+},
+{
+  "id": "es_lado_001",
+  "word": "lado",
+  "variants": ["lado", "lados"],
+  "meaning": "طرف، سمت، کنار",
+  "pronunciation": "لادو",
+  "example": "Está a mi lado.",
+  "example_translation": "کنار من است."
+},
+{
+  "id": "es_casi_001",
+  "word": "casi",
+  "variants": ["casi"],
+  "meaning": "تقریباً",
+  "pronunciation": "کاسی",
+  "example": "Casi todos vienen.",
+  "example_translation": "تقریباً همه می‌آیند."
+},
+{
+  "id": "es_explicar_001",
+  "word": "explicar",
+  "variants": ["explicar", "explicó"],
+  "meaning": "توضیح دادن",
+  "pronunciation": "اِکسپلیکَر",
+  "example": "Me explicó la historia.",
+  "example_translation": "داستان را برایم توضیح داد."
+},
+{
+  "id": "es_miedo_001",
+  "word": "miedo",
+  "variants": ["miedo"],
+  "meaning": "ترس",
+  "pronunciation": "میِدو",
+  "example": "Tengo miedo de hablar.",
+  "example_translation": "از صحبت کردن می‌ترسم."
+},
+{
+  "id": "es_mostrar_001",
+  "word": "mostrar",
+  "variants": ["mostrar", "mostrar"],
+  "meaning": "نشان دادن",
+  "pronunciation": "موسترار",
+  "example": "Quiero mostrar mi trabajo.",
+  "example_translation": "می‌خواهم کارم را نشان دهم."
+},
+{
+  "id": "es_persona_001",
+  "word": "persona",
+  "variants": ["persona", "personas"],
+  "meaning": "شخص، انسان",
+  "pronunciation": "پِرسونا",
+  "example": "Es una buena persona.",
+  "example_translation": "او شخص خوبی است."
+},
+{
+  "id": "es_parecer_001",
+  "word": "parecer",
+  "variants": ["parecer", "parece", "parecía"],
+  "meaning": "به نظر رسیدن",
+  "pronunciation": "پارِسِر",
+  "example": "Parece muy seguro.",
+  "example_translation": "خیلی مطمئن به نظر می‌رسد."
+},
+{
+  "id": "es_seguro_001",
+  "word": "seguro",
+  "variants": ["seguro", "segura", "seguros", "seguras"],
+  "meaning": "مطمئن، بااعتمادبه‌نفس، امن",
+  "pronunciation": "سِگورو",
+  "example": "Estoy seguro de mi decisión.",
+  "example_translation": "از تصمیمم مطمئن هستم."
+},
+{
+  "id": "es_fuera_001",
+  "word": "fuera",
+  "variants": ["fuera"],
+  "meaning": "بیرون، خارج",
+  "pronunciation": "فوئرا",
+  "example": "Parece seguro por fuera.",
+  "example_translation": "از بیرون مطمئن به نظر می‌رسد."
+},
+{
+  "id": "es_duda_001",
+  "word": "duda",
+  "variants": ["duda", "dudas"],
+  "meaning": "شک، تردید",
+  "pronunciation": "دودا",
+  "example": "Tengo muchas dudas.",
+  "example_translation": "شک‌های زیادی دارم."
+},
+{
+  "id": "es_perfectamente_001",
+  "word": "perfectamente",
+  "variants": ["perfectamente"],
+  "meaning": "کاملاً، به‌طور کامل",
+  "pronunciation": "پِرفِکتامِنته",
+  "example": "Entiendo perfectamente.",
+  "example_translation": "کاملاً متوجه می‌شوم."
+},
+{
+  "id": "es_siguiente_001",
+  "word": "siguiente",
+  "variants": ["siguiente", "siguientes"],
+  "meaning": "بعدی، آینده",
+  "pronunciation": "سیگیِنته",
+  "example": "La siguiente semana.",
+  "example_translation": "هفته بعد."
+},
+{
+  "id": "es_dificultad_001",
+  "word": "dificultad",
+  "variants": ["dificultad", "dificultades"],
+  "meaning": "سختی، دشواری",
+  "pronunciation": "دیفیکولتاد",
+  "example": "Todos tenemos dificultades.",
+  "example_translation": "همه ما دشواری‌هایی داریم."
+},
+{
+  "id": "es_convertirse_001",
+  "word": "convertirse",
+  "variants": ["convertirse"],
+  "meaning": "تبدیل شدن",
+  "pronunciation": "کونبِرتیرسه",
+  "example": "Quiero convertirme en artista.",
+  "example_translation": "می‌خواهم هنرمند شوم."
+},
+{
+  "id": "es_artista_001",
+  "word": "artista",
+  "variants": ["artista", "artistas"],
+  "meaning": "هنرمند",
+  "pronunciation": "آرتیستا",
+  "example": "Ella es una artista.",
+  "example_translation": "او یک هنرمند است."
+},
+{
+  "id": "es_componer_001",
+  "word": "componer",
+  "variants": ["componer", "compongo"],
+  "meaning": "آهنگ ساختن، آهنگسازی کردن",
+  "pronunciation": "کومپونِر",
+  "example": "Quiero componer canciones.",
+  "example_translation": "می‌خواهم آهنگ بسازم."
+},
+{
+  "id": "es_propio_001",
+  "word": "propio",
+  "variants": ["propio", "propia", "propios", "propias"],
+  "meaning": "خود، متعلق به خود",
+  "pronunciation": "پروپیو",
+  "example": "Escribo mis propias canciones.",
+  "example_translation": "آهنگ‌های خودم را می‌نویسم."
+},
+{
+  "id": "es_escenario_001",
+  "word": "escenario",
+  "variants": ["escenario", "escenarios"],
+  "meaning": "صحنه، جایگاه اجرا",
+  "pronunciation": "اِسِناریو",
+  "example": "Quiero tocar en un escenario.",
+  "example_translation": "می‌خواهم روی صحنه بنوازم."
+},
+{
+  "id": "es_deber_001",
+  "word": "deber",
+  "variants": ["deberíamos"],
+  "meaning": "باید، می‌بایست",
+  "pronunciation": "دِبِر",
+  "example": "Deberíamos practicar juntos.",
+  "example_translation": "باید با هم تمرین کنیم."
+},
+{
+  "id": "es_volver_001",
+  "word": "volver",
+  "variants": ["volver", "volvieron"],
+  "meaning": "برگشتن، دوباره انجام دادن",
+  "pronunciation": "بولبِر",
+  "example": "Volvieron al parque.",
+  "example_translation": "آن‌ها به پارک برگشتند."
+},
+{
+  "id": "es_parque_001",
+  "word": "parque",
+  "variants": ["parque", "parques"],
+  "meaning": "پارک",
+  "pronunciation": "پارکِه",
+  "example": "Vamos al parque.",
+  "example_translation": "به پارک می‌رویم."
+},
+{
+  "id": "es_semana_001",
+  "word": "semana",
+  "variants": ["semana", "semanas"],
+  "meaning": "هفته",
+  "pronunciation": "سِمانا",
+  "example": "Nos vemos cada semana.",
+  "example_translation": "هر هفته همدیگر را می‌بینیم."
+},
+{
+  "id": "es_encuentro_001",
+  "word": "encuentro",
+  "variants": ["encuentro", "encuentros"],
+  "meaning": "ملاقات، دیدار",
+  "pronunciation": "اِنکوئنترو",
+  "example": "Fue un encuentro especial.",
+  "example_translation": "این یک ملاقات ویژه بود."
+},
+{
+  "id": "es_casual_001",
+  "word": "casual",
+  "variants": ["casual", "casuales"],
+  "meaning": "اتفاقی، تصادفی",
+  "pronunciation": "کاسوآل",
+  "example": "Fue un encuentro casual.",
+  "example_translation": "یک ملاقات اتفاقی بود."
+},
+{
+  "id": "es_desconocido_001",
+  "word": "desconocido",
+  "variants": ["desconocido", "desconocida", "desconocidos", "desconocidas"],
+  "meaning": "ناشناس، ناآشنا",
+  "pronunciation": "دِسکونوسیدو",
+  "example": "Eran músicos desconocidos.",
+  "example_translation": "آن‌ها موسیقیدان‌های ناشناسی بودند."
+},
+{
+  "id": "es_amistad_001",
+  "word": "amistad",
+  "variants": ["amistad", "amistades"],
+  "meaning": "دوستی",
+  "pronunciation": "آمیستاد",
+  "example": "Nuestra amistad es importante.",
+  "example_translation": "دوستی ما مهم است."
+},
+{
+  "id": "es_basado_001",
+  "word": "basado",
+  "variants": ["basado", "basada", "basados", "basadas"],
+  "meaning": "مبتنی، بر پایه",
+  "pronunciation": "باسادو",
+  "example": "Una amistad basada en la confianza.",
+  "example_translation": "دوستی‌ای بر پایه اعتماد."
+},
+{
+  "id": "es_pasion_001",
+  "word": "pasión",
+  "variants": ["pasión", "pasiones"],
+  "meaning": "علاقه شدید، اشتیاق",
+  "pronunciation": "پاسیون",
+  "example": "La música es mi pasión.",
+  "example_translation": "موسیقی علاقه و اشتیاق من است."
+},
+{
+  "id": "es_comun_001",
+  "word": "común",
+  "variants": ["común", "comunes"],
+  "meaning": "مشترک، معمول",
+  "pronunciation": "کومون",
+  "example": "Tenemos una pasión común.",
+  "example_translation": "ما علاقه مشترکی داریم."
+},
+{
+  "id": "es_aparecer_001",
+  "word": "aparecer",
+  "variants": ["aparecer", "aparecen"],
+  "meaning": "ظاهر شدن، پیدا شدن",
+  "pronunciation": "آپارسِر",
+  "example": "Algunas personas aparecen de repente.",
+  "example_translation": "بعضی افراد ناگهان ظاهر می‌شوند."
+},
+{
+  "id": "es_llegar_002",
+  "word": "llegar",
+  "variants": ["llegar", "llegan"],
+  "meaning": "رسیدن",
+  "pronunciation": "یِگار",
+  "example": "A veces llegan sin avisar.",
+  "example_translation": "گاهی بدون خبر قبلی می‌رسند."
+},
+{
+  "id": "es_simplemente_001",
+  "word": "simplemente",
+  "variants": ["simplemente"],
+  "meaning": "به سادگی، فقط",
+  "pronunciation": "سیمپلِمِنته",
+  "example": "Simplemente quiero tocar.",
+  "example_translation": "فقط می‌خواهم بنوازم."
+},
+{
+  "id": "es_realmente_001",
+  "word": "realmente",
+  "variants": ["realmente"],
+  "meaning": "واقعاً، در حقیقت",
+  "pronunciation": "رِالمِنته",
+  "example": "No sé qué significa realmente.",
+  "example_translation": "نمی‌دانم واقعاً چه معنایی دارد."
+},
+  {
+    "id": "a1_dia_001",
+    "word": "día",
+    "variants": ["día", "días"],
+    "meaning": "روز",
+    "pronunciation": "دیا",
+    "example": "Hoy es un buen día.",
+    "example_translation": "امروز روز خوبی است."
+  },
+  {
+    "id": "a1_conocer_001",
+    "word": "conocer",
+    "variants": ["conocer", "conoceré"],
+    "meaning": "آشنا شدن، ملاقات کردن",
+    "pronunciation": "کونوسِر",
+    "example": "Quiero conocer a tu familia.",
+    "example_translation": "می‌خواهم با خانواده‌ات آشنا شوم."
+  },
+  {
+    "id": "a1_familia_001",
+    "word": "familia",
+    "variants": ["familia", "familias"],
+    "meaning": "خانواده",
+    "pronunciation": "فامیلیا",
+    "example": "Mi familia es grande.",
+    "example_translation": "خانواده من بزرگ است."
+  },
+  {
+    "id": "a1_amigo_001",
+    "word": "amigo",
+    "variants": ["amigo", "amiga", "amigos", "amigas"],
+    "meaning": "دوست",
+    "pronunciation": "آمیگو",
+    "example": "Tengo muchos amigos.",
+    "example_translation": "دوستان زیادی دارم."
+  },
+  {
+    "id": "a1_mundo_001",
+    "word": "mundo",
+    "variants": ["mundo"],
+    "meaning": "دنیا، جهان",
+    "pronunciation": "موندو",
+    "example": "El mundo es grande.",
+    "example_translation": "دنیا بزرگ است."
+  },
+  {
+    "id": "a1_verano_001",
+    "word": "verano",
+    "variants": ["verano"],
+    "meaning": "تابستان",
+    "pronunciation": "بِرانو",
+    "example": "Me gusta el verano.",
+    "example_translation": "من تابستان را دوست دارم."
+  },
+  {
+    "id": "a1_invierno_001",
+    "word": "invierno",
+    "variants": ["invierno"],
+    "meaning": "زمستان",
+    "pronunciation": "اینبیِرنو",
+    "example": "El invierno es frío.",
+    "example_translation": "زمستان سرد است."
+  },
+  {
+    "id": "a1_frio_001",
+    "word": "frío",
+    "variants": ["frío", "fría", "fríos", "frías"],
+    "meaning": "سرد",
+    "pronunciation": "فریو",
+    "example": "El agua está fría.",
+    "example_translation": "آب سرد است."
+  },
+  {
+    "id": "a1_todo_001",
+    "word": "todo",
+    "variants": ["todo", "toda", "todos", "todas"],
+    "meaning": "همه، تمام",
+    "pronunciation": "تودو",
+    "example": "Todos están aquí.",
+    "example_translation": "همه اینجا هستند."
+  },
+  {
+    "id": "a1_ir_001",
+    "word": "ir",
+    "variants": ["ir", "fueron", "voy", "va"],
+    "meaning": "رفتن",
+    "pronunciation": "ایر",
+    "example": "Voy a casa.",
+    "example_translation": "به خانه می‌روم."
+  },
+  {
+    "id": "a1_agua_001",
+    "word": "agua",
+    "variants": ["agua"],
+    "meaning": "آب",
+    "pronunciation": "آگوا",
+    "example": "Quiero agua.",
+    "example_translation": "آب می‌خواهم."
+  },
+  {
+    "id": "a1_caliente_001",
+    "word": "caliente",
+    "variants": ["caliente", "calientes"],
+    "meaning": "گرم",
+    "pronunciation": "کالیِنته",
+    "example": "El café está caliente.",
+    "example_translation": "قهوه گرم است."
+  },
+  {
+    "id": "a1_lugar_001",
+    "word": "lugar",
+    "variants": ["lugar", "lugares"],
+    "meaning": "مکان، جا",
+    "pronunciation": "لوگار",
+    "example": "Este lugar es bonito.",
+    "example_translation": "این مکان زیباست."
+  },
+  {
+    "id": "a1_mucho_001",
+    "word": "mucho",
+    "variants": ["mucho", "mucha", "muchos", "muchas"],
+    "meaning": "زیاد، بسیار",
+    "pronunciation": "موچو",
+    "example": "Tengo mucho trabajo.",
+    "example_translation": "کار زیادی دارم."
+  },
+  {
+    "id": "a1_pez_001",
+    "word": "pez",
+    "variants": ["pez", "peces"],
+    "meaning": "ماهی",
+    "pronunciation": "پِس",
+    "example": "Hay muchos peces en el agua.",
+    "example_translation": "ماهی‌های زیادی در آب هستند."
+  },
+  {
+    "id": "a1_comer_001",
+    "word": "comer",
+    "variants": ["comer", "comiendo"],
+    "meaning": "خوردن",
+    "pronunciation": "کومِر",
+    "example": "Me gusta comer fruta.",
+    "example_translation": "دوست دارم میوه بخورم."
+  },
+  {
+    "id": "a1_estar_001",
+    "word": "estar",
+    "variants": ["estar", "estoy", "estás", "está"],
+    "meaning": "بودن، قرار داشتن",
+    "pronunciation": "اِستار",
+    "example": "Estoy contigo.",
+    "example_translation": "من با تو هستم."
+  },
+  {
+    "id": "a1_seguir_001",
+    "word": "seguir",
+    "variants": ["seguir", "sígueme", "seguiré"],
+    "meaning": "دنبال کردن",
+    "pronunciation": "سِگیر",
+    "example": "Voy a seguirte.",
+    "example_translation": "دنبالت می‌آیم."
+  },
+  {
+    "id": "a1_primero_001",
+    "word": "primero",
+    "variants": ["primero", "primera"],
+    "meaning": "اول، ابتدا",
+    "pronunciation": "پریمِرو",
+    "example": "Primero voy a comer.",
+    "example_translation": "اول غذا می‌خورم."
+  },
+  {
+    "id": "a1_ensenar_001",
+    "word": "enseñar",
+    "variants": ["enseñar", "enséñame"],
+    "meaning": "یاد دادن، آموزش دادن",
+    "pronunciation": "اِنسِنیار",
+    "example": "Puedes enseñarme español.",
+    "example_translation": "می‌توانی به من اسپانیایی یاد بدهی."
+  },
+  {
+    "id": "a1_entrar_001",
+    "word": "entrar",
+    "variants": ["entrar", "entró"],
+    "meaning": "وارد شدن",
+    "pronunciation": "اِنترار",
+    "example": "Quiero entrar.",
+    "example_translation": "می‌خواهم وارد شوم."
+  },
+  {
+    "id": "a1_nadar_001",
+    "word": "nadar",
+    "variants": ["nadar", "nadando", "nadó"],
+    "meaning": "شنا کردن",
+    "pronunciation": "نادار",
+    "example": "Me gusta nadar.",
+    "example_translation": "شنا کردن را دوست دارم."
+  },
+  {
+    "id": "a1_pronto_001",
+    "word": "pronto",
+    "variants": ["pronto"],
+    "meaning": "به‌زودی، زود",
+    "pronunciation": "پرونتو",
+    "example": "Vuelvo pronto.",
+    "example_translation": "زود برمی‌گردم."
+  },
+  {
+    "id": "a1_poder_001",
+    "word": "poder",
+    "variants": ["poder", "puedo", "puede", "pudo", "podremos"],
+    "meaning": "توانستن",
+    "pronunciation": "پودِر",
+    "example": "Puedo ayudarte.",
+    "example_translation": "می‌توانم به تو کمک کنم."
+  },
+  {
+    "id": "a1_vivir_001",
+    "word": "vivir",
+    "variants": ["vivir", "vivo", "vivir"],
+    "meaning": "زندگی کردن",
+    "pronunciation": "بیبیر",
+    "example": "Vivo en una ciudad pequeña.",
+    "example_translation": "در یک شهر کوچک زندگی می‌کنم."
+  },
+  {
+    "id": "a1_ver_001",
+    "word": "ver",
+    "variants": ["ver", "veré"],
+    "meaning": "دیدن",
+    "pronunciation": "بِر",
+    "example": "Quiero ver el mar.",
+    "example_translation": "می‌خواهم دریا را ببینم."
+  },
+  {
+    "id": "a1_mover_001",
+    "word": "mover",
+    "variants": ["mover", "moverse"],
+    "meaning": "حرکت دادن، تکان خوردن",
+    "pronunciation": "مووِر",
+    "example": "No puedo moverme.",
+    "example_translation": "نمی‌توانم حرکت کنم."
+  },
+  {
+    "id": "a1_cabeza_001",
+    "word": "cabeza",
+    "variants": ["cabeza"],
+    "meaning": "سر",
+    "pronunciation": "کابِسا",
+    "example": "Me duele la cabeza.",
+    "example_translation": "سرم درد می‌کند."
+  },
+  {
+    "id": "a1_feliz_001",
+    "word": "feliz",
+    "variants": ["feliz", "felices"],
+    "meaning": "خوشحال",
+    "pronunciation": "فِلیس",
+    "example": "Soy feliz contigo.",
+    "example_translation": "با تو خوشحالم."
+  },
+  {
+    "id": "a1_aqui_001",
+    "word": "aquí",
+    "variants": ["aquí"],
+    "meaning": "اینجا",
+    "pronunciation": "آکی",
+    "example": "Estoy aquí.",
+    "example_translation": "من اینجا هستم."
+  },
+  {
+    "id": "a1_juntos_001",
+    "word": "junto",
+    "variants": ["junto", "junta", "juntos", "juntas"],
+    "meaning": "با هم، کنار هم",
+    "pronunciation": "خونتو",
+    "example": "Vivimos juntos.",
+    "example_translation": "ما با هم زندگی می‌کنیم."
+  },
+  {
+    "id": "a1_adios_001",
+    "word": "adiós",
+    "variants": ["adiós"],
+    "meaning": "خداحافظ",
+    "pronunciation": "آدیوس",
+    "example": "Dijo adiós a su amigo.",
+    "example_translation": "با دوستش خداحافظی کرد."
+  },
+{
+  "id": "es_padre_001",
+  "word": "padre",
+  "variants": ["padre", "padres"],
+  "meaning": "پدر، والد",
+  "pronunciation": "پادرِه",
+  "example": "Mis padres cocinan juntos.",
+  "example_translation": "والدینم با هم آشپزی می‌کنند."
+},
+{
+  "id": "es_cocinar_001",
+  "word": "cocinar",
+  "variants": ["cocinar", "cocinando"],
+  "meaning": "آشپزی کردن",
+  "pronunciation": "کوسینار",
+  "example": "Me gusta cocinar.",
+  "example_translation": "آشپزی کردن را دوست دارم."
+},
+{
+  "id": "es_sobre_todo_001",
+  "word": "sobre todo",
+  "variants": ["sobre todo"],
+  "meaning": "به‌خصوص، مخصوصاً",
+  "pronunciation": "سوبره تودو",
+  "example": "Me gusta la fruta, sobre todo las fresas.",
+  "example_translation": "میوه را دوست دارم، مخصوصاً توت‌فرنگی."
+},
+{
+  "id": "es_fin_de_semana_001",
+  "word": "fin de semana",
+  "variants": ["fin de semana", "fines de semana"],
+  "meaning": "آخر هفته",
+  "pronunciation": "فین دِ سِمانا",
+  "example": "Descanso los fines de semana.",
+  "example_translation": "آخر هفته‌ها استراحت می‌کنم."
+},
+{
+  "id": "es_ensenar_001",
+  "word": "enseñar",
+  "variants": ["enseñar", "enseñan"],
+  "meaning": "آموزش دادن، یاد دادن",
+  "pronunciation": "اِنسِنیار",
+  "example": "Mis padres me enseñan a cocinar.",
+  "example_translation": "والدینم آشپزی را به من یاد می‌دهند."
+},
+{
+  "id": "es_plato_001",
+  "word": "plato",
+  "variants": ["plato", "platos"],
+  "meaning": "غذا، بشقاب",
+  "pronunciation": "پلاتو",
+  "example": "Preparo un plato sencillo.",
+  "example_translation": "یک غذای ساده آماده می‌کنم."
+},
+{
+  "id": "es_sencillo_001",
+  "word": "sencillo",
+  "variants": ["sencillo", "sencilla", "sencillos", "sencillas"],
+  "meaning": "ساده",
+  "pronunciation": "سِنسیو",
+  "example": "Es una receta sencilla.",
+  "example_translation": "این یک دستور غذایی ساده است."
+},
+{
+  "id": "es_ensalada_001",
+  "word": "ensalada",
+  "variants": ["ensalada", "ensaladas"],
+  "meaning": "سالاد",
+  "pronunciation": "اِنسالادا",
+  "example": "Me gusta preparar ensaladas.",
+  "example_translation": "دوست دارم سالاد درست کنم."
+},
+{
+  "id": "es_bocadillo_001",
+  "word": "bocadillo",
+  "variants": ["bocadillo", "bocadillos"],
+  "meaning": "ساندویچ",
+  "pronunciation": "بوکادیو",
+  "example": "Quiero un bocadillo.",
+  "example_translation": "یک ساندویچ می‌خواهم."
+},
+{
+  "id": "es_arroz_001",
+  "word": "arroz",
+  "variants": ["arroz"],
+  "meaning": "برنج",
+  "pronunciation": "آرُس",
+  "example": "Cocinamos arroz para comer.",
+  "example_translation": "برای غذا برنج می‌پزیم."
+},
+{
+  "id": "es_escoger_001",
+  "word": "escoger",
+  "variants": ["escoger", "escogemos"],
+  "meaning": "انتخاب کردن",
+  "pronunciation": "اِسکوهِر",
+  "example": "Puedes escoger la fruta.",
+  "example_translation": "می‌توانی میوه را انتخاب کنی."
+},
+{
+  "id": "es_ingrediente_001",
+  "word": "ingrediente",
+  "variants": ["ingrediente", "ingredientes"],
+  "meaning": "ماده اولیه، مواد تشکیل‌دهنده",
+  "pronunciation": "اینگرِدیِنته",
+  "example": "Necesitamos ingredientes frescos.",
+  "example_translation": "به مواد اولیه تازه نیاز داریم."
+},
+{
+  "id": "es_fresco_001",
+  "word": "fresco",
+  "variants": ["fresco", "fresca", "frescos", "frescas"],
+  "meaning": "تازه، خنک",
+  "pronunciation": "فرِسکو",
+  "example": "La fruta está fresca.",
+  "example_translation": "میوه تازه است."
+},
+{
+  "id": "es_cortar_001",
+  "word": "cortar",
+  "variants": ["cortar", "cortarlos"],
+  "meaning": "بریدن، خرد کردن",
+  "pronunciation": "کورتار",
+  "example": "Voy a cortar las verduras.",
+  "example_translation": "می‌خواهم سبزیجات را خرد کنم."
+},
+{
+  "id": "es_cuidado_001",
+  "word": "cuidado",
+  "variants": ["cuidado"],
+  "meaning": "مراقبت، دقت",
+  "pronunciation": "کویدادو",
+  "example": "Hazlo con cuidado.",
+  "example_translation": "این کار را با دقت انجام بده."
+},
+{
+  "id": "es_divertido_001",
+  "word": "divertido",
+  "variants": ["divertido", "divertida", "divertidos", "divertidas"],
+  "meaning": "سرگرم‌کننده، جالب",
+  "pronunciation": "دیبِرتیدو",
+  "example": "Cocinar juntos es divertido.",
+  "example_translation": "آشپزی کردن با هم سرگرم‌کننده است."
+},
+{
+  "id": "es_colaborar_001",
+  "word": "colaborar",
+  "variants": ["colaborar", "colaboramos"],
+  "meaning": "همکاری کردن",
+  "pronunciation": "کولابورار",
+  "example": "Todos colaboramos en casa.",
+  "example_translation": "همه در خانه همکاری می‌کنیم."
+},
+{
+  "id": "es_comida_001",
+  "word": "comida",
+  "variants": ["comida", "comidas"],
+  "meaning": "غذا، وعده غذایی",
+  "pronunciation": "کومیدا",
+  "example": "La comida está lista.",
+  "example_translation": "غذا آماده است."
+},
+{
+  "id": "es_poner_001",
+  "word": "poner",
+  "variants": ["poner", "ponemos"],
+  "meaning": "گذاشتن، قرار دادن",
+  "pronunciation": "پونِر",
+  "example": "Ponemos los platos en la mesa.",
+  "example_translation": "بشقاب‌ها را روی میز می‌گذاریم."
+},
+{
+  "id": "es_mesa_001",
+  "word": "mesa",
+  "variants": ["mesa", "mesas"],
+  "meaning": "میز",
+  "pronunciation": "مِسا",
+  "example": "La mesa está preparada.",
+  "example_translation": "میز آماده شده است."
+},
+{
+  "id": "es_comer_001",
+  "word": "comer",
+  "variants": ["comer", "comemos"],
+  "meaning": "غذا خوردن",
+  "pronunciation": "کومِر",
+  "example": "Comemos juntos.",
+  "example_translation": "با هم غذا می‌خوریم."
+},
+{
+  "id": "es_orgulloso_001",
+  "word": "orgulloso",
+  "variants": ["orgulloso", "orgullosa", "orgullosos", "orgullosas"],
+  "meaning": "مفتخر، سربلند",
+  "pronunciation": "اورگویوسو",
+  "example": "Estoy orgulloso de mi familia.",
+  "example_translation": "به خانواده‌ام افتخار می‌کنم."
+},
+{
+  "id": "es_rico_001",
+  "word": "rico",
+  "variants": ["rico", "rica", "ricos", "ricas"],
+  "meaning": "خوشمزه، لذیذ",
+  "pronunciation": "ریکو",
+  "example": "La comida está rica.",
+  "example_translation": "غذا خوشمزه است."
+},
+{
+  "id": "es_receta_001",
+  "word": "receta",
+  "variants": ["receta", "recetas"],
+  "meaning": "دستور پخت غذا",
+  "pronunciation": "رِسِتا",
+  "example": "Esta receta es fácil.",
+  "example_translation": "این دستور پخت آسان است."
+},
+{
+  "id": "es_equipo_001",
+  "word": "equipo",
+  "variants": ["equipo", "equipos"],
+  "meaning": "تیم، گروه",
+  "pronunciation": "اِکیپو",
+  "example": "Trabajamos en equipo.",
+  "example_translation": "ما به صورت گروهی کار می‌کنیم."
+},
+{
+  "id": "es_además_001",
+  "word": "además",
+  "variants": ["además"],
+  "meaning": "علاوه بر این، همچنین",
+  "pronunciation": "آدِماس",
+  "example": "Además, quiero aprender.",
+  "example_translation": "علاوه بر این، می‌خواهم یاد بگیرم."
+},
+{
+  "id": "es_saber_001",
+  "word": "saber",
+  "variants": ["saber", "saber cocinar"],
+  "meaning": "دانستن، بلد بودن",
+  "pronunciation": "سابِر",
+  "example": "Quiero saber cocinar.",
+  "example_translation": "می‌خواهم آشپزی بلد باشم."
+},
+{
+  "id": "es_futuro_001",
+  "word": "futuro",
+  "variants": ["futuro"],
+  "meaning": "آینده",
+  "pronunciation": "فوتورو",
+  "example": "Pienso en mi futuro.",
+  "example_translation": "به آینده‌ام فکر می‌کنم."
+},
+{
+  "id": "es_familia_001",
+  "word": "familia",
+  "variants": ["familia", "familias"],
+  "meaning": "خانواده",
+  "pronunciation": "فامیلیا",
+  "example": "Me gusta pasar tiempo con mi familia.",
+  "example_translation": "دوست دارم با خانواده‌ام وقت بگذرانم."
+},
+
+{
+  "id": "es_avanzar_001",
+  "word": "avanzar",
+  "variants": ["avanzar"],
+  "meaning": "پیشرفت کردن، جلو رفتن",
+  "pronunciation": "آبانسار",
+  "example": "Quiero avanzar poco a poco.",
+  "example_translation": "می‌خواهم کم‌کم پیشرفت کنم."
+},
+{
+  "id": "es_persona_001",
+  "word": "persona",
+  "variants": ["persona", "personas"],
+  "meaning": "شخص، انسان",
+  "pronunciation": "پِرسونا",
+  "example": "Cada persona es diferente.",
+  "example_translation": "هر انسانی متفاوت است."
+},
+{
+  "id": "es_mejorar_001",
+  "word": "mejorar",
+  "variants": ["mejorar", "mejoramos"],
+  "meaning": "بهتر شدن، پیشرفت کردن",
+  "pronunciation": "مِخورار",
+  "example": "Tenemos que mejorar.",
+  "example_translation": "ما باید پیشرفت کنیم."
+},
+{
+  "id": "es_perfecto_001",
+  "word": "perfecto",
+  "variants": ["perfecto", "perfecta", "perfectos", "perfectas"],
+  "meaning": "کامل، بی‌نقص",
+  "pronunciation": "پِرفِکتو",
+  "example": "No tenemos que ser perfectos.",
+  "example_translation": "لازم نیست بی‌نقص باشیم."
+},
+{
+  "id": "es_edificio_001",
+  "word": "edificio",
+  "variants": ["edificio", "edificios"],
+  "meaning": "ساختمان",
+  "pronunciation": "اِدیفیسیو",
+  "example": "El edificio es grande.",
+  "example_translation": "ساختمان بزرگ است."
+},
+{
+  "id": "es_carrera_001",
+  "word": "carrera",
+  "variants": ["carrera", "carreras"],
+  "meaning": "رشته تحصیلی، حرفه",
+  "pronunciation": "کارِرا",
+  "example": "Estudio una carrera de diseño.",
+  "example_translation": "در رشته طراحی تحصیل می‌کنم."
+},
+{
+  "id": "es_compartir_001",
+  "word": "compartir",
+  "variants": ["compartir", "compartiendo"],
+  "meaning": "به اشتراک گذاشتن، تقسیم کردن",
+  "pronunciation": "کومپارتیر",
+  "example": "Me gusta compartir ideas.",
+  "example_translation": "دوست دارم ایده‌ها را به اشتراک بگذارم."
+},
+{
+  "id": "es_curiosidad_001",
+  "word": "curiosidad",
+  "variants": ["curiosidad"],
+  "meaning": "کنجکاوی",
+  "pronunciation": "کوریوسی‌داد",
+  "example": "Miró alrededor con curiosidad.",
+  "example_translation": "با کنجکاوی اطراف را نگاه کرد."
+},
+{
+  "id": "es_interesado_001",
+  "word": "interesado",
+  "variants": ["interesado", "interesada", "interesados", "interesadas"],
+  "meaning": "علاقه‌مند",
+  "pronunciation": "اینترِسادو",
+  "example": "Estoy interesado en tecnología.",
+  "example_translation": "به تکنولوژی علاقه‌مند هستم."
+},
+{
+  "id": "es_diseno_001",
+  "word": "diseño",
+  "variants": ["diseño", "diseños"],
+  "meaning": "طراحی",
+  "pronunciation": "دیسِنیو",
+  "example": "Estudio diseño.",
+  "example_translation": "طراحی می‌خوانم."
+},
+{
+  "id": "es_ayudar_001",
+  "word": "ayudar",
+  "variants": ["ayudar", "ayudarnos"],
+  "meaning": "کمک کردن",
+  "pronunciation": "آیودار",
+  "example": "Podemos ayudarnos.",
+  "example_translation": "می‌توانیم به هم کمک کنیم."
+},
+{
+  "id": "es_equipo_001",
+  "word": "equipo",
+  "variants": ["equipo", "equipos"],
+  "meaning": "تیم، گروه",
+  "pronunciation": "اِکیپو",
+  "example": "Tenemos un buen equipo.",
+  "example_translation": "ما تیم خوبی داریم."
+},
+{
+  "id": "es_entender_001",
+  "word": "entender",
+  "variants": ["entender", "entendió"],
+  "meaning": "فهمیدن، درک کردن",
+  "pronunciation": "اِنتِندِر",
+  "example": "Daniel entendió algo importante.",
+  "example_translation": "دنیل چیز مهمی را فهمید."
+},
+{
+  "id": "es_asistir_001",
+  "word": "asistir",
+  "variants": ["asistir"],
+  "meaning": "حضور یافتن، شرکت کردن",
+  "pronunciation": "آسیستیر",
+  "example": "Asistir a clases.",
+  "example_translation": "در کلاس‌ها شرکت کردن."
+},
+{
+  "id": "es_recuerdo_001",
+  "word": "recuerdo",
+  "variants": ["recuerdo", "recuerdos"],
+  "meaning": "خاطره",
+  "pronunciation": "رِکوئردو",
+  "example": "Crear nuevos recuerdos.",
+  "example_translation": "خاطرات جدید ساختن."
+},
+{
+  "id": "es_reunion_001",
+  "word": "reunión",
+  "variants": ["reunión", "reuniones"],
+  "meaning": "جلسه، گردهمایی",
+  "pronunciation": "رِاونیون",
+  "example": "La reunión terminó.",
+  "example_translation": "جلسه تمام شد."
+},
+{
+  "id": "es_lider_001",
+  "word": "líder",
+  "variants": ["líder", "líderes"],
+  "meaning": "رهبر، مسئول گروه",
+  "pronunciation": "لیدِر",
+  "example": "El líder del club anunció algo.",
+  "example_translation": "مسئول باشگاه چیزی را اعلام کرد."
+},
+{
+  "id": "es_anunciar_001",
+  "word": "anunciar",
+  "variants": ["anunciar", "anunció"],
+  "meaning": "اعلام کردن",
+  "pronunciation": "آنونسیار",
+  "example": "El profesor anunció una noticia.",
+  "example_translation": "استاد خبری را اعلام کرد."
+},
+{
+  "id": "es_presentacion_001",
+  "word": "presentación",
+  "variants": ["presentación", "presentaciones"],
+  "meaning": "ارائه، معرفی",
+  "pronunciation": "پرِزِنتاسیون",
+  "example": "Tenemos una presentación.",
+  "example_translation": "ما یک ارائه داریم."
+},
+{
+  "id": "es_reto_001",
+  "word": "reto",
+  "variants": ["reto", "retos"],
+  "meaning": "چالش",
+  "pronunciation": "رِتو",
+  "example": "Será un nuevo reto.",
+  "example_translation": "یک چالش جدید خواهد بود."
+}
+
+,
+{
+  "id": "es_preocupacion_001",
+  "word": "preocupación",
+  "variants": ["preocupación"],
+  "meaning": "نگرانی",
+  "pronunciation": "پرِئوکوپاسیون",
+  "example": "No siento preocupación.",
+  "example_translation": "احساس نگرانی نمی‌کنم."
+},
+{
+  "id": "es_ventana_001",
+  "word": "ventana",
+  "variants": ["ventana", "ventanas"],
+  "meaning": "پنجره",
+  "pronunciation": "بِنتانا",
+  "example": "Estoy cerca de la ventana.",
+  "example_translation": "نزدیک پنجره هستم."
+},
+{
+  "id": "es_acostumbrar_001",
+  "word": "acostumbrar",
+  "variants": ["acostumbrarme", "acostumbrarse"],
+  "meaning": "عادت کردن",
+  "pronunciation": "آکوستومبرار",
+  "example": "Necesito acostumbrarme.",
+  "example_translation": "باید عادت کنم."
+},
+{
+  "id": "es_semestre_001",
+  "word": "semestre",
+  "variants": ["semestre", "semestres"],
+  "meaning": "ترم تحصیلی، نیم‌سال",
+  "pronunciation": "سِمِسترِه",
+  "example": "Este semestre es importante.",
+  "example_translation": "این ترم مهم است."
+},
+{
+  "id": "es_aplicacion_001",
+  "word": "aplicación",
+  "variants": ["aplicación", "aplicaciones"],
+  "meaning": "برنامه کاربردی، اپلیکیشن",
+  "pronunciation": "آپلیکاسیون",
+  "example": "Quiero crear una aplicación.",
+  "example_translation": "می‌خواهم یک اپلیکیشن بسازم."
+},
+{
+  "id": "es_sorprendido_001",
+  "word": "sorprendido",
+  "variants": ["sorprendido", "sorprendida", "sorprendidos", "sorprendidas"],
+  "meaning": "متعجب، غافلگیرشده",
+  "pronunciation": "سورپرِندیدو",
+  "example": "Daniel estaba sorprendido.",
+  "example_translation": "دنیل متعجب بود."
+},
+{
+  "id": "es_interesante_001",
+  "word": "interesante",
+  "variants": ["interesante", "interesantes"],
+  "meaning": "جالب، جذاب",
+  "pronunciation": "اینترِسانته",
+  "example": "Es una idea interesante.",
+  "example_translation": "این یک ایده جالب است."
+},
+{
+  "id": "es_principio_001",
+  "word": "principio",
+  "variants": ["principio"],
+  "meaning": "ابتدا، آغاز",
+  "pronunciation": "پرینسیپیو",
+  "example": "Al principio era difícil.",
+  "example_translation": "در ابتدا سخت بود."
+},
+{
+  "id": "es_videojuego_001",
+  "word": "videojuego",
+  "variants": ["videojuego", "videojuegos"],
+  "meaning": "بازی ویدیویی",
+  "pronunciation": "بیدِئوخوئگو",
+  "example": "Me gustan los videojuegos.",
+  "example_translation": "من بازی‌های ویدیویی را دوست دارم."
+},
+{
+  "id": "es_unir_001",
+  "word": "unir",
+  "variants": ["unir"],
+  "meaning": "متحد کردن، ترکیب کردن",
+  "pronunciation": "اونیر",
+  "example": "Podemos unir nuestras ideas.",
+  "example_translation": "می‌توانیم ایده‌هایمان را ترکیب کنیم."
+},
+{
+  "id": "es_plan_001",
+  "word": "plan",
+  "variants": ["plan", "planes"],
+  "meaning": "برنامه، نقشه",
+  "pronunciation": "پلان",
+  "example": "Tenemos un nuevo plan.",
+  "example_translation": "ما یک برنامه جدید داریم."
+},
+{
+  "id": "es_escribir_001",
+  "word": "escribir",
+  "variants": ["escribir", "escribiendo"],
+  "meaning": "نوشتن",
+  "pronunciation": "اِسکریبیر",
+  "example": "Estoy escribiendo una historia.",
+  "example_translation": "دارم یک داستان می‌نویسم."
+},
+{
+  "id": "es_voz_001",
+  "word": "voz",
+  "variants": ["voz", "voces"],
+  "meaning": "صدا",
+  "pronunciation": "بوس",
+  "example": "Habló en voz baja.",
+  "example_translation": "با صدای آرام صحبت کرد."
+},
+{
+  "id": "es_escuchar_001",
+  "word": "escuchar",
+  "variants": ["escuchar", "escuchó"],
+  "meaning": "گوش دادن، شنیدن",
+  "pronunciation": "اِسکوچار",
+  "example": "Escucho música.",
+  "example_translation": "به موسیقی گوش می‌دهم."
+},
+{
+  "id": "es_terminar_001",
+  "word": "terminar",
+  "variants": ["terminar", "terminó"],
+  "meaning": "تمام کردن، به پایان رساندن",
+  "pronunciation": "تِرمینار",
+  "example": "Terminé mi trabajo.",
+  "example_translation": "کارم را تمام کردم."
+},
+{
+  "id": "es_mientras_001",
+  "word": "mientras",
+  "variants": ["mientras"],
+  "meaning": "در حالی که، هنگام",
+  "pronunciation": "مینترَس",
+  "example": "Mientras caminaba, pensaba.",
+  "example_translation": "در حالی که راه می‌رفت، فکر می‌کرد."
+},
+{
+  "id": "es_extrano_001",
+  "word": "extraño",
+  "variants": ["extraño", "extraña", "extraños", "extrañas"],
+  "meaning": "عجیب، غریب",
+  "pronunciation": "اِکسترانيو",
+  "example": "Es un lugar extraño.",
+  "example_translation": "این مکان عجیبی است."
+},
+{
+  "id": "es_dificil_001",
+  "word": "difícil",
+  "variants": ["difícil", "difíciles"],
+  "meaning": "سخت، دشوار",
+  "pronunciation": "دیفیسیل",
+  "example": "El examen es difícil.",
+  "example_translation": "امتحان سخت است."
+},
+{
+  "id": "es_crecer_001",
+  "word": "crecer",
+  "variants": ["crecer"],
+  "meaning": "رشد کردن، بزرگ شدن",
+  "pronunciation": "کرِسِر",
+  "example": "Quiero crecer y aprender.",
+  "example_translation": "می‌خواهم رشد کنم و یاد بگیرم."
+},
+{
+  "id": "es_comienzo_001",
+  "word": "comienzo",
+  "variants": ["comienzo"],
+  "meaning": "شروع، آغاز",
+  "pronunciation": "کومیِن‌سو",
+  "example": "Este es solo el comienzo.",
+  "example_translation": "این فقط شروع ماجراست."
+},
+{
+  "id": "es_llegar_001",
+  "word": "llegar",
+  "variants": ["llegar", "llegó"],
+  "meaning": "رسیدن",
+  "pronunciation": "یِگار",
+  "example": "Daniel llegó temprano.",
+  "example_translation": "دنیل زود رسید."
+},
+{
+  "id": "es_sentir_001",
+  "word": "sentir",
+  "variants": ["sentir", "sentía", "sentía", "sintió", "sentirse"],
+  "meaning": "احساس کردن",
+  "pronunciation": "سِنتیر",
+  "example": "Me siento mejor.",
+  "example_translation": "احساس بهتری دارم."
+},
+{
+  "id": "es_entrar_001",
+  "word": "entrar",
+  "variants": ["entrar", "entró"],
+  "meaning": "وارد شدن",
+  "pronunciation": "اِنترار",
+  "example": "Entró al aula.",
+  "example_translation": "وارد کلاس شد."
+},
+{
+  "id": "es_seguir_001",
+  "word": "seguir",
+  "variants": ["seguir", "seguimos"],
+  "meaning": "ادامه دادن، دنبال کردن",
+  "pronunciation": "سِگیر",
+  "example": "Mañana seguimos trabajando.",
+  "example_translation": "فردا به کار کردن ادامه می‌دهیم."
+},
+{
+  "id": "es_habitacion_001",
+  "word": "habitación",
+  "variants": ["habitación", "habitaciones"],
+  "meaning": "اتاق",
+  "pronunciation": "آبیتاسیون",
+  "example": "Mi habitación está limpia.",
+  "example_translation": "اتاقم تمیز است."
+},
+{
+  "id": "es_espacio_001",
+  "word": "espacio",
+  "variants": ["espacio", "espacios"],
+  "meaning": "فضا، مکان",
+  "pronunciation": "اِسپاسیو",
+  "example": "Necesito un espacio tranquilo.",
+  "example_translation": "به یک فضای آرام نیاز دارم."
+},
+{
+  "id": "es_limpio_001",
+  "word": "limpio",
+  "variants": ["limpio", "limpia", "limpios", "limpias"],
+  "meaning": "تمیز",
+  "pronunciation": "لیمپیو",
+  "example": "La cocina está limpia.",
+  "example_translation": "آشپزخانه تمیز است."
+},
+{
+  "id": "es_mente_001",
+  "word": "mente",
+  "variants": ["mente"],
+  "meaning": "ذهن",
+  "pronunciation": "مِنته",
+  "example": "Tengo la mente tranquila.",
+  "example_translation": "ذهن آرامی دارم."
+},
+{
+  "id": "es_cocina_001",
+  "word": "cocina",
+  "variants": ["cocina", "cocinas"],
+  "meaning": "آشپزخانه",
+  "pronunciation": "کوسینا",
+  "example": "Estoy en la cocina.",
+  "example_translation": "من در آشپزخانه هستم."
+},
+{
+  "id": "es_preparar_001",
+  "word": "preparar",
+  "variants": ["preparar", "preparaba"],
+  "meaning": "آماده کردن",
+  "pronunciation": "پرِپارار",
+  "example": "Preparo mi desayuno.",
+  "example_translation": "صبحانه‌ام را آماده می‌کنم."
+},
+{
+  "id": "es_desayuno_001",
+  "word": "desayuno",
+  "variants": ["desayuno", "desayunos"],
+  "meaning": "صبحانه",
+  "pronunciation": "دِسایونو",
+  "example": "El desayuno está listo.",
+  "example_translation": "صبحانه آماده است."
+},
+{
+  "id": "es_pan_001",
+  "word": "pan",
+  "variants": ["pan"],
+  "meaning": "نان",
+  "pronunciation": "پان",
+  "example": "Como pan por la mañana.",
+  "example_translation": "صبح نان می‌خورم."
+},
+{
+  "id": "es_huevo_001",
+  "word": "huevo",
+  "variants": ["huevo", "huevos"],
+  "meaning": "تخم‌مرغ",
+  "pronunciation": "وئِبو",
+  "example": "Como huevos para desayunar.",
+  "example_translation": "برای صبحانه تخم‌مرغ می‌خورم."
+},
+{
+  "id": "es_fruta_001",
+  "word": "fruta",
+  "variants": ["fruta", "frutas"],
+  "meaning": "میوه",
+  "pronunciation": "فروتا",
+  "example": "Me gusta comer fruta.",
+  "example_translation": "دوست دارم میوه بخورم."
+},
+{
+  "id": "es_podcast_001",
+  "word": "podcast",
+  "variants": ["podcast"],
+  "meaning": "پادکست",
+  "pronunciation": "پادکَست",
+  "example": "Escucho un podcast en español.",
+  "example_translation": "به یک پادکست اسپانیایی گوش می‌دهم."
+},
+{
+  "id": "es_salir_001",
+  "word": "salir",
+  "variants": ["salir", "salía", "salía"],
+  "meaning": "بیرون رفتن، خارج شدن",
+  "pronunciation": "سالیر",
+  "example": "Salgo de casa temprano.",
+  "example_translation": "زود از خانه بیرون می‌روم."
+},
+{
+  "id": "es_camino_001",
+  "word": "camino",
+  "variants": ["camino", "caminos"],
+  "meaning": "مسیر، راه",
+  "pronunciation": "کامینو",
+  "example": "El camino es largo.",
+  "example_translation": "مسیر طولانی است."
+},
+{
+  "id": "es_lentamente_001",
+  "word": "lentamente",
+  "variants": ["lentamente"],
+  "meaning": "آهسته، به‌آرامی",
+  "pronunciation": "لِنتامِنته",
+  "example": "Camino lentamente.",
+  "example_translation": "آهسته راه می‌روم."
+},
+{
+  "id": "es_observar_001",
+  "word": "observar",
+  "variants": ["observar", "observar"],
+  "meaning": "مشاهده کردن، نگاه کردن",
+  "pronunciation": "اوبسِربار",
+  "example": "Me gusta observar las calles.",
+  "example_translation": "دوست دارم خیابان‌ها را تماشا کنم."
+},
+{
+  "id": "es_calle_001",
+  "word": "calle",
+  "variants": ["calle", "calles"],
+  "meaning": "خیابان",
+  "pronunciation": "کایه",
+  "example": "La calle está tranquila.",
+  "example_translation": "خیابان آرام است."
+},
+{
+  "id": "es_prisa_001",
+  "word": "prisa",
+  "variants": ["prisa"],
+  "meaning": "عجله",
+  "pronunciation": "پریسا",
+  "example": "No tengo prisa.",
+  "example_translation": "عجله ندارم."
+},
+{
+  "id": "es_intentar_001",
+  "word": "intentar",
+  "variants": ["intentar", "intentaba"],
+  "meaning": "تلاش کردن، سعی کردن",
+  "pronunciation": "اینتِنتار",
+  "example": "Intento aprender español.",
+  "example_translation": "سعی می‌کنم اسپانیایی یاد بگیرم."
+},
+{
+  "id": "es_disfrutar_001",
+  "word": "disfrutar",
+  "variants": ["disfrutar"],
+  "meaning": "لذت بردن",
+  "pronunciation": "دیسفروتار",
+  "example": "Quiero disfrutar el día.",
+  "example_translation": "می‌خواهم از روز لذت ببرم."
+},
+{
+  "id": "es_creatividad_001",
+  "word": "creatividad",
+  "variants": ["creatividad"],
+  "meaning": "خلاقیت",
+  "pronunciation": "کرِاتیبیداد",
+  "example": "Uso mi creatividad.",
+  "example_translation": "از خلاقیتم استفاده می‌کنم."
+},
+{
+  "id": "es_sin_embargo_001",
+  "word": "sin embargo",
+  "variants": ["sin embargo"],
+  "meaning": "با این حال، اما",
+  "pronunciation": "سین اِمبارگو",
+  "example": "Sin embargo, sigo intentando.",
+  "example_translation": "با این حال، همچنان تلاش می‌کنم."
+},
+{
+  "id": "es_algunos_001",
+  "word": "algunos",
+  "variants": ["algunos", "algunas"],
+  "meaning": "بعضی، برخی",
+  "pronunciation": "الگونوس",
+  "example": "Algunos días estudio.",
+  "example_translation": "بعضی روزها درس می‌خوانم."
+},
+{
+  "id": "es_demasiado_001",
+  "word": "demasiado",
+  "variants": ["demasiado", "demasiada", "demasiados", "demasiadas"],
+  "meaning": "بیش از حد، خیلی زیاد",
+  "pronunciation": "دِماسیادو",
+  "example": "Tengo demasiado trabajo.",
+  "example_translation": "کار بیش از حدی دارم."
+},
+{
+  "id": "es_tiempo_001",
+  "word": "tiempo",
+  "variants": ["tiempo", "tiempos"],
+  "meaning": "زمان، وقت",
+  "pronunciation": "تیِمپو",
+  "example": "Organizo mi tiempo.",
+  "example_translation": "زمانم را مدیریت می‌کنم."
+},
+{
+  "id": "es_regresar_001",
+  "word": "regresar",
+  "variants": ["regresar", "regresaba"],
+  "meaning": "برگشتن",
+  "pronunciation": "رِگرِسار",
+  "example": "Regreso a casa por la tarde.",
+  "example_translation": "بعدازظهر به خانه برمی‌گردم."
+},
+{
+  "id": "es_descansar_001",
+  "word": "descansar",
+  "variants": ["descansar", "descansaba"],
+  "meaning": "استراحت کردن",
+  "pronunciation": "دِسکانسار",
+  "example": "Necesito descansar.",
+  "example_translation": "نیاز دارم استراحت کنم."
+},
+{
+  "id": "es_tomar_001",
+  "word": "tomar",
+  "variants": ["tomar", "tomaba"],
+  "meaning": "نوشیدن، گرفتن",
+  "pronunciation": "تومار",
+  "example": "Tomo un té caliente.",
+  "example_translation": "یک چای گرم می‌نوشم."
+},
+{
+  "id": "es_caliente_001",
+  "word": "caliente",
+  "variants": ["caliente", "calientes"],
+  "meaning": "گرم، داغ",
+  "pronunciation": "کالیِنته",
+  "example": "El té está caliente.",
+  "example_translation": "چای گرم است."
+},
+{
+  "id": "es_dedicar_001",
+  "word": "dedicar",
+  "variants": ["dedicar", "dedicaba"],
+  "meaning": "اختصاص دادن",
+  "pronunciation": "دِدیکار",
+  "example": "Dedico una hora a estudiar.",
+  "example_translation": "یک ساعت را به درس خواندن اختصاص می‌دهم."
+},
+{
+  "id": "es_hora_001",
+  "word": "hora",
+  "variants": ["hora", "horas"],
+  "meaning": "ساعت",
+  "pronunciation": "اُرا",
+  "example": "Estudio una hora.",
+  "example_translation": "یک ساعت درس می‌خوانم."
+},
+{
+  "id": "es_practicar_001",
+  "word": "practicar",
+  "variants": ["practicar", "practicaba"],
+  "meaning": "تمرین کردن",
+  "pronunciation": "پراکتیکار",
+  "example": "Practico inglés todos los días.",
+  "example_translation": "هر روز انگلیسی تمرین می‌کنم."
+},
+{
+  "id": "es_fotografia_001",
+  "word": "fotografía",
+  "variants": ["fotografía", "fotografías"],
+  "meaning": "عکاسی، عکس",
+  "pronunciation": "فوتوگرافیا",
+  "example": "Me gusta la fotografía.",
+  "example_translation": "من عکاسی را دوست دارم."
+},
+{
+  "id": "es_escribir_002",
+  "word": "cuaderno",
+  "variants": ["cuaderno", "cuadernos"],
+  "meaning": "دفتر، دفترچه",
+  "pronunciation": "کوآدِرنو",
+  "example": "Escribo en mi cuaderno.",
+  "example_translation": "در دفترم می‌نویسم."
+}
+
+]

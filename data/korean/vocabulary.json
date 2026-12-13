@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "k001",
+    "word": "비",
+    "meaning": "باران",
+    "romanization": "bi",
+    "example": "비가 오는 오후였어요.",
+    "example_translation": "یک بعدازظهر بارانی بود.",
+    "variants": ["비가", "비를"]
+  },
+  {
+    "id": "b047",
+    "word": "시험",
+    "meaning": "امتحان؛ آزمون",
+    "romanization": "siheom",
+    "example": "시험이 얼마 남지 않아서 요즘 매일 도서관에 와서 공부하고 있었어요.",
+    "example_translation": "چون زمان زیادی تا امتحانش نمانده بود، این روزها هر روز به کتابخانه می‌آمد و درس می‌خواند.",
+    "variants": ["시험이"]
+  },
+  {
+    "id": "b048",
+    "word": "얼마",
+    "meaning": "چقدر؛ مقدار کم؛ مدت کوتاه باقی‌مانده",
+    "romanization": "eolma",
+    "example": "시험이 얼마 남지 않아서 요즘 매일 도서관에 와서 공부하고 있었어요.",
+    "example_translation": "چون زمان زیادی تا امتحانش نمانده بود، این روزها هر روز به کتابخانه می‌آمد و درس می‌خواند.",
+    "variants": ["얼마"]
+  },
+  {
+    "id": "b049",
+    "word": "남다",
+    "meaning": "باقی ماندن؛ ماندن",
+    "romanization": "namda",
+    "example": "시험이 얼마 남지 않아서 요즘 매일 도서관에 와서 공부하고 있었어요.",
+    "example_translation": "چون زمان زیادی تا امتحانش نمانده بود، این روزها هر روز به کتابخانه می‌آمد و درس می‌خواند.",
+    "variants": ["남지"]
+  },
+  {
+    "id": "b050",
+    "word": "요즘",
+    "meaning": "این روزها؛ اخیراً",
+    "romanization": "yojeum",
+    "example": "시험이 얼마 남지 않아서 요즘 매일 도서관에 와서 공부하고 있었어요.",
+    "example_translation": "چون زمان زیادی تا امتحانش نمانده بود، این روزها هر روز به کتابخانه می‌آمد و درس می‌خواند.",
+    "variants": ["요즘"]
+  },
+  {
+    "id": "b051",
+    "word": "매일",
+    "meaning": "هر روز",
+    "romanization": "maeil",
+    "example": "시험이 얼마 남지 않아서 요즘 매일 도서관에 와서 공부하고 있었어요.",
+    "example_translation": "چون زمان زیادی تا امتحانش نمانده بود، این روزها هر روز به کتابخانه می‌آمد و درس می‌خواند.",
+    "variants": ["매일"]
+  },
+  {
+    "id": "b052",
+    "word": "노트",
+    "meaning": "دفترچه؛ دفتر یادداشت",
+    "romanization": "noteu",
+    "example": "서연은 책상 위에 노트와 책을 여러 권 펼쳐 놓고 중요한 내용을 정리하고 있었어요.",
+    "example_translation": "سو‌یون چند کتاب و دفتر روی میز گذاشته بود و داشت مطالب مهم را مرتب و خلاصه می‌کرد.",
+    "variants": ["노트와"]
+  },
+  {
+    "id": "b053",
+    "word": "여러",
+    "meaning": "چندین؛ چند",
+    "romanization": "yeoreo",
+    "example": "서연은 책상 위에 노트와 책을 여러 권 펼쳐 놓고 중요한 내용을 정리하고 있었어요.",
+    "example_translation": "سو‌یون چند کتاب و دفتر روی میز گذاشته بود و داشت مطالب مهم را مرتب و خلاصه می‌کرد.",
+    "variants": ["여러"]
+  },
+  {
+    "id": "b054",
+    "word": "펼치다",
+    "meaning": "باز کردن؛ پهن کردن (کتاب، دفتر یا نقشه)",
+    "romanization": "pyeolchida",
+    "example": "서연은 책상 위에 노트와 책을 여러 권 펼쳐 놓고 중요한 내용을 정리하고 있었어요.",
+    "example_translation": "سو‌یون چند کتاب و دفتر روی میز گذاشته بود و داشت مطالب مهم را مرتب و خلاصه می‌کرد.",
+    "variants": ["펼쳐"]
+  },
+  {
+    "id": "b055",
+    "word": "놓다",
+    "meaning": "گذاشتن؛ قرار دادن",
+    "romanization": "nota",
+    "example": "서연은 책상 위에 노트와 책을 여러 권 펼쳐 놓고 중요한 내용을 정리하고 있었어요.",
+    "example_translation": "سو‌یون چند کتاب و دفتر روی میز گذاشته بود و داشت مطالب مهم را مرتب و خلاصه می‌کرد.",
+    "variants": ["놓고"]
+  },
+  {
+    "id": "b056",
+    "word": "중요하다",
+    "meaning": "مهم بودن",
+    "romanization": "jungyohada",
+    "example": "중요한 내용을 정리하고 있었어요.",
+    "example_translation": "داشت مطالب مهم را مرتب و خلاصه می‌کرد.",
+    "variants": ["중요한"]
+  },
+  {
+    "id": "b057",
+    "word": "내용",
+    "meaning": "محتوا؛ مطلب؛ مضمون",
+    "romanization": "naeyong",
+    "example": "중요한 내용을 정리하고 있었어요.",
+    "example_translation": "داشت مطالب مهم را مرتب و خلاصه می‌کرد.",
+    "variants": ["내용을"]
+  },
+  {
+    "id": "b058",
+    "word": "정리하다",
+    "meaning": "مرتب کردن؛ جمع‌بندی و خلاصه کردن",
+    "romanization": "jeongnihada",
+    "example": "중요한 내용을 정리하고 있었어요.",
+    "example_translation": "داشت مطالب مهم را مرتب و خلاصه می‌کرد.",
+    "variants": ["정리하고"]
+  },
+  {
+    "id": "b059",
+    "word": "맞은편",
+    "meaning": "روبه‌رو؛ طرف مقابل",
+    "romanization": "majeunpyeon",
+    "example": "그때 맞은편 자리에 한 남자가 앉았어요.",
+    "example_translation": "همان موقع، پسری روی صندلی روبه‌روی او نشست.",
+    "variants": ["맞은편에", "맞은편"]
+  },
+  {
+    "id": "b060",
+    "word": "남자",
+    "meaning": "مرد؛ پسر جوان",
+    "romanization": "namja",
+    "example": "그때 맞은편 자리에 한 남자가 앉았어요.",
+    "example_translation": "همان موقع، پسری روی صندلی روبه‌روی او نشست.",
+    "variants": ["남자가", "남자를", "남자"]
+  },
+  {
+    "id": "b061",
+    "word": "몇",
+    "meaning": "چند؛ چند تا",
+    "romanization": "myeot",
+    "example": "그는 가방에서 책을 몇 권 꺼내더니 조용히 책을 읽기 시작했어요.",
+    "example_translation": "او چند کتاب از کیفش بیرون آورد و شروع کرد به آرامی کتاب خواندن.",
+    "variants": ["몇"]
+  },
+  {
+    "id": "b062",
+    "word": "시작하다",
+    "meaning": "شروع کردن؛ آغاز کردن",
+    "romanization": "sijakhada",
+    "example": "그는 가방에서 책을 몇 권 꺼내더니 조용히 책을 읽기 시작했어요.",
+    "example_translation": "او چند کتاب از کیفش بیرون آورد و شروع کرد به آرامی کتاب خواندن.",
+    "variants": ["시작했어요"]
+  },
+  {
+    "id": "b063",
+    "word": "떨어지다",
+    "meaning": "افتادن؛ پایین افتادن",
+    "romanization": "tteoreojida",
+    "example": "서연은 다시 공부하려고 했지만, 갑자기 책 한 권이 바닥으로 떨어졌어요.",
+    "example_translation": "سو‌یون می‌خواست دوباره مشغول درس خواندن شود، اما ناگهان یکی از کتاب‌ها روی زمین افتاد.",
+    "variants": ["떨어졌어요"]
+  },
+  {
+    "id": "b064",
+    "word": "줍다",
+    "meaning": "برداشتن (از روی زمین)",
+    "romanization": "jupda",
+    "example": "서연이 책을 주우려고 몸을 숙였지만, 맞은편에 있던 남자가 먼저 책을 주워 주었어요.",
+    "example_translation": "سو‌یون خم شد تا کتاب را بردارد، اما پسری که روبه‌رویش نشسته بود زودتر کتاب را برداشت.",
+    "variants": ["주우려고", "주워"]
+  },
+  {
+    "id": "b065",
+    "word": "몸",
+    "meaning": "بدن؛ تن",
+    "romanization": "mom",
+    "example": "서연이 책을 주우려고 몸을 숙였지만...",
+    "example_translation": "سو‌یون خم شد تا کتاب را بردارد، اما...",
+    "variants": ["몸을"]
+  },
+  {
+    "id": "b066",
+    "word": "숙이다",
+    "meaning": "خم کردن (سر یا بدن)",
+    "romanization": "sugida",
+    "example": "서연이 책을 주우려고 몸을 숙였지만...",
+    "example_translation": "سو‌یون خم شد تا کتاب را بردارد، اما...",
+    "variants": ["숙였지만"]
+  },
+  {
+    "id": "b067",
+    "word": "먼저",
+    "meaning": "اول؛ زودتر؛ پیش از دیگران",
+    "romanization": "meonjeo",
+    "example": "맞은편에 있던 남자가 먼저 책을 주워 주었어요.",
+    "example_translation": "پسری که روبه‌رویش نشسته بود زودتر کتاب را برداشت.",
+    "variants": ["먼저"]
+  },
+  {
+    "id": "b068",
+    "word": "떨어뜨리다",
+    "meaning": "انداختن؛ از دست انداختن",
+    "romanization": "tteoreotteurida",
+    "example": "남자: 이거 떨어뜨리셨어요?",
+    "example_translation": "پسر: این از دست شما افتاد؟",
+    "variants": ["떨어뜨리셨어요"]
+  },
+  {
+    "id": "b069",
+    "word": "감사하다",
+    "meaning": "سپاسگزار بودن؛ تشکر کردن",
+    "romanization": "gamsahada",
+    "example": "서연: 아, 네. 감사합니다.",
+    "example_translation": "سو‌یون: آره. ممنونم.",
+    "variants": ["감사합니다"]
+  },
+  {
+    "id": "b070",
+    "word": "괜찮다",
+    "meaning": "اشکالی ندارد؛ خوب بودن؛ مهم نیست",
+    "romanization": "gwaenchanha",
+    "example": "남자: 괜찮아요.",
+    "example_translation": "پسر: خواهش می‌کنم / اشکالی ندارد.",
+    "variants": ["괜찮아요"]
+  },
+  {
+    "id": "b071",
+    "word": "건네다",
+    "meaning": "دادن؛ تقدیم کردن؛ رد کردن (چیزی به دیگری)",
+    "romanization": "geonneda",
+    "example": "남자는 책을 서연에게 건네고 다시 자기 자리로 돌아갔어요.",
+    "example_translation": "پسر کتاب را به سو‌یون داد و دوباره به جای خودش برگشت.",
+    "variants": ["건네고"]
+  },
+  {
+    "id": "b072",
+    "word": "자기",
+    "meaning": "خود؛ شخصی",
+    "romanization": "jagi",
+    "example": "남자는 책을 서연에게 건네고 다시 자기 자리로 돌아갔어요.",
+    "example_translation": "پسر کتاب را به سو‌یون داد و دوباره به جای خودش برگشت.",
+    "variants": ["자기"]
+  },
+  {
+    "id": "b073",
+    "word": "받다",
+    "meaning": "گرفتن؛ دریافت کردن",
+    "romanization": "batda",
+    "example": "서연은 책을 받아서 잠시 그 남자를 바라봤어요.",
+    "example_translation": "سو‌یون کتاب را گرفت و برای لحظه‌ای به آن پسر نگاه کرد.",
+    "variants": ["받아서"]
+  },
+  {
+    "id": "b074",
+    "word": "잠시",
+    "meaning": "لحظه‌ای؛ اندکی",
+    "romanization": "jamsi",
+    "example": "서연은 책을 받아서 잠시 그 남자를 바라봤어요.",
+    "example_translation": "سو‌یون کتاب را گرفت و برای لحظه‌ای به آن پسر نگاه کرد.",
+    "variants": ["잠시"]
+  },
+  {
+    "id": "b075",
+    "word": "바라보다",
+    "meaning": "خیره شدن؛ نگاه کردن به",
+    "romanization": "baraboda",
+    "example": "서연은 책을 받아서 잠시 그 남자를 바라봤어요.",
+    "example_translation": "سو‌یون کتاب را گرفت و برای لحظه‌ای به آن پسر نگاه کرد.",
+    "variants": ["바라봤어요"]
+  },
+  {
+    "id": "b076",
+    "word": "같다",
+    "meaning": "یکسان بودن؛ مشابه بودن",
+    "romanization": "gatda",
+    "example": "그런데 책 표지를 보니 서연이 찾고 있던 책과 같은 책이었어요.",
+    "example_translation": "اما وقتی جلد کتاب را دید، متوجه شد که همان کتابی است که خودش هم می‌گشت.",
+    "variants": ["같은"]
+  },
+  {
+    "id": "k002",
+    "word": "오다",
+    "meaning": "آمدن؛ باریدن",
+    "romanization": "oda",
+    "example": "비가 오는 오후였어요.",
+    "example_translation": "یک بعدازظهر بارانی بود.",
+    "variants": ["오는"]
+  },
+  {
+    "id": "k003",
+    "word": "오후",
+    "meaning": "بعدازظهر",
+    "romanization": "ohu",
+    "example": "비가 오는 오후였어요.",
+    "example_translation": "یک بعدازظهر بارانی بود.",
+    "variants": ["오후였어요"]
+  },
+  {
+    "id": "k004",
+    "word": "준호",
+    "meaning": "جونو؛ اسم پسر",
+    "romanization": "Junho",
+    "example": "준호는 집에 가다가 작은 카페에 들어갔어요.",
+    "example_translation": "جونو در راه خانه وارد یک کافه کوچک شد.",
+    "variants": ["준호는", "준호에게"]
+  },
+  {
+    "id": "k005",
+    "word": "집",
+    "meaning": "خانه",
+    "romanization": "jip",
+    "example": "준호는 집에 가다가 작은 카페에 들어갔어요.",
+    "example_translation": "جونو در راه رفتن به خانه وارد یک کافه کوچک شد.",
+    "variants": ["집에", "집으로"]
+  },
+  {
+    "id": "k006",
+    "word": "가다",
+    "meaning": "رفتن",
+    "romanization": "gada",
+    "example": "준호는 집에 가다가 작은 카페에 들어갔어요.",
+    "example_translation": "جونو در راه رفتن به خانه وارد یک کافه کوچک شد.",
+    "variants": ["가다가"]
+  },
+  {
+    "id": "k007",
+    "word": "작다",
+    "meaning": "کوچک بودن",
+    "romanization": "jakda",
+    "example": "준호는 집에 가다가 작은 카페에 들어갔어요.",
+    "example_translation": "جونو در راه رفتن به خانه وارد یک کافه کوچک شد.",
+    "variants": ["작은"]
+  },
+  {
+    "id": "k008",
+    "word": "카페",
+    "meaning": "کافه",
+    "romanization": "kape",
+    "example": "두 사람은 카페에서 이야기를 나눴어요.",
+    "example_translation": "آن دو در کافه با هم صحبت کردند.",
+    "variants": ["카페에", "카페에서"]
+  },
+  {
+    "id": "k009",
+    "word": "들어가다",
+    "meaning": "وارد شدن",
+    "romanization": "deureogada",
+    "example": "준호는 집에 가다가 작은 카페에 들어갔어요.",
+    "example_translation": "جونو وارد یک کافه کوچک شد.",
+    "variants": ["들어갔어요"]
+  },
+  {
+    "id": "k010",
+    "word": "커피",
+    "meaning": "قهوه",
+    "romanization": "keopi",
+    "example": "커피를 마시다가 빨간 우산을 발견했어요.",
+    "example_translation": "وقتی قهوه می‌نوشید، یک چتر قرمز پیدا کرد.",
+    "variants": ["커피를"]
+  },
+  {
+    "id": "k011",
+    "word": "마시다",
+    "meaning": "نوشیدن",
+    "romanization": "masida",
+    "example": "커피를 마시다가 빨간 우산을 발견했어요.",
+    "example_translation": "وقتی قهوه می‌نوشید، یک چتر قرمز پیدا کرد.",
+    "variants": ["마시다가"]
+  },
+  {
+    "id": "k012",
+    "word": "빨갛다",
+    "meaning": "قرمز بودن",
+    "romanization": "ppalgata",
+    "example": "커피를 마시다가 빨간 우산을 발견했어요.",
+    "example_translation": "وقتی قهوه می‌نوشید، یک چتر قرمز پیدا کرد.",
+    "variants": ["빨간"]
+  },
+  {
+    "id": "k013",
+    "word": "우산",
+    "meaning": "چتر",
+    "romanization": "usan",
+    "example": "커피를 마시다가 빨간 우산을 발견했어요.",
+    "example_translation": "وقتی قهوه می‌نوشید، یک چتر قرمز پیدا کرد.",
+    "variants": ["우산을", "우산에는", "우산은"]
+  },
+  {
+    "id": "k014",
+    "word": "발견하다",
+    "meaning": "پیدا کردن؛ کشف کردن",
+    "romanization": "balgyeonhada",
+    "example": "커피를 마시다가 빨간 우산을 발견했어요.",
+    "example_translation": "وقتی قهوه می‌نوشید، یک چتر قرمز پیدا کرد.",
+    "variants": ["발견했어요"]
+  },
+  {
+    "id": "k015",
+    "word": "곰",
+    "meaning": "خرس",
+    "romanization": "gom",
+    "example": "우산에는 작은 곰 인형이 달려 있었어요.",
+    "example_translation": "یک عروسک خرسی کوچک به چتر وصل شده بود.",
+    "variants": ["곰"]
+  },
+  {
+    "id": "k016",
+    "word": "인형",
+    "meaning": "عروسک",
+    "romanization": "inhyeong",
+    "example": "우산에는 작은 곰 인형이 달려 있었어요.",
+    "example_translation": "یک عروسک خرسی کوچک به چتر وصل شده بود.",
+    "variants": ["인형이"]
+  },
+  {
+    "id": "k017",
+    "word": "달리다",
+    "meaning": "آویزان بودن؛ وصل بودن",
+    "romanization": "dallida",
+    "example": "우산에는 작은 곰 인형이 달려 있었어요.",
+    "example_translation": "یک عروسک خرسی کوچک به چتر وصل شده بود.",
+    "variants": ["달려"]
+  },
+  {
+    "id": "k018",
+    "word": "있다",
+    "meaning": "بودن؛ وجود داشتن",
+    "romanization": "itda",
+    "example": "우산에는 작은 곰 인형이 달려 있었어요.",
+    "example_translation": "یک عروسک خرسی کوچک به چتر وصل شده بود.",
+    "variants": ["있었어요"]
+  },
+  {
+    "id": "k019",
+    "word": "직원",
+    "meaning": "کارمند",
+    "romanization": "jigwon",
+    "example": "직원은 할머니가 두고 갔다고 말했어요.",
+    "example_translation": "کارمند گفت که مادربزرگ آن را جا گذاشته است.",
+    "variants": ["직원에게", "직원은"]
+  },
+  {
+    "id": "k020",
+    "word": "묻다",
+    "meaning": "پرسیدن",
+    "romanization": "mutda",
+    "example": "준호는 직원에게 물어봤어요.",
+    "example_translation": "جونو از کارمند پرسید.",
+    "variants": ["물어봤어요"]
+  },
+  {
+    "id": "k021",
+    "word": "누구",
+    "meaning": "چه کسی؛ کی",
+    "romanization": "nugu",
+    "example": "이 우산은 누구 거예요?",
+    "example_translation": "این چتر مال کیه؟",
+    "variants": ["누구"]
+  },
+  {
+    "id": "k022",
+    "word": "거",
+    "meaning": "چیز؛ مال (در گفتار)",
+    "romanization": "geo",
+    "example": "이 우산은 누구 거예요?",
+    "example_translation": "این چتر مال کیه؟",
+    "variants": ["거예요"]
+  },
+  {
+    "id": "k023",
+    "word": "할머니",
+    "meaning": "مادربزرگ",
+    "romanization": "halmeoni",
+    "example": "할머니는 우산 없이 비를 맞고 있었어요.",
+    "example_translation": "مادربزرگ بدون چتر زیر باران بود.",
+    "variants": ["할머니가", "할머니는", "할머니를"]
+  },
+  {
+    "id": "k024",
+    "word": "두다",
+    "meaning": "گذاشتن؛ قرار دادن",
+    "romanization": "duda",
+    "example": "직원은 할머니가 두고 갔다고 말했어요.",
+    "example_translation": "کارمند گفت که مادربزرگ آن را جا گذاشته است.",
+    "variants": ["두고"]
+  },
+  {
+    "id": "k025",
+    "word": "말하다",
+    "meaning": "گفتن",
+    "romanization": "malhada",
+    "example": "직원은 할머니가 두고 갔다고 말했어요.",
+    "example_translation": "کارمند گفت که مادربزرگ آن را جا گذاشته است.",
+    "variants": ["말했어요"]
+  },
+  {
+    "id": "k026",
+    "word": "밖",
+    "meaning": "بیرون",
+    "romanization": "bak",
+    "example": "준호는 밖으로 나가 할머니를 찾았어요.",
+    "example_translation": "جونو بیرون رفت و دنبال مادربزرگ گشت.",
+    "variants": ["밖으로"]
+  },
+  {
+    "id": "k027",
+    "word": "찾다",
+    "meaning": "دنبال کسی گشتن؛ پیدا کردن",
+    "romanization": "chatda",
+    "example": "준호는 밖으로 나가 할머니를 찾았어요.",
+    "example_translation": "جونو بیرون رفت و دنبال مادربزرگ گشت.",
+    "variants": ["찾았어요"]
+  },
+  {
+    "id": "k028",
+    "word": "없이",
+    "meaning": "بدون",
+    "romanization": "eopsi",
+    "example": "할머니는 우산 없이 비를 맞고 있었어요.",
+    "example_translation": "مادربزرگ بدون چتر زیر باران بود.",
+    "variants": ["없이"]
+  },
+  {
+    "id": "k029",
+    "word": "맞다",
+    "meaning": "در معرض چیزی قرار گرفتن؛ بله بودن",
+    "romanization": "matda",
+    "example": "맞아요! 정말 고마워요.",
+    "example_translation": "بله! واقعاً ممنونم.",
+    "variants": ["맞아요", "맞고"]
+  },
+  {
+    "id": "k030",
+    "word": "정말",
+    "meaning": "واقعاً؛ حقیقتاً",
+    "romanization": "jeongmal",
+    "example": "맞아요! 정말 고마워요.",
+    "example_translation": "بله! واقعاً ممنونم.",
+    "variants": ["정말"]
+  },
+  {
+    "id": "k031",
+    "word": "고맙다",
+    "meaning": "سپاسگزار بودن؛ ممنون بودن",
+    "romanization": "gomapda",
+    "example": "맞아요! 정말 고마워요.",
+    "example_translation": "بله! واقعاً ممنونم.",
+    "variants": ["고마워요"]
+  },
+  {
+    "id": "k033",
+    "word": "차",
+    "meaning": "چای",
+    "romanization": "cha",
+    "example": "할머니는 준호에게 따뜻한 차를 사 주었어요.",
+    "example_translation": "مادربزرگ برای جونو یک چای گرم خرید.",
+    "variants": ["차를"]
+  },
+  {
+    "id": "k035",
+    "word": "주다",
+    "meaning": "دادن؛ برای کسی انجام دادن",
+    "romanization": "juda",
+    "example": "할머니는 준호에게 따뜻한 차를 사 주었어요.",
+    "example_translation": "مادربزرگ برای جونو یک چای گرم خرید.",
+    "variants": ["주었어요"]
+  },
+  {
+    "id": "k036",
+    "word": "두",
+    "meaning": "دو",
+    "romanization": "du",
+    "example": "두 사람은 카페에서 이야기를 나눴어요.",
+    "example_translation": "آن دو در کافه با هم صحبت کردند.",
+    "variants": ["두"]
+  },
+  {
+    "id": "k037",
+    "word": "사람",
+    "meaning": "شخص؛ آدم",
+    "romanization": "saram",
+    "example": "두 사람은 카페에서 이야기를 나눴어요.",
+    "example_translation": "آن دو در کافه با هم صحبت کردند.",
+    "variants": ["사람은"]
+  },
+  {
+    "id": "k038",
+    "word": "이야기",
+    "meaning": "داستان؛ صحبت",
+    "romanization": "iyagi",
+    "example": "두 사람은 카페에서 이야기를 나눴어요.",
+    "example_translation": "آن دو در کافه با هم صحبت کردند.",
+    "variants": ["이야기를"]
+  },
+  {
+    "id": "k039",
+    "word": "나누다",
+    "meaning": "تقسیم کردن؛ با هم صحبت کردن",
+    "romanization": "nanuda",
+    "example": "두 사람은 카페에서 이야기를 나눴어요.",
+    "example_translation": "آن دو در کافه با هم صحبت کردند.",
+    "variants": ["나눴어요"]
+  },
+  {
+    "id": "k040",
+    "word": "그치다",
+    "meaning": "متوقف شدن؛ بند آمدن",
+    "romanization": "geuchida",
+    "example": "비가 그치고, 준호는 기분 좋게 집으로 돌아갔어요.",
+    "example_translation": "باران بند آمد و جونو با حال خوب به خانه برگشت.",
+    "variants": ["그치고"]
+  },
+  {
+    "id": "k041",
+    "word": "기분",
+    "meaning": "حال؛ احساس",
+    "romanization": "gibun",
+    "example": "비가 그치고, 준호는 기분 좋게 집으로 돌아갔어요.",
+    "example_translation": "باران بند آمد و جونو با حال خوب به خانه برگشت.",
+    "variants": ["기분"]
+  },
+  {
+    "id": "k042",
+    "word": "좋다",
+    "meaning": "خوب بودن؛ خوشایند بودن",
+    "romanization": "jota",
+    "example": "비가 그치고, 준호는 기분 좋게 집으로 돌아갔어요.",
+    "example_translation": "باران بند آمد و جونو با حال خوب به خانه برگشت.",
+    "variants": ["좋게"]
+  },
+  {
+    "id": "k043",
+    "word": "돌아가다",
+    "meaning": "برگشتن",
+    "romanization": "doragada",
+    "example": "비가 그치고, 준호는 기분 좋게 집으로 돌아갔어요.",
+    "example_translation": "باران بند آمد و جونو با حال خوب به خانه برگشت.",
+    "variants": ["돌아갔어요"]
+  },
+  {
+    "id": "k044",
+    "word": "문",
+    "meaning": "در",
+    "romanization": "mun",
+    "example": "집 문을 열어요.",
+    "example_translation": "درِ خانه را باز می‌کند.",
+    "variants": ["문을"]
+  },
+  {
+    "id": "k045",
+    "word": "열다",
+    "meaning": "باز کردن",
+    "romanization": "yeolda",
+    "example": "집 문을 열어요.",
+    "example_translation": "درِ خانه را باز می‌کند.",
+    "variants": ["열어요"]
+  },
+  {
+    "id": "k046",
+    "word": "조용하다",
+    "meaning": "ساکت و آرام بودن",
+    "romanization": "joyonghada",
+    "example": "집이 아주 조용해요.",
+    "example_translation": "خانه خیلی ساکت است.",
+    "variants": ["조용해요"]
+  },
+  {
+    "id": "k047",
+    "word": "아주",
+    "meaning": "خیلی؛ بسیار",
+    "romanization": "aju",
+    "example": "집이 아주 조용해요.",
+    "example_translation": "خانه خیلی ساکت است.",
+    "variants": ["아주"]
+  },
+  {
+    "id": "k048",
+    "word": "크다",
+    "meaning": "بزرگ بودن",
+    "romanization": "keuda",
+    "example": "지아가 크게 말해요.",
+    "example_translation": "جیا با صدای بلند حرف می‌زند.",
+    "variants": ["크게"]
+  },
+  {
+    "id": "k049",
+    "word": "지아",
+    "meaning": "جیا؛ اسم دختر",
+    "romanization": "Jia",
+    "example": "지아는 거실로 가요.",
+    "example_translation": "جیا به اتاق نشیمن می‌رود.",
+    "variants": ["지아가", "지아는"]
+  },
+  {
+    "id": "k050",
+    "word": "말하다",
+    "meaning": "حرف زدن؛ گفتن",
+    "romanization": "malhada",
+    "example": "지아가 크게 말해요.",
+    "example_translation": "جیا با صدای بلند حرف می‌زند.",
+    "variants": ["말해요"]
+  },
+  {
+    "id": "k051",
+    "word": "하지만",
+    "meaning": "اما؛ با این حال",
+    "romanization": "hajiman",
+    "example": "하지만 대답이 없어요.",
+    "example_translation": "اما هیچ جوابی وجود ندارد.",
+    "variants": ["하지만"]
+  },
+  {
+    "id": "k052",
+    "word": "대답",
+    "meaning": "جواب؛ پاسخ",
+    "romanization": "daedap",
+    "example": "하지만 대답이 없어요.",
+    "example_translation": "اما هیچ جوابی وجود ندارد.",
+    "variants": ["대답이"]
+  },
+  {
+    "id": "k053",
+    "word": "없다",
+    "meaning": "نبودن؛ وجود نداشتن",
+    "romanization": "eopda",
+    "example": "아무도 없어요.",
+    "example_translation": "هیچ‌کس نیست.",
+    "variants": ["없어요"]
+  },
+  {
+    "id": "k054",
+    "word": "아무도",
+    "meaning": "هیچ‌کس",
+    "romanization": "amudo",
+    "example": "아무도 없어요.",
+    "example_translation": "هیچ‌کس نیست.",
+    "variants": ["아무도"]
+  },
+  {
+    "id": "k055",
+    "word": "거실",
+    "meaning": "اتاق نشیمن",
+    "romanization": "geosil",
+    "example": "지아는 거실로 가요.",
+    "example_translation": "جیا به اتاق نشیمن می‌رود.",
+    "variants": ["거실로"]
+  },
+  {
+    "id": "k056",
+    "word": "테이블",
+    "meaning": "میز",
+    "romanization": "teibeul",
+    "example": "테이블 위에 예쁜 컵이 하나 있어요.",
+    "example_translation": "روی میز یک فنجان زیبا وجود دارد.",
+    "variants": ["테이블"]
+  },
+  {
+    "id": "k057",
+    "word": "위",
+    "meaning": "بالا؛ روی",
+    "romanization": "wi",
+    "example": "테이블 위에 예쁜 컵이 하나 있어요.",
+    "example_translation": "روی میز یک فنجان زیبا وجود دارد.",
+    "variants": ["위에"]
+  },
+  {
+    "id": "k058",
+    "word": "예쁘다",
+    "meaning": "زیبا بودن؛ قشنگ بودن",
+    "romanization": "yeppeuda",
+    "example": "테이블 위에 예쁜 컵이 하나 있어요.",
+    "example_translation": "روی میز یک فنجان زیبا وجود دارد.",
+    "variants": ["예쁜"]
+  },
+  {
+    "id": "k059",
+    "word": "컵",
+    "meaning": "فنجان؛ لیوان",
+    "romanization": "keop",
+    "example": "지아는 컵을 만져요.",
+    "example_translation": "جیا فنجان را لمس می‌کند.",
+    "variants": ["컵이", "컵을", "컵"]
+  },
+  {
+    "id": "k060",
+    "word": "하나",
+    "meaning": "یک؛ یکی",
+    "romanization": "hana",
+    "example": "테이블 위에 예쁜 컵이 하나 있어요.",
+    "example_translation": "روی میز یک فنجان زیبا وجود دارد.",
+    "variants": ["하나"]
+  },
+  {
+    "id": "k061",
+    "word": "안",
+    "meaning": "داخل؛ درون",
+    "romanization": "an",
+    "example": "컵 안에 차가 있어요.",
+    "example_translation": "داخل فنجان چای است.",
+    "variants": ["안에"]
+  },
+  {
+    "id": "k062",
+    "word": "만지다",
+    "meaning": "لمس کردن؛ دست زدن",
+    "romanization": "manjida",
+    "example": "지아는 컵을 만져요.",
+    "example_translation": "جیا فنجان را لمس می‌کند.",
+    "variants": ["만져요"]
+  },
+  {
+    "id": "k063",
+    "word": "방",
+    "meaning": "اتاق",
+    "romanization": "bang",
+    "example": "지아는 방과 부엌을 봐요.",
+    "example_translation": "جیا اتاق و آشپزخانه را نگاه می‌کند.",
+    "variants": ["방과"]
+  },
+  {
+    "id": "k064",
+    "word": "부엌",
+    "meaning": "آشپزخانه",
+    "romanization": "bueok",
+    "example": "지아는 방과 부엌을 봐요.",
+    "example_translation": "جیا اتاق و آشپزخانه را نگاه می‌کند.",
+    "variants": ["부엌을", "부엌에도"]
+  },
+  {
+    "id": "k065",
+    "word": "보다",
+    "meaning": "دیدن؛ نگاه کردن",
+    "romanization": "boda",
+    "example": "지아는 방과 부엌을 봐요.",
+    "example_translation": "جیا اتاق و آشپزخانه را نگاه می‌کند.",
+    "variants": ["봐요"]
+  },
+  {
+    "id": "k066",
+    "word": "다시",
+    "meaning": "دوباره؛ مجدداً",
+    "romanization": "dasi",
+    "example": "다시 거실로 와요.",
+    "example_translation": "دوباره به اتاق نشیمن برمی‌گردد.",
+    "variants": ["다시"]
+  },
+  {
+    "id": "k067",
+    "word": "오다",
+    "meaning": "آمدن",
+    "romanization": "oda",
+    "example": "다시 거실로 와요.",
+    "example_translation": "دوباره به اتاق نشیمن برمی‌گردد.",
+    "variants": ["와요"]
+  },
+  {
+    "id": "k068",
+    "word": "옆",
+    "meaning": "کنار؛ پهلو",
+    "romanization": "yeop",
+    "example": "컵 옆에 할머니의 사진이 있어요.",
+    "example_translation": "کنار فنجان، عکس مادربزرگش قرار دارد.",
+    "variants": ["옆에"]
+  },
+  {
+    "id": "k069",
+    "word": "사진",
+    "meaning": "عکس؛ تصویر",
+    "romanization": "sajin",
+    "example": "컵 옆에 할머니의 사진이 있어요.",
+    "example_translation": "کنار فنجان، عکس مادربزرگش قرار دارد.",
+    "variants": ["사진이"]
+  },
+  {
+    "id": "k070",
+    "word": "갑자기",
+    "meaning": "ناگهان؛ یک‌دفعه",
+    "romanization": "gapjagi",
+    "example": "갑자기 현관문이 열려요.",
+    "example_translation": "ناگهان درِ ورودی باز می‌شود.",
+    "variants": ["갑자기"]
+  },
+  {
+    "id": "k071",
+    "word": "현관문",
+    "meaning": "درِ ورودی خانه",
+    "romanization": "hyeongwanmun",
+    "example": "갑자기 현관문이 열려요.",
+    "example_translation": "ناگهان درِ ورودی باز می‌شود.",
+    "variants": ["현관문이"]
+  },
+  {
+    "id": "k072",
+    "word": "열리다",
+    "meaning": "باز شدن",
+    "romanization": "yeollida",
+    "example": "갑자기 현관문이 열려요.",
+    "example_translation": "ناگهان درِ ورودی باز می‌شود.",
+    "variants": ["열려요"]
+  },
+  {
+    "id": "k073",
+    "word": "웃다",
+    "meaning": "خندیدن",
+    "romanization": "utda",
+    "example": "할머니가 웃으면서 들어와요.",
+    "example_translation": "مادربزرگ با لبخند وارد می‌شود.",
+    "variants": ["웃으면서"]
+  },
+  {
+    "id": "k074",
+    "word": "들어오다",
+    "meaning": "وارد شدن؛ به داخل آمدن",
+    "romanization": "deureooda",
+    "example": "할머니가 웃으면서 들어와요.",
+    "example_translation": "مادربزرگ با لبخند وارد می‌شود.",
+    "variants": ["들어와요"]
+  },
+  {
+    "id": "k075",
+    "word": "꼭",
+    "meaning": "محکم؛ با قدرت",
+    "romanization": "kkok",
+    "example": "지아는 할머니를 꼭 안아요.",
+    "example_translation": "جیا محکم مادربزرگش را بغل می‌کند.",
+    "variants": ["꼭"]
+  },
+  {
+    "id": "k076",
+    "word": "안다",
+    "meaning": "در آغوش گرفتن؛ بغل کردن",
+    "romanization": "anda",
+    "example": "지아는 할머니를 꼭 안아요.",
+    "example_translation": "جیا محکم مادربزرگش را بغل می‌کند.",
+    "variants": ["안아요"]
+  },
+  {
+    "id": "k077",
+    "word": "이제",
+    "meaning": "حالا؛ از این به بعد",
+    "romanization": "ije",
+    "example": "이제 지아는 안심해요.",
+    "example_translation": "حالا جیا خیالش راحت می‌شود.",
+    "variants": ["이제"]
+  },
+  {
+    "id": "k078",
+    "word": "안심하다",
+    "meaning": "خیالش راحت شدن؛ آسوده شدن",
+    "romanization": "ansimhada",
+    "example": "이제 지아는 안심해요.",
+    "example_translation": "حالا جیا خیالش راحت می‌شود.",
+    "variants": ["안심해요"]
+  },
+  {
+    "id": "k079",
+    "word": "토요일",
+    "meaning": "شنبه",
+    "romanization": "toyoil",
+    "example": "오늘은 토요일이에요.",
+    "example_translation": "امروز شنبه است.",
+    "variants": ["토요일"]
+  },
+  {
+    "id": "k080",
+    "word": "아침",
+    "meaning": "صبح",
+    "romanization": "achim",
+    "example": "아침에 가요.",
+    "example_translation": "صبح می‌روم.",
+    "variants": ["아침에"]
+  },
+  {
+    "id": "k081",
+    "word": "공원",
+    "meaning": "پارک",
+    "romanization": "gongwon",
+    "example": "공원에 가요.",
+    "example_translation": "به پارک می‌روم.",
+    "variants": ["공원에", "공원에서"]
+  },
+  {
+    "id": "k082",
+    "word": "날씨",
+    "meaning": "آب‌وهوا",
+    "romanization": "nalssi",
+    "example": "날씨가 좋아요.",
+    "example_translation": "هوا خوب است.",
+    "variants": ["날씨가"]
+  },
+  {
+    "id": "k083",
+    "word": "천천히",
+    "meaning": "آهسته، آرام‌آرام",
+    "romanization": "cheoncheonhi",
+    "example": "천천히 가요.",
+    "example_translation": "آرام‌آرام می‌روم.",
+    "variants": ["천천히"]
+  },
+  {
+    "id": "k084",
+    "word": "걷다",
+    "meaning": "راه رفتن",
+    "romanization": "geotda",
+    "example": "저는 걸어요.",
+    "example_translation": "من راه می‌روم.",
+    "variants": ["걸어요"]
+  },
+  {
+    "id": "k085",
+    "word": "그런데",
+    "meaning": "اما، ولی",
+    "romanization": "geureonde",
+    "example": "그런데 비가 와요.",
+    "example_translation": "اما باران می‌بارد.",
+    "variants": ["그런데"]
+  },
+  {
+    "id": "k086",
+    "word": "나무",
+    "meaning": "درخت",
+    "romanization": "namu",
+    "example": "나무가 커요.",
+    "example_translation": "درخت بزرگ است.",
+    "variants": ["나무"]
+  },
+  {
+    "id": "k087",
+    "word": "아래",
+    "meaning": "زیر، پایین",
+    "romanization": "arae",
+    "example": "책상 아래에 있어요.",
+    "example_translation": "زیر میز است.",
+    "variants": ["아래에"]
+  },
+  {
+    "id": "k088",
+    "word": "고양이",
+    "meaning": "گربه",
+    "romanization": "goyangi",
+    "example": "고양이가 귀여워요.",
+    "example_translation": "گربه بامزه است.",
+    "variants": ["고양이가", "고양이를", "고양이도", "고양이에게"]
+  },
+  {
+    "id": "k089",
+    "word": "가까이",
+    "meaning": "نزدیک",
+    "romanization": "gakkai",
+    "example": "가까이 와요.",
+    "example_translation": "نزدیک بیا.",
+    "variants": ["가까이"]
+  },
+  {
+    "id": "k090",
+    "word": "그리고",
+    "meaning": "و، سپس",
+    "romanization": "geurigo",
+    "example": "그리고 먹어요.",
+    "example_translation": "و سپس می‌خورم.",
+    "variants": ["그리고"]
+  },
+  {
+    "id": "k091",
+    "word": "가방",
+    "meaning": "کیف",
+    "romanization": "gabang",
+    "example": "가방이 있어요.",
+    "example_translation": "یک کیف وجود دارد.",
+    "variants": ["가방에서"]
+  },
+  {
+    "id": "k092",
+    "word": "빵",
+    "meaning": "نان",
+    "romanization": "ppang",
+    "example": "빵을 먹어요.",
+    "example_translation": "نان می‌خورم.",
+    "variants": ["빵을"]
+  },
+  {
+    "id": "k093",
+    "word": "꺼내다",
+    "meaning": "بیرون آوردن",
+    "romanization": "kkeonaeda",
+    "example": "책을 꺼내요.",
+    "example_translation": "کتاب را بیرون می‌آورم.",
+    "variants": ["꺼내요"]
+  },
+  {
+    "id": "k094",
+    "word": "먹다",
+    "meaning": "خوردن",
+    "romanization": "meokda",
+    "example": "빵을 먹어요.",
+    "example_translation": "نان می‌خورم.",
+    "variants": ["먹어요"]
+  },
+  {
+    "id": "k095",
+    "word": "조금",
+    "meaning": "کمی",
+    "romanization": "jogeum",
+    "example": "조금 먹어요.",
+    "example_translation": "کمی می‌خورم.",
+    "variants": ["조금"]
+  },
+  {
+    "id": "k096",
+    "word": "후",
+    "meaning": "بعد",
+    "romanization": "hu",
+    "example": "수업 후에 가요.",
+    "example_translation": "بعد از کلاس می‌روم.",
+    "variants": ["후에"]
+  },
+  {
+    "id": "k097",
+    "word": "일어나다",
+    "meaning": "بلند شدن",
+    "romanization": "ireonada",
+    "example": "아침에 일어나요.",
+    "example_translation": "صبح بیدار می‌شوم.",
+    "variants": ["일어나요"]
+  },
+  {
+    "id": "k098",
+    "word": "따라오다",
+    "meaning": "دنبال کسی آمدن",
+    "romanization": "ttaraoda",
+    "example": "친구가 따라와요.",
+    "example_translation": "دوستم دنبالم می‌آید.",
+    "variants": ["따라와요"]
+  },
+  {
+    "id": "k099",
+    "word": "같이",
+    "meaning": "با هم",
+    "romanization": "gachi",
+    "example": "같이 가요.",
+    "example_translation": "با هم می‌رویم.",
+    "variants": ["같이"]
+  },
+  {
+    "id": "k100",
+    "word": "너",
+    "meaning": "تو",
+    "romanization": "neo",
+    "example": "너는 학생이야?",
+    "example_translation": "تو دانش‌آموزی؟",
+    "variants": ["너"]
+  },
+  {
+    "id": "k101",
+    "word": "우리",
+    "meaning": "ما، مال ما",
+    "romanization": "uri",
+    "example": "우리 집이에요.",
+    "example_translation": "خانه‌ی ماست.",
+    "variants": ["우리"]
+  },
+  {
+    "id": "k102",
+    "word": "오늘",
+    "meaning": "امروز",
+    "romanization": "oneul",
+    "example": "오늘은 좋아요.",
+    "example_translation": "امروز خوب است.",
+    "variants": ["오늘은", "오늘도"]
+  },
+  {
+    "id": "k103",
+    "word": "월요일",
+    "meaning": "دوشنبه",
+    "romanization": "woryoil",
+    "example": "오늘은 월요일이에요.",
+    "example_translation": "امروز دوشنبه است.",
+    "variants": ["월요일이야"]
+  },
+  {
+    "id": "k104",
+    "word": "아침",
+    "meaning": "صبح",
+    "romanization": "achim",
+    "example": "아침에 먹어요.",
+    "example_translation": "صبح غذا می‌خورم.",
+    "variants": ["아침에"]
+  },
+  {
+    "id": "k105",
+    "word": "학교",
+    "meaning": "مدرسه",
+    "romanization": "hakgyo",
+    "example": "학교에 가요.",
+    "example_translation": "به مدرسه می‌روم.",
+    "variants": ["학교에", "학교에서"]
+  },
+  {
+    "id": "k106",
+    "word": "교실",
+    "meaning": "کلاس درس",
+    "romanization": "gyosil",
+    "example": "교실에 있어요.",
+    "example_translation": "در کلاس هستم.",
+    "variants": ["교실에"]
+  },
+  {
+    "id": "k107",
+    "word": "들어가다",
+    "meaning": "وارد شدن",
+    "romanization": "deureogada",
+    "example": "방에 들어가요.",
+    "example_translation": "وارد اتاق می‌شوم.",
+    "variants": ["들어갔어"]
+  },
+  {
+    "id": "k108",
+    "word": "친구",
+    "meaning": "دوست",
+    "romanization": "chingu",
+    "example": "친구가 있어요.",
+    "example_translation": "دوستی دارم.",
+    "variants": ["친구들은", "친구들과", "친구들도", "친구들에게"]
+  },
+  {
+    "id": "k109",
+    "word": "이미",
+    "meaning": "از قبل، قبلاً",
+    "romanization": "imi",
+    "example": "이미 왔어요.",
+    "example_translation": "از قبل آمده است.",
+    "variants": ["이미"]
+  },
+  {
+    "id": "k110",
+    "word": "자리",
+    "meaning": "جا، صندلی",
+    "romanization": "jari",
+    "example": "여기에 앉아요.",
+    "example_translation": "اینجا می‌نشینم.",
+    "variants": ["자리에"]
+  },
+  {
+    "id": "k111",
+    "word": "앉다",
+    "meaning": "نشستن",
+    "romanization": "antta",
+    "example": "여기에 앉아요.",
+    "example_translation": "اینجا می‌نشینم.",
+    "variants": ["앉았어"]
+  },
+  {
+    "id": "k112",
+    "word": "그리고",
+    "meaning": "و، سپس",
+    "romanization": "geurigo",
+    "example": "그리고 집에 가요.",
+    "example_translation": "و سپس به خانه می‌روم.",
+    "variants": ["그리고"]
+  },
+  {
+    "id": "k113",
+    "word": "책",
+    "meaning": "کتاب",
+    "romanization": "chaek",
+    "example": "책을 읽어요.",
+    "example_translation": "کتاب می‌خوانم.",
+    "variants": ["책을"]
+  },
+  {
+    "id": "k114",
+    "word": "꺼내다",
+    "meaning": "بیرون آوردن",
+    "romanization": "kkeonaeda",
+    "example": "책을 꺼내요.",
+    "example_translation": "کتاب را بیرون می‌آورم.",
+    "variants": ["꺼냈어"]
+  },
+  {
+    "id": "k115",
+    "word": "첫 번째",
+    "meaning": "اولین",
+    "romanization": "cheot beonjjae",
+    "example": "첫 번째 책이에요.",
+    "example_translation": "این اولین کتاب است.",
+    "variants": ["첫 번째"]
+  },
+  {
+    "id": "k116",
+    "word": "수업",
+    "meaning": "کلاس، درس",
+    "romanization": "sueop",
+    "example": "수업이 있어요.",
+    "example_translation": "کلاس دارم.",
+    "variants": ["수업은", "수업이"]
+  },
+  {
+    "id": "k117",
+    "word": "한국어",
+    "meaning": "زبان کره‌ای",
+    "romanization": "hangugeo",
+    "example": "한국어를 공부해요.",
+    "example_translation": "زبان کره‌ای می‌خوانم.",
+    "variants": ["한국어였어"]
+  },
+  {
+    "id": "k118",
+    "word": "선생님",
+    "meaning": "معلم",
+    "romanization": "seonsaengnim",
+    "example": "선생님이 와요.",
+    "example_translation": "معلم می‌آید.",
+    "variants": ["선생님이", "선생님의"]
+  },
+  {
+    "id": "k119",
+    "word": "칠판",
+    "meaning": "تخته",
+    "romanization": "chilpan",
+    "example": "칠판을 봐요.",
+    "example_translation": "به تخته نگاه می‌کنم.",
+    "variants": ["칠판에"]
+  },
+  {
+    "id": "k120",
+    "word": "글",
+    "meaning": "نوشته، متن",
+    "romanization": "geul",
+    "example": "글을 읽어요.",
+    "example_translation": "متن را می‌خوانم.",
+    "variants": ["글을"]
+  },
+  {
+    "id": "k121",
+    "word": "쓰다",
+    "meaning": "نوشتن",
+    "romanization": "sseuda",
+    "example": "이름을 써요.",
+    "example_translation": "اسم را می‌نویسم.",
+    "variants": ["썼어"]
+  },
+  {
+    "id": "k122",
+    "word": "말",
+    "meaning": "حرف، سخن",
+    "romanization": "mal",
+    "example": "말을 해요.",
+    "example_translation": "حرف می‌زنم.",
+    "variants": ["말을"]
+  },
+  {
+    "id": "k123",
+    "word": "듣다",
+    "meaning": "گوش دادن، شنیدن",
+    "romanization": "deuttta",
+    "example": "음악을 들어요.",
+    "example_translation": "به موسیقی گوش می‌دهم.",
+    "variants": ["들었어"]
+  },
+  {
+    "id": "k124",
+    "word": "열심히",
+    "meaning": "با جدیت، سخت‌کوشانه",
+    "romanization": "yeolsimhi",
+    "example": "열심히 공부해요.",
+    "example_translation": "با جدیت درس می‌خوانم.",
+    "variants": ["열심히"]
+  },
+  {
+    "id": "k125",
+    "word": "공부하다",
+    "meaning": "درس خواندن، مطالعه کردن",
+    "romanization": "gongbuhada",
+    "example": "한국어를 공부해요.",
+    "example_translation": "کره‌ای می‌خوانم.",
+    "variants": ["공부했어"]
+  },
+  {
+    "id": "k126",
+    "word": "쉬다",
+    "meaning": "استراحت کردن",
+    "romanization": "swida",
+    "example": "집에서 쉬어요.",
+    "example_translation": "در خانه استراحت می‌کنم.",
+    "variants": ["쉬는"]
+  },
+  {
+    "id": "k127",
+    "word": "시간",
+    "meaning": "زمان، ساعت",
+    "romanization": "sigan",
+    "example": "시간이 있어요.",
+    "example_translation": "وقت دارم.",
+    "variants": ["시간에"]
+  },
+  {
+    "id": "k128",
+    "word": "우리",
+    "meaning": "ما، مال ما",
+    "romanization": "uri",
+    "example": "우리 집이에요.",
+    "example_translation": "خانه‌ی ماست.",
+    "variants": ["우리는"]
+  },
+  {
+    "id": "k129",
+    "word": "나가다",
+    "meaning": "بیرون رفتن",
+    "romanization": "nagada",
+    "example": "밖에 나가요.",
+    "example_translation": "به بیرون می‌روم.",
+    "variants": ["나갔어"]
+  },
+  {
+    "id": "k130",
+    "word": "이야기하다",
+    "meaning": "صحبت کردن",
+    "romanization": "iyagihada",
+    "example": "친구와 이야기해요.",
+    "example_translation": "با دوستم صحبت می‌کنم.",
+    "variants": ["이야기를 하고"]
+  },
+  {
+    "id": "k131",
+    "word": "점심시간",
+    "meaning": "زمان ناهار",
+    "romanization": "jeomsimsigan",
+    "example": "점심시간이에요.",
+    "example_translation": "وقت ناهار است.",
+    "variants": ["점심시간에는"]
+  },
+  {
+    "id": "k132",
+    "word": "같이",
+    "meaning": "با هم",
+    "romanization": "gachi",
+    "example": "같이 가요.",
+    "example_translation": "با هم می‌رویم.",
+    "variants": ["같이"]
+  },
+  {
+    "id": "k133",
+    "word": "밥",
+    "meaning": "غذا، برنج",
+    "romanization": "bap",
+    "example": "밥을 먹어요.",
+    "example_translation": "غذا می‌خورم.",
+    "variants": ["밥을"]
+  },
+  {
+    "id": "k134",
+    "word": "먹다",
+    "meaning": "خوردن",
+    "romanization": "meoktta",
+    "example": "밥을 먹어요.",
+    "example_translation": "غذا می‌خورم.",
+    "variants": ["먹었어"]
+  },
+  {
+    "id": "k135",
+    "word": "정말",
+    "meaning": "واقعاً",
+    "romanization": "jeongmal",
+    "example": "정말 좋아요.",
+    "example_translation": "واقعاً خوب است.",
+    "variants": ["정말"]
+  },
+  {
+    "id": "k136",
+    "word": "맛있다",
+    "meaning": "خوشمزه بودن",
+    "romanization": "masittta",
+    "example": "음식이 맛있어요.",
+    "example_translation": "غذا خوشمزه است.",
+    "variants": ["맛있었어"]
+  },
+  {
+    "id": "k137",
+    "word": "끝나다",
+    "meaning": "تمام شدن",
+    "romanization": "kkeunnada",
+    "example": "수업이 끝나요.",
+    "example_translation": "کلاس تمام می‌شود.",
+    "variants": ["끝났어"]
+  },
+  {
+    "id": "k138",
+    "word": "인사하다",
+    "meaning": "سلام یا خداحافظی کردن",
+    "romanization": "insahada",
+    "example": "친구에게 인사해요.",
+    "example_translation": "به دوستم سلام می‌کنم.",
+    "variants": ["인사하고"]
+  },
+  {
+    "id": "k139",
+    "word": "보내다",
+    "meaning": "گذراندن، فرستادن",
+    "romanization": "bonaeda",
+    "example": "하루를 보내요.",
+    "example_translation": "یک روز را می‌گذرانم.",
+    "variants": ["보냈어"]
+  },
+  {
+    "id": "k140",
+    "word": "즐겁다",
+    "meaning": "لذت‌بخش، خوشایند",
+    "romanization": "jeulgeoptta",
+    "example": "오늘은 즐거워요.",
+    "example_translation": "امروز لذت‌بخش است.",
+    "variants": ["즐거운"]
+  },
+  {
+    "id": "k141",
+    "word": "하루",
+    "meaning": "روز",
+    "romanization": "haru",
+    "example": "하루가 좋아요.",
+    "example_translation": "روز خوبی است.",
+    "variants": ["하루를"]
+  },
+  {
+    "id": "k142",
+    "word": "호민",
+    "meaning": "هومین؛ اسم",
+    "romanization": "Homin",
+    "example": "호민은 아침에 일어나요.",
+    "example_translation": "هومین صبح بیدار می‌شود.",
+    "variants": ["호민아", "호민은"]
+  },
+  {
+    "id": "k143",
+    "word": "아침",
+    "meaning": "صبح",
+    "romanization": "achim",
+    "example": "호민은 아침에 일어나요.",
+    "example_translation": "هومین صبح بیدار می‌شود.",
+    "variants": ["아침에"]
+  },
+  {
+    "id": "k144",
+    "word": "일어나다",
+    "meaning": "بلند شدن؛ بیدار شدن",
+    "romanization": "ireonada",
+    "example": "호민은 아침에 일어나요.",
+    "example_translation": "هومین صبح بیدار می‌شود.",
+    "variants": ["일어나요"]
+  },
+  {
+    "id": "k145",
+    "word": "따뜻하다",
+    "meaning": "گرم بودن؛ دلپذیر بودن",
+    "romanization": "ttatteuthada",
+    "example": "따뜻한 차를 마시고 시장에 가요.",
+    "example_translation": "چای گرم می‌نوشد و به بازار می‌رود.",
+    "variants": ["따뜻한"]
+  },
+  {
+    "id": "k146",
+    "word": "차",
+    "meaning": "چای",
+    "romanization": "cha",
+    "example": "따뜻한 차를 마시고 시장에 가요.",
+    "example_translation": "چای گرم می‌نوشد و به بازار می‌رود.",
+    "variants": ["차를"]
+  },
+  {
+    "id": "k147",
+    "word": "마시다",
+    "meaning": "نوشیدن",
+    "romanization": "masida",
+    "example": "따뜻한 차를 마시고 시장에 가요.",
+    "example_translation": "چای گرم می‌نوشد و به بازار می‌رود.",
+    "variants": ["마시고"]
+  },
+  {
+    "id": "k148",
+    "word": "시장",
+    "meaning": "بازار",
+    "romanization": "sijang",
+    "example": "따뜻한 차를 마시고 시장에 가요.",
+    "example_translation": "چای گرم می‌نوشد و به بازار می‌رود.",
+    "variants": ["시장에는", "시장에"]
+  },
+  {
+    "id": "k149",
+    "word": "가다",
+    "meaning": "رفتن",
+    "romanization": "gada",
+    "example": "따뜻한 차를 마시고 시장에 가요.",
+    "example_translation": "چای گرم می‌نوشد و به بازار می‌رود.",
+    "variants": ["가요"]
+  },
+  {
+    "id": "k150",
+    "word": "사람",
+    "meaning": "شخص؛ آدم",
+    "romanization": "saram",
+    "example": "시장에는 사람들이 많아요.",
+    "example_translation": "بازار شلوغ است و آدم‌های زیادی آنجا هستند.",
+    "variants": ["사람들이"]
+  },
+  {
+    "id": "k151",
+    "word": "많다",
+    "meaning": "زیاد بودن",
+    "romanization": "manta",
+    "example": "시장에는 사람들이 많아요.",
+    "example_translation": "بازار شلوغ است و آدم‌های زیادی آنجا هستند.",
+    "variants": ["많아요", "많고"]
+  },
+  {
+    "id": "k152",
+    "word": "빵",
+    "meaning": "نان",
+    "romanization": "ppang",
+    "example": "호민은 빵, 사과, 바나나, 토마토를 사요.",
+    "example_translation": "هومین نان، سیب، موز و گوجه‌فرنگی می‌خرد.",
+    "variants": ["빵"]
+  },
+  {
+    "id": "k153",
+    "word": "사과",
+    "meaning": "سیب",
+    "romanization": "sagwa",
+    "example": "호민은 빵, 사과, 바나나, 토마토를 사요.",
+    "example_translation": "هومین نان، سیب، موز و گوجه‌فرنگی می‌خرد.",
+    "variants": ["사과"]
+  },
+  {
+    "id": "k154",
+    "word": "바나나",
+    "meaning": "موز",
+    "romanization": "banana",
+    "example": "호민은 빵, 사과, 바나나, 토마토를 사요.",
+    "example_translation": "هومین نان، سیب، موز و گوجه‌فرنگی می‌خرد.",
+    "variants": ["바나나"]
+  },
+  {
+    "id": "k155",
+    "word": "토마토",
+    "meaning": "گوجه‌فرنگی",
+    "romanization": "tomato",
+    "example": "호민은 빵, 사과, 바나나, 토마토를 사요.",
+    "example_translation": "هومین نان، سیب، موز و گوجه‌فرنگی می‌خرد.",
+    "variants": ["토마토를"]
+  },
+  {
+    "id": "k156",
+    "word": "사다",
+    "meaning": "خریدن",
+    "romanization": "sada",
+    "example": "호민은 빵, 사과, 바나나, 토마토를 사요.",
+    "example_translation": "هومین نان، سیب، موز و گوجه‌فرنگی می‌خرد.",
+    "variants": ["사요", "사고"]
+  },
+  {
+    "id": "k157",
+    "word": "길",
+    "meaning": "خیابان؛ راه؛ جاده",
+    "romanization": "gil",
+    "example": "길 옆 작은 공원에서 잠깐 멈춰요.",
+    "example_translation": "کنار خیابان، برای لحظه‌ای در یک پارک کوچک توقف می‌کند.",
+    "variants": ["길"]
+  },
+  {
+    "id": "k158",
+    "word": "옆",
+    "meaning": "کنار؛ پهلو",
+    "romanization": "yeop",
+    "example": "길 옆 작은 공원에서 잠깐 멈춰요.",
+    "example_translation": "کنار خیابان، برای لحظه‌ای در یک پارک کوچک توقف می‌کند.",
+    "variants": ["옆"]
+  },
+  {
+    "id": "k159",
+    "word": "작다",
+    "meaning": "کوچک بودن",
+    "romanization": "jakda",
+    "example": "길 옆 작은 공원에서 잠깐 멈춰요.",
+    "example_translation": "کنار خیابان، برای لحظه‌ای در یک پارک کوچک توقف می‌کند.",
+    "variants": ["작은"]
+  },
+  {
+    "id": "k160",
+    "word": "공원",
+    "meaning": "پارک",
+    "romanization": "gongwon",
+    "example": "길 옆 작은 공원에서 잠깐 멈춰요.",
+    "example_translation": "کنار خیابان، برای لحظه‌ای در یک پارک کوچک توقف می‌کند.",
+    "variants": ["공원에서"]
+  },
+  {
+    "id": "k161",
+    "word": "잠깐",
+    "meaning": "لحظه‌ای؛ کمی",
+    "romanization": "jamkkan",
+    "example": "길 옆 작은 공원에서 잠깐 멈춰요.",
+    "example_translation": "کنار خیابان، برای لحظه‌ای در یک پارک کوچک توقف می‌کند.",
+    "variants": ["잠깐"]
+  },
+  {
+    "id": "k162",
+    "word": "멈추다",
+    "meaning": "ایستادن؛ متوقف شدن",
+    "romanization": "meomchuda",
+    "example": "길 옆 작은 공원에서 잠깐 멈춰요.",
+    "example_translation": "کنار خیابان، برای لحظه‌ای در یک پارک کوچک توقف می‌کند.",
+    "variants": ["멈춰요"]
+  },
+  {
+    "id": "k163",
+    "word": "강아지",
+    "meaning": "سگ؛ توله‌سگ",
+    "romanization": "gangaji",
+    "example": "강아지가 신나게 뛰어놀고 있어요.",
+    "example_translation": "یک سگ با هیجان در حال بازی و دویدن است.",
+    "variants": ["강아지를", "강아지가"]
+  },
+  {
+    "id": "k164",
+    "word": "신나다",
+    "meaning": "هیجان‌زده شدن؛ پرانرژی بودن",
+    "romanization": "sinnada",
+    "example": "강아지가 신나게 뛰어놀고 있어요.",
+    "example_translation": "یک سگ با هیجان در حال بازی و دویدن است.",
+    "variants": ["신나게"]
+  },
+  {
+    "id": "k165",
+    "word": "뛰어놀다",
+    "meaning": "دویدن و بازی کردن",
+    "romanization": "ttwieonolda",
+    "example": "강아지가 신나게 뛰어놀고 있어요.",
+    "example_translation": "یک سگ با هیجان در حال بازی و دویدن است.",
+    "variants": ["뛰어놀고"]
+  },
+  {
+    "id": "k166",
+    "word": "있다",
+    "meaning": "بودن؛ وجود داشتن",
+    "romanization": "itda",
+    "example": "강아지가 신나게 뛰어놀고 있어요.",
+    "example_translation": "یک سگ با هیجان در حال بازی و دویدن است.",
+    "variants": ["있어요"]
+  },
+  {
+    "id": "k167",
+    "word": "보다",
+    "meaning": "دیدن؛ نگاه کردن",
+    "romanization": "boda",
+    "example": "호민은 강아지를 보며 웃어요.",
+    "example_translation": "هومین با دیدن سگ لبخند می‌زند.",
+    "variants": ["보며"]
+  },
+  {
+    "id": "k168",
+    "word": "웃다",
+    "meaning": "خندیدن؛ لبخند زدن",
+    "romanization": "utda",
+    "example": "호민은 강아지를 보며 웃어요.",
+    "example_translation": "هومین با دیدن سگ لبخند می‌زند.",
+    "variants": ["웃어요"]
+  },
+  {
+    "id": "k169",
+    "word": "도착하다",
+    "meaning": "رسیدن",
+    "romanization": "dochakhada",
+    "example": "시장에 도착하니 사람들이 많고 아주 활기차요.",
+    "example_translation": "وقتی هومین به بازار می‌رسد، آدم‌های زیادی هستند و بازار خیلی پرجنب‌وجوش است.",
+    "variants": ["도착한", "도착하니"]
+  },
+  {
+    "id": "k170",
+    "word": "아주",
+    "meaning": "خیلی؛ بسیار",
+    "romanization": "aju",
+    "example": "시장에 도착하니 사람들이 많고 아주 활기차요.",
+    "example_translation": "وقتی هومین به بازار می‌رسد، آدم‌های زیادی هستند و بازار خیلی پرجنب‌وجوش است.",
+    "variants": ["아주"]
+  },
+  {
+    "id": "k171",
+    "word": "활기차다",
+    "meaning": "پرجنب‌وجوش و سرزنده بودن",
+    "romanization": "hwalgichada",
+    "example": "시장에 도착하니 사람들이 많고 아주 활기차요.",
+    "example_translation": "وقتی هومین به بازار می‌رسد، آدم‌های زیادی هستند و بازار خیلی پرجنب‌وجوش است.",
+    "variants": ["활기차요"]
+  },
+  {
+    "id": "k172",
+    "word": "과일",
+    "meaning": "میوه",
+    "romanization": "gwail",
+    "example": "호민은 따뜻한 빵을 사고 과일과 채소도 사요.",
+    "example_translation": "هومین نان گرم می‌خرد و میوه و سبزیجات هم می‌خرد.",
+    "variants": ["과일과"]
+  },
+  {
+    "id": "k173",
+    "word": "채소",
+    "meaning": "سبزیجات",
+    "romanization": "chaeso",
+    "example": "호민은 따뜻한 빵을 사고 과일과 채소도 사요.",
+    "example_translation": "هومین نان گرم می‌خرد و میوه و سبزیجات هم می‌خرد.",
+    "variants": ["채소도"]
+  },
+  {
+    "id": "k174",
+    "word": "생선",
+    "meaning": "ماهی",
+    "romanization": "saengseon",
+    "example": "생선 가게에서는 아저씨가 큰 소리로 생선을 팔고 있어요.",
+    "example_translation": "در مغازه‌ی ماهی‌فروشی، مرد فروشنده با صدای بلند ماهی می‌فروشد.",
+    "variants": ["생선을", "생선"]
+  },
+  {
+    "id": "k175",
+    "word": "가게",
+    "meaning": "مغازه؛ فروشگاه",
+    "romanization": "gage",
+    "example": "생선 가게에서는 아저씨가 큰 소리로 생선을 팔고 있어요.",
+    "example_translation": "در مغازه‌ی ماهی‌فروشی، مرد فروشنده با صدای بلند ماهی می‌فروشد.",
+    "variants": ["가게에서는"]
+  },
+  {
+    "id": "k176",
+    "word": "아저씨",
+    "meaning": "آقا؛ مرد میانسال یا فروشنده",
+    "romanization": "ajeossi",
+    "example": "생선 가게에서는 아저씨가 큰 소리로 생선을 팔고 있어요.",
+    "example_translation": "در مغازه‌ی ماهی‌فروشی، مرد فروشنده با صدای بلند ماهی می‌فروشد.",
+    "variants": ["아저씨가"]
+  },
+  {
+    "id": "k177",
+    "word": "크다",
+    "meaning": "بزرگ بودن؛ بلند بودن (صدا)",
+    "romanization": "keuda",
+    "example": "생선 가게에서는 아저씨가 큰 소리로 생선을 팔고 있어요.",
+    "example_translation": "در مغازه‌ی ماهی‌فروشی، مرد فروشنده با صدای بلند ماهی می‌فروشد.",
+    "variants": ["큰"]
+  },
+  {
+    "id": "k178",
+    "word": "소리",
+    "meaning": "صدا",
+    "romanization": "sori",
+    "example": "생선 가게에서는 아저씨가 큰 소리로 생선을 팔고 있어요.",
+    "example_translation": "در مغازه‌ی ماهی‌فروشی، مرد فروشنده با صدای بلند ماهی می‌فروشد.",
+    "variants": ["소리로"]
+  },
+  {
+    "id": "k179",
+    "word": "팔다",
+    "meaning": "فروختن",
+    "romanization": "palda",
+    "example": "생선 가게에서는 아저씨가 큰 소리로 생선을 팔고 있어요.",
+    "example_translation": "در مغازه‌ی ماهی‌فروشی، مرد فروشنده با صدای بلند ماهی می‌فروشد.",
+    "variants": ["팔고"]
+  },
+  {
+    "id": "k180",
+    "word": "구경하다",
+    "meaning": "تماشا کردن؛ سر زدن و دیدن",
+    "romanization": "gugyeonghada",
+    "example": "호민은 생선을 구경만 해요.",
+    "example_translation": "هومین فقط ماهی‌ها را تماشا می‌کند.",
+    "variants": ["구경만"]
+  },
+  {
+    "id": "k181",
+    "word": "하다",
+    "meaning": "انجام دادن",
+    "romanization": "hada",
+    "example": "호민은 생선을 구경만 해요.",
+    "example_translation": "هومین فقط ماهی‌ها را تماشا می‌کند.",
+    "variants": ["해요"]
+  },
+  {
+    "id": "k182",
+    "word": "그리고",
+    "meaning": "و؛ سپس؛ بعد",
+    "romanization": "geurigo",
+    "example": "그리고 떡집에서 따뜻한 떡도 조금 사요.",
+    "example_translation": "بعد هم از مغازه‌ی 떡 کمی 떡 گرم می‌خرد.",
+    "variants": ["그리고"]
+  },
+  {
+    "id": "k183",
+    "word": "떡집",
+    "meaning": "مغازه‌ی کیک برنجی کره‌ای (تُک)",
+    "romanization": "tteokjip",
+    "example": "그리고 떡집에서 따뜻한 떡도 조금 사요.",
+    "example_translation": "بعد هم از مغازه‌ی 떡 کمی 떡 گرم می‌خرد.",
+    "variants": ["떡집에서"]
+  },
+  {
+    "id": "k184",
+    "word": "떡",
+    "meaning": "کیک برنجی سنتی کره‌ای",
+    "romanization": "tteok",
+    "example": "그리고 떡집에서 따뜻한 떡도 조금 사요.",
+    "example_translation": "بعد هم از مغازه‌ی 떡 کمی 떡 گرم می‌خرد.",
+    "variants": ["떡도"]
+  },
+  {
+    "id": "k185",
+    "word": "조금",
+    "meaning": "کمی؛ اندکی",
+    "romanization": "jogeum",
+    "example": "그리고 떡집에서 따뜻한 떡도 조금 사요.",
+    "example_translation": "بعد هم از مغازه‌ی 떡 کمی 떡 گرم می‌خرد.",
+    "variants": ["조금"]
+  },
+  {
+    "id": "k186",
+    "word": "친구",
+    "meaning": "دوست",
+    "romanization": "chingu",
+    "example": "그리고 친구 수진이를 만나요.",
+    "example_translation": "بعد دوستش، سوجین، را می‌بیند.",
+    "variants": ["친구"]
+  },
+  {
+    "id": "k187",
+    "word": "수진",
+    "meaning": "سوجین؛ اسم",
+    "romanization": "Sujin",
+    "example": "그리고 친구 수진이를 만나요.",
+    "example_translation": "بعد دوستش، سوجین، را می‌بیند.",
+    "variants": ["수진이를", "수진이는", "수진아"]
+  },
+  {
+    "id": "k188",
+    "word": "만나다",
+    "meaning": "ملاقات کردن؛ دیدن",
+    "romanization": "mannada",
+    "example": "그리고 친구 수진이를 만나요.",
+    "example_translation": "بعد دوستش، سوجین، را می‌بیند.",
+    "variants": ["만나요"]
+  },
+  {
+    "id": "k189",
+    "word": "안녕",
+    "meaning": "سلام؛ خداحافظ (غیررسمی)",
+    "romanization": "annyeong",
+    "example": "“호민아, 안녕!”",
+    "example_translation": "«هومین، سلام!»",
+    "variants": ["안녕"]
+  },
+  {
+    "id": "k190",
+    "word": "오랜만이다",
+    "meaning": "خیلی وقت است ندیدمت؛ بعد از مدت طولانی",
+    "romanization": "oraenmanida",
+    "example": "“수진아, 오랜만이야!”",
+    "example_translation": "«سوجین، خیلی وقته ندیدمت!»",
+    "variants": ["오랜만이야"]
+  },
+  {
+    "id": "k191",
+    "word": "두",
+    "meaning": "دو",
+    "romanization": "du",
+    "example": "두 사람은 날씨와 쇼핑 이야기를 해요.",
+    "example_translation": "آن دو درباره‌ی هوا و خریدشان صحبت می‌کنند.",
+    "variants": ["두"]
+  },
+  {
+    "id": "k192",
+    "word": "날씨",
+    "meaning": "آب‌وهوا",
+    "romanization": "nalssi",
+    "example": "두 사람은 날씨와 쇼핑 이야기를 해요.",
+    "example_translation": "آن دو درباره‌ی هوا و خریدشان صحبت می‌کنند.",
+    "variants": ["날씨와"]
+  },
+  {
+    "id": "k193",
+    "word": "쇼핑",
+    "meaning": "خرید کردن؛ شاپینگ",
+    "romanization": "syoping",
+    "example": "두 사람은 날씨와 쇼핑 이야기를 해요.",
+    "example_translation": "آن دو درباره‌ی هوا و خریدشان صحبت می‌کنند.",
+    "variants": ["쇼핑"]
+  },
+  {
+    "id": "k194",
+    "word": "이야기",
+    "meaning": "صحبت؛ گفتگو؛ داستان",
+    "romanization": "iyagi",
+    "example": "두 사람은 날씨와 쇼핑 이야기를 해요.",
+    "example_translation": "آن دو درباره‌ی هوا و خریدشان صحبت می‌کنند.",
+    "variants": ["이야기를"]
+  },
+  {
+    "id": "k195",
+    "word": "커피",
+    "meaning": "قهوه",
+    "romanization": "keopi",
+    "example": "수진이는 커피를 사러 가요.",
+    "example_translation": "سوجین برای خرید قهوه می‌رود.",
+    "variants": ["커피를"]
+  },
+  {
+    "id": "k196",
+    "word": "꽃집",
+    "meaning": "گل‌فروشی",
+    "romanization": "kkotjip",
+    "example": "호민은 꽃집에서 예쁜 노란 꽃도 사요.",
+    "example_translation": "هومین از گل‌فروشی هم گل‌های زرد و زیبایی می‌خرد.",
+    "variants": ["꽃집에서"]
+  },
+  {
+    "id": "k197",
+    "word": "예쁘다",
+    "meaning": "زیبا بودن؛ قشنگ بودن",
+    "romanization": "yeppeuda",
+    "example": "호민은 꽃집에서 예쁜 노란 꽃도 사요.",
+    "example_translation": "هومین از گل‌فروشی هم گل‌های زرد و زیبایی می‌خرد.",
+    "variants": ["예쁜"]
+  },
+  {
+    "id": "k198",
+    "word": "노랗다",
+    "meaning": "زرد بودن",
+    "romanization": "norata",
+    "example": "호민은 꽃집에서 예쁜 노란 꽃도 사요.",
+    "example_translation": "هومین از گل‌فروشی هم گل‌های زرد و زیبایی می‌خرد.",
+    "variants": ["노란"]
+  },
+  {
+    "id": "k199",
+    "word": "꽃",
+    "meaning": "گل",
+    "romanization": "kkot",
+    "example": "호민은 꽃집에서 예쁜 노란 꽃도 사요.",
+    "example_translation": "هومین از گل‌فروشی هم گل‌های زرد و زیبایی می‌خرد.",
+    "variants": ["꽃도"]
+  },
+  {
+    "id": "k200",
+    "word": "집",
+    "meaning": "خانه",
+    "romanization": "jip",
+    "example": "그리고 집으로 돌아가요.",
+    "example_translation": "بعد به خانه برمی‌گردد.",
+    "variants": ["집으로", "집에"]
+  },
+  {
+    "id": "k201",
+    "word": "돌아가다",
+    "meaning": "برگشتن؛ بازگشتن",
+    "romanization": "doragada",
+    "example": "그리고 집으로 돌아가요.",
+    "example_translation": "بعد به خانه برمی‌گردد.",
+    "variants": ["돌아가요"]
+  },
+  {
+    "id": "k202",
+    "word": "행복하다",
+    "meaning": "خوشحال و خوشبخت بودن",
+    "romanization": "haengbokhada",
+    "example": "집에 도착한 호민은 행복해요.",
+    "example_translation": "هومین وقتی به خانه می‌رسد، خوشحال است.",
+    "variants": ["행복해요"]
+  },
+  {
+    "id": "a1_001",
+    "word": "지금",
+    "meaning": "الان؛ همین حالا",
+    "romanization": "jigeum",
+    "example": "지금 뭐 해요?",
+    "example_translation": "الان چیکار می‌کنی؟",
+    "variants": ["지금은", "지금도", "지금"]
+  },
+  {
+    "id": "a1_002",
+    "word": "어제",
+    "meaning": "دیروز",
+    "romanization": "eoje",
+    "example": "어제 비가 왔어요.",
+    "example_translation": "دیروز باران آمد.",
+    "variants": ["어제는", "어제도", "어제"]
+  },
+  {
+    "id": "a1_003",
+    "word": "내일",
+    "meaning": "فردا",
+    "romanization": "naeil",
+    "example": "내일 학교에 가요.",
+    "example_translation": "فردا به مدرسه می‌روم.",
+    "variants": ["내일은", "내일도", "내일"]
+  },
+  {
+    "id": "a1_004",
+    "word": "이해하다",
+    "meaning": "فهمیدن؛ متوجه شدن",
+    "romanization": "ihaehada",
+    "example": "한국어를 조금 이해해요.",
+    "example_translation": "کمی کره‌ای می‌فهمم.",
+    "variants": ["이해했어요", "이해해요", "이해하고"]
+  },
+  {
+    "id": "a1_005",
+    "word": "모르다",
+    "meaning": "ندانستن",
+    "romanization": "moreuda",
+    "example": "그 단어를 몰라요.",
+    "example_translation": "آن کلمه را نمی‌دانم.",
+    "variants": ["몰랐어요", "몰라요", "모르고"]
+  },
+  {
+    "id": "a1_006",
+    "word": "기다리다",
+    "meaning": "منتظر ماندن",
+    "romanization": "gidarida",
+    "example": "여기서 기다릴게요.",
+    "example_translation": "اینجا منتظر می‌مانم.",
+    "variants": ["기다렸어요", "기다려요", "기다리고"]
+  },
+  {
+    "id": "b001",
+    "word": "경험하다",
+    "meaning": "تجربه کردن",
+    "romanization": "gyeongheomhada",
+    "example": "새로운 문화를 직접 경험해 보았어요.",
+    "example_translation": "فرهنگ جدیدی را از نزدیک تجربه کردم.",
+    "variants": ["경험해", "경험하고", "경험한"]
+  },
+  {
+    "id": "b002",
+    "word": "결정하다",
+    "meaning": "تصمیم گرفتن؛ قطعی کردن",
+    "romanization": "gyeoljeonghada",
+    "example": "오랜 고민 끝에 유학을 결정했어요.",
+    "example_translation": "پس از فکر زیاد، برای تحصیل در خارج تصمیم گرفتم.",
+    "variants": ["결정하고", "결정했어요", "결정한"]
+  },
+  {
+    "id": "b003",
+    "word": "해결하다",
+    "meaning": "حل کردن؛ رفع کردن (مشکل)",
+    "romanization": "haegyeolhada",
+    "example": "함께 이야기해서 문제를 해결했어요.",
+    "example_translation": "با هم صحبت کردیم و مشکل را حل کردیم.",
+    "variants": ["해결하고", "해결했어요", "해결한"]
+  },
+  {
+    "id": "b004",
+    "word": "노력하다",
+    "meaning": "تلاش کردن؛ کوشش کردن",
+    "romanization": "noryeokhada",
+    "example": "목표를 이루기 위해 매일 노력해요.",
+    "example_translation": "برای رسیدن به هدفم هر روز تلاش می‌کنم.",
+    "variants": ["노력하고", "노력해요", "노력한"]
+  },
+  {
+    "id": "b005",
+    "word": "상황",
+    "meaning": "وضعیت؛ شرایط",
+    "romanization": "sanghwang",
+    "example": "현재 상황을 정확히 파악해야 해요.",
+    "example_translation": "باید وضعیت فعلی را دقیق درک کنیم.",
+    "variants": ["상황을", "상황이", "상황은", "상황"]
+  },
+  {
+    "id": "b006",
+    "word": "표현하다",
+    "meaning": "بیان کردن؛ ابراز کردن",
+    "romanization": "pyohyeonhada",
+    "example": "감정을 말로 자연스럽게 표현하기 어려워요.",
+    "example_translation": "بیان احساسات با کلام به شکل طبیعی برایم سخت است.",
+    "variants": ["표현하기", "표현하고", "표현한"]
+  },
+  {
+    "id": "b007",
+    "word": "변화",
+    "meaning": "تغییر؛ دگرگونی",
+    "romanization": "byeonhwa",
+    "example": "계절이 바뀌면서 큰 변화가 생겼어요.",
+    "example_translation": "با عوض شدن فصل، تغییر بزرگی رخ داد.",
+    "variants": ["변화가", "변화를", "변화는", "변화"]
+  },
+  {
+    "id": "b008",
+    "word": "영향",
+    "meaning": "تأثیر؛ اثرگذاری",
+    "romanization": "yeonghyang",
+    "example": "독서는 사고방식에 좋은 영향을 줘요.",
+    "example_translation": "مطالعه روی طرز فکر تأثیر خوبی می‌گذارد.",
+    "variants": ["영향을", "영향이", "영향은", "영향"]
+  },
+  {
+    "id": "b009",
+    "word": "선택하다",
+    "meaning": "انتخاب کردن؛ برگزیدن",
+    "romanization": "seontaekhada",
+    "example": "신중하게 진로를 선택해야 해요.",
+    "example_translation": "باید مسیر شغلی یا تحصیلی را با دقت انتخاب کنی.",
+    "variants": ["선택하고", "선택해야", "선택한"]
+  },
+  {
+    "id": "b010",
+    "word": "이유",
+    "meaning": "دلیل؛ علت",
+    "romanization": "iyu",
+    "example": "늦게 도착한 이유를 설명해 주세요.",
+    "example_translation": "لطفاً دلیل دیر رسیدن را توضیح دهید.",
+    "variants": ["이유를", "이유가", "이유는", "이유"]
+  },
+  {
+    "id": "b011",
+    "word": "관심",
+    "meaning": "علاقه؛ توجه",
+    "romanization": "gwansim",
+    "example": "요즘 한국 문학에 관심이 많아졌어요.",
+    "example_translation": "این روزها علاقه‌ام به ادبیات کره‌ای بیشتر شده است.",
+    "variants": ["관심이", "관심을", "관심은", "관심"]
+  },
+  {
+    "id": "b012",
+    "word": "발전하다",
+    "meaning": "پیشرفت کردن؛ توسعه یافتن",
+    "romanization": "baljeonhada",
+    "example": "꾸준히 연습하면 실력이 발전해요.",
+    "example_translation": "اگر مداوم تمرین کنی، مهارتت پیشرفت می‌کند.",
+    "variants": ["발전하고", "발전해요", "발전한"]
+  },
+  {
+    "id": "b013",
+    "word": "기준",
+    "meaning": "معیار؛ استاندارد",
+    "romanization": "gijun",
+    "example": "평가 기준을 먼저 확인해 보세요.",
+    "example_translation": "ابتدا معیارهای ارزیابی را بررسی کنید.",
+    "variants": ["기준을", "기준이", "기준은", "기준"]
+  },
+  {
+    "id": "b014",
+    "word": "분위기",
+    "meaning": "فضا؛ حال‌وهوا",
+    "romanization": "bunwigi",
+    "example": "그 카페는 분위기가 차분하고 좋아요.",
+    "example_translation": "آن کافه حال‌وهوای آرام و خوبی دارد.",
+    "variants": ["분위기가", "분위기를", "분위기는", "분위기"]
+  },
+  {
+    "id": "b015",
+    "word": "태도",
+    "meaning": "نگرش؛ رفتار؛ برخورد",
+    "romanization": "taedo",
+    "example": "어려운 일 앞에서도 긍정적인 태도를 유지해요.",
+    "example_translation": "حتی در برابر کارهای سخت هم نگرش مثبت حفظ می‌کند.",
+    "variants": ["태도를", "태도가", "태도는", "태도"]
+  },
+  {
+    "id": "b016",
+    "word": "엘리베이터",
+    "meaning": "آسانسور",
+    "romanization": "ellibeiteo",
+    "example": "빅토리아는 엘리베이터 소리도, 계단을 올라오는 소리도 듣지 못했어요.",
+    "example_translation": "ویکتوریا نه صدای آسانسور را شنیده بود و نه صدای کسی که از پله‌ها بالا می‌آید.",
+    "variants": ["엘리베이터"]
+  },
+  {
+    "id": "b017",
+    "word": "계단",
+    "meaning": "پله؛ راه‌پله",
+    "romanization": "gyedan",
+    "example": "계단을 올라오는 소리도 듣지 못했어요.",
+    "example_translation": "صدای کسی که از پله‌ها بالا می‌آید را هم نشنیده بود.",
+    "variants": ["계단을"]
+  },
+  {
+    "id": "b018",
+    "word": "올라오다",
+    "meaning": "بالا آمدن",
+    "romanization": "ollaoda",
+    "example": "계단을 올라오는 소리도 듣지 못했어요.",
+    "example_translation": "صدای کسی که از پله‌ها بالا می‌آید را هم نشنیده بود.",
+    "variants": ["올라오는"]
+  },
+  {
+    "id": "b019",
+    "word": "이상하다",
+    "meaning": "عجیب و غیرعادی بودن",
+    "romanization": "isanghada",
+    "example": "그래서 조금 이상하다고 생각했어요.",
+    "example_translation": "برای همین فکر کرد کمی عجیب است.",
+    "variants": ["이상하다고"]
+  },
+  {
+    "id": "b020",
+    "word": "생각하다",
+    "meaning": "فکر کردن؛ تصور کردن",
+    "romanization": "saenggakhada",
+    "example": "그래서 조금 이상하다고 생각했어요.",
+    "example_translation": "برای همین فکر کرد کمی عجیب است.",
+    "variants": ["생각했어요"]
+  },
+  {
+    "id": "b021",
+    "word": "급하다",
+    "meaning": "عجله داشتن؛ فوری بودن",
+    "romanization": "geupada",
+    "example": "그녀는 급하게 신발을 신다가 넘어질 뻔했어요.",
+    "example_translation": "او با عجله داشت کفش‌هایش را می‌پوشید که نزدیک بود زمین بخورد.",
+    "variants": ["급하게"]
+  },
+  {
+    "id": "b022",
+    "word": "신발",
+    "meaning": "کفش",
+    "romanization": "sinbal",
+    "example": "그녀는 급하게 신발을 신다가 넘어질 뻔했어요.",
+    "example_translation": "او با عجله داشت کفش‌هایش را می‌پوشید که نزدیک بود زمین بخورد.",
+    "variants": ["신발을"]
+  },
+  {
+    "id": "b023",
+    "word": "신다",
+    "meaning": "پوشیدن (کفش یا جوراب)",
+    "romanization": "sinda",
+    "example": "그녀는 급하게 신발을 신다가 넘어질 뻔했어요.",
+    "example_translation": "او با عجله داشت کفش‌هایش را می‌پوشید که نزدیک بود زمین بخورد.",
+    "variants": ["신다가"]
+  },
+  {
+    "id": "b024",
+    "word": "넘어지다",
+    "meaning": "زمین خوردن؛ افتادن",
+    "romanization": "neomeojida",
+    "example": "그녀는 급하게 신발을 신다가 넘어질 뻔했어요.",
+    "example_translation": "او با عجله داشت کفش‌هایش را می‌پوشید که نزدیک بود زمین بخورد.",
+    "variants": ["넘어질"]
+  },
+  {
+    "id": "b025",
+    "word": "바닥",
+    "meaning": "کف؛ زمین",
+    "romanization": "badak",
+    "example": "바닥에는 편지가 많이 있었어요.",
+    "example_translation": "روی زمین نامه‌های زیادی بود.",
+    "variants": ["바닥에는"]
+  },
+  {
+    "id": "b026",
+    "word": "편지",
+    "meaning": "نامه",
+    "romanization": "pyeonji",
+    "example": "바닥에는 편지가 많이 있었어요.",
+    "example_translation": "روی زمین نامه‌های زیادی بود.",
+    "variants": ["편지가"]
+  },
+  {
+    "id": "b027",
+    "word": "늦다",
+    "meaning": "دیر کردن؛ دیر شدن",
+    "romanization": "neutda",
+    "example": "오늘도 늦었고, 이번 달에 벌써 세 번째였어요.",
+    "example_translation": "امروز هم دیر کرده بود و این سومین بار در این ماه بود.",
+    "variants": ["늦었고"]
+  },
+  {
+    "id": "b028",
+    "word": "벌써",
+    "meaning": "از قبل؛ تا الان هم؛ زودتر از انتظار",
+    "romanization": "beolsseo",
+    "example": "이번 달에 벌써 세 번째였어요.",
+    "example_translation": "در این ماه تا همین الان سومین بار بود.",
+    "variants": ["벌써"]
+  },
+  {
+    "id": "b029",
+    "word": "손님",
+    "meaning": "مهمان؛ مشتری",
+    "romanization": "sonnim",
+    "example": "그런데 손님까지 찾아왔어요.",
+    "example_translation": "حالا یک مهمان هم به سراغش آمده بود.",
+    "variants": ["손님까지"]
+  },
+  {
+    "id": "b030",
+    "word": "찾아오다",
+    "meaning": "به دیدار کسی آمدن؛ سر زدن",
+    "romanization": "chajaoda",
+    "example": "그런데 손님까지 찾아왔어요.",
+    "example_translation": "حالا یک مهمان هم به سراغش آمده بود.",
+    "variants": ["찾아왔어요"]
+  },
+  {
+    "id": "b031",
+    "word": "속",
+    "meaning": "داخل؛ درون؛ دل",
+    "romanization": "sok",
+    "example": "빅토리아는 속으로 생각했어요.",
+    "example_translation": "ویکتوریا در دلش فکر کرد.",
+    "variants": ["속으로"]
+  },
+  {
+    "id": "b032",
+    "word": "표정",
+    "meaning": "حالت چهره؛ قیافه",
+    "romanization": "pyojeong",
+    "example": "하지만 지금은 이야기할 시간이 없다는 표정이었어요.",
+    "example_translation": "اما از چهره‌اش معلوم بود که الان وقت صحبت کردن ندارد.",
+    "variants": ["표정이었어요"]
+  },
+  {
+    "id": "b034",
+    "word": "어떻다",
+    "meaning": "چطور بودن؛ چگونه بودن",
+    "romanization": "eotteota",
+    "example": "빅토리아 씨, 오늘 기분이 어떠세요?",
+    "example_translation": "خانم ویکتوریا، امروز حالتان چطور است؟",
+    "variants": ["어떠세요"]
+  },
+  {
+    "id": "b035",
+    "word": "계시다",
+    "meaning": "بودن؛ حضور داشتن (محترمانه)",
+    "romanization": "gyesida",
+    "example": "좋은 하루 보내고 계세요?",
+    "example_translation": "روز خوبی دارید سپری می‌کنید؟",
+    "variants": ["계세요"]
+  },
+  {
+    "id": "b036",
+    "word": "회사",
+    "meaning": "شرکت؛ اداره",
+    "romanization": "hoesa",
+    "example": "저는 회사의 이사님이 보내셔서 왔어요.",
+    "example_translation": "من از طرف مدیر شرکت آمده‌ام.",
+    "variants": ["회사의"]
+  },
+  {
+    "id": "b037",
+    "word": "이사",
+    "meaning": "مدیر؛ عضو هیئت‌مدیره",
+    "romanization": "isa",
+    "example": "저는 회사의 이사님이 보내셔서 왔어요.",
+    "example_translation": "من از طرف مدیر شرکت آمده‌ام.",
+    "variants": ["이사님의", "이사님이"]
+  },
+  {
+    "id": "b038",
+    "word": "인사",
+    "meaning": "سلام؛ احوالپرسی؛ درود",
+    "romanization": "insa",
+    "example": "이사님의 인사를 전해 드리려고 왔습니다.",
+    "example_translation": "آمده‌ام سلام و احوالپرسی مدیر را به شما برسانم.",
+    "variants": ["인사를"]
+  },
+  {
+    "id": "b039",
+    "word": "전하다",
+    "meaning": "رساندن؛ منتقل کردن (پیام یا سلام)",
+    "romanization": "jeonhada",
+    "example": "이사님의 인사를 전해 드리려고 왔습니다.",
+    "example_translation": "آمده‌ام سلام و احوالپرسی مدیر را به شما برسانم.",
+    "variants": ["전해"]
+  },
+  {
+    "id": "b040",
+    "word": "드리다",
+    "meaning": "تقدیم کردن؛ انجام دادن برای دیگری (محترمانه)",
+    "romanization": "deurida",
+    "example": "이사님의 인사를 전해 드리려고 왔습니다.",
+    "example_translation": "آمده‌ام سلام و احوالپرسی مدیر را به شما برسانم.",
+    "variants": ["드리려고"]
+  },
+  {
+    "id": "b041",
+    "word": "얼굴",
+    "meaning": "صورت؛ چهره",
+    "romanization": "eolgul",
+    "example": "빅토리아의 얼굴에서 웃음이 사라졌어요.",
+    "example_translation": "لبخند از روی صورت ویکتوریا ناپدید شد.",
+    "variants": ["얼굴에서"]
+  },
+  {
+    "id": "b042",
+    "word": "웃음",
+    "meaning": "لبخند؛ خنده",
+    "romanization": "useum",
+    "example": "빅토리아의 얼굴에서 웃음이 사라졌어요.",
+    "example_translation": "لبخند از روی صورت ویکتوریا ناپدید شد.",
+    "variants": ["웃음이"]
+  },
+  {
+    "id": "b043",
+    "word": "사라지다",
+    "meaning": "ناپدید شدن؛ محو شدن",
+    "romanization": "sarajida",
+    "example": "빅토리아의 얼굴에서 웃음이 사라졌어요.",
+    "example_translation": "لبخند از روی صورت ویکتوریا ناپدید شد.",
+    "variants": ["사라졌어요"]
+  },
+  {
+    "id": "b044",
+    "word": "어떻게",
+    "meaning": "چطور؛ چگونه",
+    "romanization": "eotteoke",
+    "example": "그런데 이 남자는 어떻게 내 이름을 알고 있지?",
+    "example_translation": "اما این مرد چطور اسم مرا می‌داند؟",
+    "variants": ["어떻게"]
+  },
+  {
+    "id": "b045",
+    "word": "이름",
+    "meaning": "اسم؛ نام",
+    "romanization": "ireum",
+    "example": "그런데 이 남자는 어떻게 내 이름을 알고 있지?",
+    "example_translation": "اما این مرد چطور اسم مرا می‌داند؟",
+    "variants": ["이름을"]
+  },
+  {
+    "id": "b046",
+    "word": "알다",
+    "meaning": "دانستن؛ شناختن",
+    "romanization": "alda",
+    "example": "그런데 이 남자는 어떻게 내 이름을 알고 있지?",
+    "example_translation": "اما این مرد چطور اسم مرا می‌داند؟",
+    "variants": ["알고"]
+  },
+  {
+    "id": "b077",
+    "word": "끝나다",
+    "meaning": "تمام شدن؛ به پایان رسیدن",
+    "romanization": "kkeunnada",
+    "example": "수업이 끝난 후, 하린은 바로 카페로 향했어요.",
+    "example_translation": "بعد از تمام شدن کلاس، هارین مستقیم به سمت کافه رفت.",
+    "variants": ["끝나는데", "끝난"]
+  },
+  {
+    "id": "b078",
+    "word": "하린",
+    "meaning": "هارین؛ اسم",
+    "romanization": "Harin",
+    "example": "수업이 끝난 후, 하린은 바로 카페로 향했어요.",
+    "example_translation": "بعد از تمام شدن کلاس، هارین مستقیم به سمت کافه رفت.",
+    "variants": ["하린은", "하린을", "하린의", "하린아"]
+  },
+  {
+    "id": "b079",
+    "word": "바로",
+    "meaning": "مستقیماً؛ بلافاصله؛ درست",
+    "romanization": "baro",
+    "example": "수업이 끝난 후, 하린은 바로 카페로 향했어요.",
+    "example_translation": "بعد از تمام شدن کلاس، هارین مستقیم به سمت کافه رفت.",
+    "variants": ["바로"]
+  },
+  {
+    "id": "b080",
+    "word": "향하다",
+    "meaning": "روانه شدن؛ به سمت جایی رفتن",
+    "romanization": "hyanghada",
+    "example": "수업이 끝난 후, 하린은 바로 카페로 향했어요.",
+    "example_translation": "بعد از تمام شدن کلاس، هارین مستقیم به سمت کافه رفت.",
+    "variants": ["향했어요"]
+  },
+  {
+    "id": "b081",
+    "word": "오래되다",
+    "meaning": "قدیمی بودن؛ کهنه بودن",
+    "romanization": "oraedoeda",
+    "example": "그때 오랜 친구 도윤에게 메시지가 왔어요.",
+    "example_translation": "همان موقع از دوست قدیمی‌اش، دویون، پیامی دریافت کرد.",
+    "variants": ["오래된", "오랜"]
+  },
+  {
+    "id": "b082",
+    "word": "도윤",
+    "meaning": "دویون؛ اسم",
+    "romanization": "Doyun",
+    "example": "그때 오랜 친구 도윤에게 메시지가 왔어요.",
+    "example_translation": "همان موقع از دوست قدیمی‌اش، دویون، پیامی دریافت کرد.",
+    "variants": ["도윤에게", "도윤은"]
+  },
+  {
+    "id": "b083",
+    "word": "메시지",
+    "meaning": "پیام؛ پیامک",
+    "romanization": "mesiji",
+    "example": "그때 오랜 친구 도윤에게 메시지가 왔어요.",
+    "example_translation": "همان موقع از دوست قدیمی‌اش، دویون، پیامی دریافت کرد.",
+    "variants": ["메시지가"]
+  },
+  {
+    "id": "b084",
+    "word": "휴대폰",
+    "meaning": "گوشی موبایل؛ تلفن همراه",
+    "romanization": "hyudaepon",
+    "example": "하린은 휴대폰 화면을 보면서 고민했어요.",
+    "example_translation": "هارین به صفحه گوشی نگاه کرد و کمی فکر کرد.",
+    "variants": ["휴대폰"]
+  },
+  {
+    "id": "b085",
+    "word": "화면",
+    "meaning": "صفحه نمایش؛ مانیتور",
+    "romanization": "hwamyeon",
+    "example": "하린은 휴대폰 화면을 보면서 고민했어요.",
+    "example_translation": "هارین به صفحه گوشی نگاه کرد و کمی فکر کرد.",
+    "variants": ["화면을"]
+  },
+  {
+    "id": "b086",
+    "word": "고민하다",
+    "meaning": "دغدغه داشتن؛ مردد بودن و فکر کردن",
+    "romanization": "gominhada",
+    "example": "하린은 휴대폰 화면을 보면서 고민했어요.",
+    "example_translation": "هارین به صفحه گوشی نگاه کرد و کمی فکر کرد.",
+    "variants": ["고민했어요"]
+  },
+  {
+    "id": "b087",
+    "word": "피곤하다",
+    "meaning": "خسته بودن",
+    "romanization": "pigonhada",
+    "example": "피곤했지만, 오랜만에 연락한 친구를 거절하고 싶지 않았어요.",
+    "example_translation": "خسته بود، اما نمی‌خواست دوستش را که بعد از مدت‌ها پیام داده بود رد کند.",
+    "variants": ["피곤했지만"]
+  },
+  {
+    "id": "b088",
+    "word": "오랜만이다",
+    "meaning": "بعد از مدتی طولانی؛ خیلی وقت است",
+    "romanization": "oraenmanida",
+    "example": "피곤했지만, 오랜만에 연락한 친구를 거절하고 싶지 않았어요.",
+    "example_translation": "خسته بود، اما نمی‌خواست دوستش را که بعد از مدت‌ها پیام داده بود رد کند.",
+    "variants": ["오랜만에"]
+  },
+  {
+    "id": "b089",
+    "word": "연락하다",
+    "meaning": "تماس گرفتن؛ ارتباط برقرار کردن",
+    "romanization": "yeollakhada",
+    "example": "피곤했지만, 오랜만에 연락한 친구를 거절하고 싶지 않았어요.",
+    "example_translation": "خسته بود، اما نمی‌خواست دوستش را که بعد از مدت‌ها پیام داده بود رد کند.",
+    "variants": ["연락한"]
+  },
+  {
+    "id": "b090",
+    "word": "거절하다",
+    "meaning": "رد کردن؛ نپذیرفتن",
+    "romanization": "geojeolhada",
+    "example": "피곤했지만, 오랜만에 연락한 친구를 거절하고 싶지 않았어요.",
+    "example_translation": "خسته بود، اما نمی‌خواست دوستش را که بعد از مدت‌ها پیام داده بود رد کند.",
+    "variants": ["거절하고"]
+  },
+  {
+    "id": "b091",
+    "word": "저녁",
+    "meaning": "عصر؛ شب هنگام",
+    "romanization": "jeonyeok",
+    "example": "저녁이 되고, 하린은 약속 장소에 도착했어요.",
+    "example_translation": "شب شد و هارین به محل قرار رسید.",
+    "variants": ["저녁이"]
+  },
+  {
+    "id": "b092",
+    "word": "약속",
+    "meaning": "قرار؛ قول",
+    "romanization": "yaksok",
+    "example": "저녁이 되고, 하린은 약속 장소에 도착했어요.",
+    "example_translation": "شب شد و هارین به محل قرار رسید.",
+    "variants": ["약속"]
+  },
+  {
+    "id": "b093",
+    "word": "장소",
+    "meaning": "مکان؛ محل",
+    "romanization": "jangso",
+    "example": "저녁이 되고, 하린은 약속 장소에 도착했어요.",
+    "example_translation": "شب شد و هارین به محل قرار رسید.",
+    "variants": ["장소에"]
+  },
+  {
+    "id": "b094",
+    "word": "보자마자",
+    "meaning": "به محض دیدن؛ همین که دید",
+    "romanization": "bojamaja",
+    "example": "도윤은 하린을 보자마자 조용히 물었어요.",
+    "example_translation": "دویون به محض دیدن هارین آرام پرسید:",
+    "variants": ["보자마자"]
+  },
+  {
+    "id": "b095",
+    "word": "예전",
+    "meaning": "گذشته؛ سابق؛ قبل",
+    "romanization": "yejeon",
+    "example": "도윤: 너 예전이랑 조금 달라졌어.",
+    "example_translation": "دویون: تو نسبت به قبل کمی تغییر کردی.",
+    "variants": ["예전에는", "예전이랑"]
+  },
+  {
+    "id": "b096",
+    "word": "달라지다",
+    "meaning": "تغییر کردن؛ متفاوت شدن",
+    "romanization": "dallajida",
+    "example": "도윤: 너 예전이랑 조금 달라졌어.",
+    "example_translation": "دویون: تو نسبت به قبل کمی تغییر کردی.",
+    "variants": ["달라졌는데", "달라졌어"]
+  },
+  {
+    "id": "b097",
+    "word": "것",
+    "meaning": "چیز؛ مورد",
+    "romanization": "geot",
+    "example": "예전에는 네가 좋아하는 것들을 이야기했잖아.",
+    "example_translation": "قبلاً درباره چیزهایی که دوست داشتی حرف می‌زدی.",
+    "variants": ["것들을", "것"]
+  },
+  {
+    "id": "b098",
+    "word": "그냥",
+    "meaning": "همین‌طوری؛ فقط؛ بی‌دلیل",
+    "romanization": "geunyang",
+    "example": "그런데 요즘 너는 그냥 하루하루 버티는 것 같아.",
+    "example_translation": "اما این روزها انگار فقط داری روزها رو تحمل می‌کنی.",
+    "variants": ["그냥"]
+  },
+  {
+    "id": "b099",
+    "word": "하루하루",
+    "meaning": "هر روز؛ روزبه‌روز",
+    "romanization": "haruharu",
+    "example": "그런데 요즘 너는 그냥 하루하루 버티는 것 같아.",
+    "example_translation": "اما این روزها انگار فقط داری روزها رو تحمل می‌کنی.",
+    "variants": ["하루하루"]
+  },
+  {
+    "id": "b100",
+    "word": "버티다",
+    "meaning": "دوام آوردن؛ تحمل کردن؛ مقاومت کردن",
+    "romanization": "beotida",
+    "example": "그런데 요즘 너는 그냥 하루하루 버티는 것 같아.",
+    "example_translation": "اما این روزها انگار فقط داری روزها رو تحمل می‌کنی.",
+    "variants": ["버티는"]
+  },
+  {
+    "id": "b101",
+    "word": "남다",
+    "meaning": "باقی ماندن؛ ماندگار شدن",
+    "romanization": "namda",
+    "example": "그 말이 마음에 남았기 때문이에요.",
+    "example_translation": "چون آن حرف در قلبش ماند.",
+    "variants": ["남았기"]
+  },
+  {
+    "id": "b102",
+    "word": "밤",
+    "meaning": "شب",
+    "romanization": "bam",
+    "example": "그날 밤, 집으로 돌아온 하린은 오래된 노트를 발견했어요.",
+    "example_translation": "آن شب، وقتی هارین به خانه برگشت، یک دفتر قدیمی پیدا کرد.",
+    "variants": ["밤"]
+  },
+  {
+    "id": "b103",
+    "word": "자신",
+    "meaning": "خود؛ خویشتن",
+    "romanization": "jasin",
+    "example": "몇 년 전에 자신이 쓴 꿈과 목표가 적혀 있는 노트였어요.",
+    "example_translation": "دفتری بود که چند سال قبل، رویاها و هدف‌های خودش را در آن نوشته بود.",
+    "variants": ["자신이"]
+  },
+  {
+    "id": "b104",
+    "word": "꿈",
+    "meaning": "رویا؛ خواب",
+    "romanization": "kkum",
+    "example": "몇 년 전에 자신이 쓴 꿈과 목표가 적혀 있는 노트였어요.",
+    "example_translation": "دفتری بود که چند سال قبل، رویاها و هدف‌های خودش را در آن نوشته بود.",
+    "variants": ["꿈과"]
+  },
+  {
+    "id": "b105",
+    "word": "목표",
+    "meaning": "هدف؛ مقصود",
+    "romanization": "mokpyo",
+    "example": "몇 년 전에 자신이 쓴 꿈과 목표가 적혀 있는 노트였어요.",
+    "example_translation": "دفتری بود که چند سال قبل، رویاها و هدف‌های خودش را در آن نوشته بود.",
+    "variants": ["목표가"]
+  },
+  {
+    "id": "b106",
+    "word": "적히다",
+    "meaning": "نوشته شده بودن؛ ثبت شدن",
+    "romanization": "jeokida",
+    "example": "몇 년 전에 자신이 쓴 꿈과 목표가 적혀 있는 노트였어요.",
+    "example_translation": "دفتری بود که چند سال قبل، رویاها و هدف‌های خودش را در آن نوشته بود.",
+    "variants": ["적혀"]
+  },
+  {
+    "id": "b107",
+    "word": "마지막",
+    "meaning": "آخرین؛ پایانی",
+    "romanization": "majimak",
+    "example": "마지막 페이지에는 이런 문장이 있었어요.",
+    "example_translation": "در آخرین صفحه یک جمله نوشته شده بود.",
+    "variants": ["마지막"]
+  },
+  {
+    "id": "b108",
+    "word": "페이지",
+    "meaning": "صفحه",
+    "romanization": "peiji",
+    "example": "마지막 페이지에는 이런 문장이 있었어요.",
+    "example_translation": "در آخرین صفحه یک جمله نوشته شده بود.",
+    "variants": ["페이지에는"]
+  },
+  {
+    "id": "b109",
+    "word": "이런",
+    "meaning": "این‌چنین؛ چنین؛ این‌طوری",
+    "romanization": "ireon",
+    "example": "마지막 페이지에는 이런 문장이 있었어요.",
+    "example_translation": "در آخرین صفحه یک جمله نوشته شده بود.",
+    "variants": ["이런"]
+  },
+  {
+    "id": "b110",
+    "word": "문장",
+    "meaning": "جمله",
+    "romanization": "munjang",
+    "example": "마지막 페이지에는 이런 문장이 있었어요.",
+    "example_translation": "در آخرین صفحه یک جمله نوشته شده بود.",
+    "variants": ["문장이"]
+  },
+  {
+    "id": "b111",
+    "word": "언젠가",
+    "meaning": "روزی روزگاری؛ بالاخره یک روز",
+    "romanization": "eonjenga",
+    "example": "언젠가 다시 나를 찾는 날이 오면, 새로운 시작을 하자.",
+    "example_translation": "اگر روزی دوباره خودم را پیدا کردم، یک شروع جدید داشته باشم.",
+    "variants": ["언젠가"]
+  },
+  {
+    "id": "b112",
+    "word": "찾다",
+    "meaning": "پیدا کردن؛ جستجو کردن",
+    "romanization": "chatda",
+    "example": "언젠가 다시 나를 찾는 날이 오면, 새로운 시작을 하자.",
+    "example_translation": "اگر روزی دوباره خودم را پیدا کردم، یک شروع جدید داشته باشم.",
+    "variants": ["찾는"]
+  },
+  {
+    "id": "b113",
+    "word": "날",
+    "meaning": "روز",
+    "romanization": "nal",
+    "example": "언젠가 다시 나를 찾는 날이 오면, 새로운 시작을 하자.",
+    "example_translation": "اگر روزی دوباره خودم را پیدا کردم، یک شروع جدید داشته باشم.",
+    "variants": ["날이"]
+  },
+  {
+    "id": "b114",
+    "word": "새롭다",
+    "meaning": "جدید و تازه بودن",
+    "romanization": "saeropda",
+    "example": "언젠가 다시 나를 찾는 날이 오면, 새로운 시작을 하자.",
+    "example_translation": "اگر روزی دوباره خودم را پیدا کردم، یک شروع جدید داشته باشم.",
+    "variants": ["새로운"]
+  },
+  {
+    "id": "b115",
+    "word": "시작",
+    "meaning": "شروع؛ آغاز",
+    "romanization": "sijak",
+    "example": "언젠가 다시 나를 찾는 날이 오면, 새로운 시작을 하자.",
+    "example_translation": "اگر روزی دوباره خودم را پیدا کردم، یک شروع جدید داشته باشم.",
+    "variants": ["시작을"]
+  },
+  {
+    "id": "b116",
+    "word": "미소",
+    "meaning": "لبخند",
+    "romanization": "miso",
+    "example": "하린은 오랜만에 미소를 지었어요.",
+    "example_translation": "هارین بعد از مدت‌ها لبخند زد.",
+    "variants": ["미소를"]
+  },
+  {
+    "id": "b117",
+    "word": "짓다",
+    "meaning": "ساختن؛ بروز دادن (حالت چهره یا لبخند)",
+    "romanization": "jitda",
+    "example": "하린은 오랜만에 미소를 지었어요.",
+    "example_translation": "هارین بعد از مدت‌ها لبخند زد.",
+    "variants": ["지었어요"]
+  },
+  {
+    "id": "b118",
+    "word": "다르다",
+    "meaning": "متفاوت بودن؛ فرق داشتن",
+    "romanization": "dareuda",
+    "example": "내일부터는 조금 다른 하루를 만들어 보자.",
+    "example_translation": "از فردا سعی می‌کنم یک روز متفاوت بسازم.",
+    "variants": ["다른"]
+  },
+  {
+    "id": "b119",
+    "word": "그렇게",
+    "meaning": "آن‌طور؛ بدین ترتیب؛ این‌گونه",
+    "romanization": "geureoke",
+    "example": "그렇게 하린의 새로운 하루가 시작되려고 했어요.",
+    "example_translation": "و این‌گونه، روز جدید هارین آماده شروع شدن بود.",
+    "variants": ["그렇게"]
+  },
+  {
+    "id": "b120",
+    "word": "시작되다",
+    "meaning": "شروع شدن؛ آغاز شدن",
+    "romanization": "sijakdoeda",
+    "example": "그렇게 하린의 새로운 하루가 시작되려고 했어요.",
+    "example_translation": "و این‌گونه، روز جدید هارین آماده شروع شدن بود.",
+    "variants": ["시작되려고"]
+  },
+  {
+    "id": "b121",
+    "word": "주말",
+    "meaning": "آخر هفته",
+    "romanization": "jumal",
+    "example": "주말 오후, 서윤은 오랜만에 아무런 약속이 없는 하루를 보내고 있었어요.",
+    "example_translation": "یک بعدازظهر آخر هفته، سئویون بعد از مدت‌ها داشت روزی را بدون هیچ قرار یا برنامه‌ای می‌گذراند.",
+    "variants": ["주말"]
+  },
+  {
+    "id": "b122",
+    "word": "서윤",
+    "meaning": "سئویون؛ اسم",
+    "romanization": "Seoyun",
+    "example": "주말 오후, 서윤은 오랜만에 아무런 약속이 없는 하루를 보내고 있었어요.",
+    "example_translation": "یک بعدازظهر آخر هفته، سئویون بعد از مدت‌ها داشت روزی را بدون هیچ قرار یا برنامه‌ای می‌گذراند.",
+    "variants": ["서윤에게", "서윤은"]
+  },
+  {
+    "id": "b123",
+    "word": "아무런",
+    "meaning": "هیچ‌گونه؛ هیچ (در ترکیب با اسامی منفی)",
+    "romanization": "amureon",
+    "example": "주말 오후, 서윤은 오랜만에 아무런 약속이 없는 하루를 보내고 있었어요.",
+    "example_translation": "یک بعدازظهر آخر هفته، سئویون بعد از مدت‌ها داشت روزی را بدون هیچ قرار یا برنامه‌ای می‌گذراند.",
+    "variants": ["아무런"]
+  },
+  {
+    "id": "b124",
+    "word": "냉장고",
+    "meaning": "یخچال",
+    "romanization": "naengjanggo",
+    "example": "냉장고를 열어 보니 며칠 전에 사 둔 채소와 고기가 눈에 들어왔어요.",
+    "example_translation": "وقتی در یخچال را باز کرد، چشمش به سبزیجات و گوشتی افتاد که چند روز قبل خریده بود.",
+    "variants": ["냉장고를"]
+  },
+  {
+    "id": "b125",
+    "word": "며칠",
+    "meaning": "چند روز",
+    "romanization": "myeochil",
+    "example": "냉장고를 열어 보니 며칠 전에 사 둔 채소와 고기가 눈에 들어왔어요.",
+    "example_translation": "وقتی در یخچال را باز کرد، چشمش به سبزیجات و گوشتی افتاد که چند روز قبل خریده بود.",
+    "variants": ["며칠"]
+  },
+  {
+    "id": "b126",
+    "word": "고기",
+    "meaning": "گوشت",
+    "romanization": "gogi",
+    "example": "냉장고를 열어 보니 며칠 전에 사 둔 채소와 고기가 눈에 들어왔어요.",
+    "example_translation": "وقتی در یخچال را باز کرد، چشمش به سبزیجات و گوشتی افتاد که چند روز قبل خریده بود.",
+    "variants": ["고기를", "고기"]
+  },
+  {
+    "id": "b127",
+    "word": "각종",
+    "meaning": "انواع؛ گوناگون",
+    "romanization": "gakjong",
+    "example": "그리고 각종 향신료가 눈에 들어왔어요.",
+    "example_translation": "و انواع ادویه‌ها به چشمش آمد.",
+    "variants": ["각종"]
+  },
+  {
+    "id": "b128",
+    "word": "향신료",
+    "meaning": "ادویه؛ ادویه‌جات",
+    "romanization": "hyangsinnyo",
+    "example": "그리고 각종 향신료가 눈에 들어왔어요.",
+    "example_translation": "و انواع ادویه‌ها به چشمش آمد.",
+    "variants": ["향신료가"]
+  },
+  {
+    "id": "b129",
+    "word": "눈",
+    "meaning": "چشم",
+    "romanization": "nun",
+    "example": "각종 향신료가 눈에 들어왔어요.",
+    "example_translation": "انواع ادویه‌ها به چشمش آمد.",
+    "variants": ["눈에"]
+  },
+  {
+    "id": "b130",
+    "word": "들어오다",
+    "meaning": "وارد شدن؛ به چشم آمدن",
+    "romanization": "deureooda",
+    "example": "각종 향신료가 눈에 들어왔어요.",
+    "example_translation": "انواع ادویه‌ها به چشمش آمد.",
+    "variants": ["들어왔어요"]
+  },
+  {
+    "id": "b131",
+    "word": "평소",
+    "meaning": "معمولاً؛ روزهای عادی",
+    "romanization": "pyeongso",
+    "example": "평소라면 간단하게 배달 음식을 시켰겠지만...",
+    "example_translation": "اگر روز معمولی بود، به‌سادگی غذای بیرون سفارش می‌داد، اما...",
+    "variants": ["평소라면"]
+  },
+  {
+    "id": "b132",
+    "word": "간단하다",
+    "meaning": "ساده و بی‌دردسر بودن",
+    "romanization": "gandanhada",
+    "example": "평소라면 간단하게 배달 음식을 시켰겠지만...",
+    "example_translation": "اگر روز معمولی بود، به‌سادگی غذای بیرون سفارش می‌داد، اما...",
+    "variants": ["간단하게"]
+  },
+  {
+    "id": "b133",
+    "word": "배달",
+    "meaning": "ارسال؛ پیک؛ دلیوری",
+    "romanization": "baedal",
+    "example": "평소라면 간단하게 배달 음식을 시켰겠지만...",
+    "example_translation": "اگر روز معمولی بود، به‌سادگی غذای بیرون سفارش می‌داد، اما...",
+    "variants": ["배달"]
+  },
+  {
+    "id": "b134",
+    "word": "음식",
+    "meaning": "غذا؛ خوراکی",
+    "romanization": "eumsik",
+    "example": "평소라면 간단하게 배달 음식을 시켰겠지만...",
+    "example_translation": "اگر روز معمولی بود، به‌سادگی غذای بیرون سفارش می‌داد، اما...",
+    "variants": ["음식을"]
+  },
+  {
+    "id": "b135",
+    "word": "시키다",
+    "meaning": "سفارش دادن؛ وادار کردن به کاری",
+    "romanization": "sikida",
+    "example": "평소라면 간단하게 배달 음식을 시켰겠지만...",
+    "example_translation": "اگر روز معمولی بود، به‌سادگی غذای بیرون سفارش می‌داد، اما...",
+    "variants": ["시켰겠지만"]
+  },
+  {
+    "id": "b136",
+    "word": "직접",
+    "meaning": "مستقیماً؛ شخصاً؛ خود",
+    "romanization": "jikjeop",
+    "example": "그날은 이상하게 직접 요리를 해 보고 싶었어요.",
+    "example_translation": "آن روز به شکل عجیبی دلش می‌خواست خودش آشپزی کند.",
+    "variants": ["직접"]
+  },
+  {
+    "id": "b137",
+    "word": "요리",
+    "meaning": "آشپزی؛ غذا پختن",
+    "romanization": "yori",
+    "example": "그날은 이상하게 직접 요리를 해 보고 싶었어요.",
+    "example_translation": "آن روز به شکل عجیبی دلش می‌خواست خودش آشپزی کند.",
+    "variants": ["요리도", "요리가", "요리를"]
+  },
+  {
+    "id": "b138",
+    "word": "인터넷",
+    "meaning": "اینترنت",
+    "romanization": "inteonet",
+    "example": "서윤은 인터넷에서 본 레시피를 그대로 따라 하기보다는...",
+    "example_translation": "سئویون به‌جای اینکه دقیقاً از دستور غذایی که در اینترنت دیده بود پیروی کند...",
+    "variants": ["인터넷에서"]
+  },
+  {
+    "id": "b139",
+    "word": "레시피",
+    "meaning": "دستور پخت غذا",
+    "romanization": "resipi",
+    "example": "서윤은 인터넷에서 본 레시피를 그대로 따라 하기보다는...",
+    "example_translation": "سئویون به‌جای اینکه دقیقاً از دستور غذایی که در اینترنت دیده بود پیروی کند...",
+    "variants": ["레시피를"]
+  },
+  {
+    "id": "b140",
+    "word": "그대로",
+    "meaning": "همان‌طور؛ بدون تغییر؛ دقیقاً همان‌طور",
+    "romanization": "geudaero",
+    "example": "레시피를 그대로 따라 하기보다는...",
+    "example_translation": "به‌جای اینکه دستور پخت را دقیقاً همان‌طور دنبال کند...",
+    "variants": ["그대로"]
+  },
+  {
+    "id": "b141",
+    "word": "따르다",
+    "meaning": "پیروی کردن؛ دنبال کردن",
+    "romanization": "ttareuda",
+    "example": "레시피를 그대로 따라 하기보다는...",
+    "example_translation": "به‌جای اینکه دستور پخت را دقیقاً همان‌طور دنبال کند...",
+    "variants": ["따라"]
+  },
+  {
+    "id": "b142",
+    "word": "원하다",
+    "meaning": "خواستن؛ آرزو داشتن",
+    "romanization": "wonhada",
+    "example": "자신이 원하는 맛을 만들어 보기로 했어요.",
+    "example_translation": "تصمیم گرفت طعمی را که خودش می‌خواست بسازد.",
+    "variants": ["원하는"]
+  },
+  {
+    "id": "b143",
+    "word": "맛",
+    "meaning": "طعم؛ مزه",
+    "romanization": "mat",
+    "example": "자신이 원하는 맛을 만들어 보기로 했어요.",
+    "example_translation": "تصمیم گرفت طعمی را که خودش می‌خواست بسازد.",
+    "variants": ["맛을", "맛과는", "맛"]
+  },
+  {
+    "id": "b144",
+    "word": "먼저",
+    "meaning": "ابتدا؛ اول",
+    "romanization": "meonjeo",
+    "example": "먼저 양파를 잘게 썰어 팬에 볶았어요.",
+    "example_translation": "اول پیاز را ریز خرد کرد و در ماهیتابه تفت داد.",
+    "variants": ["먼저"]
+  },
+  {
+    "id": "b145",
+    "word": "양파",
+    "meaning": "پیاز",
+    "romanization": "yangpa",
+    "example": "먼저 양파를 잘게 썰어 팬에 볶았어요.",
+    "example_translation": "اول پیاز را ریز خرد کرد و در ماهیتابه تفت داد.",
+    "variants": ["양파가", "양파를"]
+  },
+  {
+    "id": "b146",
+    "word": "잘게",
+    "meaning": "ریز؛ به‌صورت کوچک و خرد",
+    "romanization": "jalge",
+    "example": "먼저 양파를 잘게 썰어 팬에 볶았어요.",
+    "example_translation": "اول پیاز را ریز خرد کرد و در ماهیتابه تفت داد.",
+    "variants": ["잘게"]
+  },
+  {
+    "id": "b147",
+    "word": "썰다",
+    "meaning": "خرد کردن؛ برش زدن",
+    "romanization": "sseolda",
+    "example": "먼저 양파를 잘게 썰어 팬에 볶았어요.",
+    "example_translation": "اول پیاز را ریز خرد کرد و در ماهیتابه تفت داد.",
+    "variants": ["썰어"]
+  },
+  {
+    "id": "b148",
+    "word": "팬",
+    "meaning": "ماهیتابه؛ تابه",
+    "romanization": "paen",
+    "example": "먼저 양파를 잘게 썰어 팬에 볶았어요.",
+    "example_translation": "اول پیاز را ریز خرد کرد و در ماهیتابه تفت داد.",
+    "variants": ["팬에"]
+  },
+  {
+    "id": "b149",
+    "word": "볶다",
+    "meaning": "تفت دادن؛ سرخ کردن (با هم زدن)",
+    "romanization": "bokda",
+    "example": "먼저 양파를 잘게 썰어 팬에 볶았어요.",
+    "example_translation": "اول پیاز را ریز خرد کرد و در ماهیتابه تفت داد.",
+    "variants": ["볶았어요"]
+  },
+  {
+    "id": "b150",
+    "word": "투명하다",
+    "meaning": "شفاف بودن",
+    "romanization": "tumyeonghada",
+    "example": "양파가 투명해지면서 은은한 단맛이 올라오자 마늘과 허브를 넣었어요.",
+    "example_translation": "وقتی پیاز شفاف شد و شیرینی ملایمی از آن بلند شد، سیر و سبزی‌های معطر را اضافه کرد.",
+    "variants": ["투명해지면서"]
+  },
+  {
+    "id": "b151",
+    "word": "은은하다",
+    "meaning": "ملایم؛ لطیف و دلنشین (بو، رنگ یا طعم)",
+    "romanization": "euneunhada",
+    "example": "양파가 투명해지면서 은은한 단맛이 올라오자 마늘과 허브를 넣었어요.",
+    "example_translation": "وقتی پیاز شفاف شد و شیرینی ملایمی از آن بلند شد، سیر و سبزی‌های معطر را اضافه کرد.",
+    "variants": ["은은한"]
+  },
+  {
+    "id": "b152",
+    "word": "단맛",
+    "meaning": "شیرینی؛ طعم شیرین",
+    "romanization": "danmat",
+    "example": "양파가 투명해지면서 은은한 단맛이 올라오자...",
+    "example_translation": "وقتی پیاز شفاف شد و شیرینی ملایمی از آن بلند شد...",
+    "variants": ["단맛이"]
+  },
+  {
+    "id": "b153",
+    "word": "올라오다",
+    "meaning": "بالا آمدن؛ بلند شدن",
+    "romanization": "ollaoda",
+    "example": "양파가 투명해지면서 은은한 단맛이 올라오자...",
+    "example_translation": "وقتی پیاز شفاف شد و شیرینی ملایمی از آن بلند شد...",
+    "variants": ["올라오자"]
+  },
+  {
+    "id": "b154",
+    "word": "마늘",
+    "meaning": "سیر",
+    "romanization": "maneul",
+    "example": "마늘과 허브를 넣었어요.",
+    "example_translation": "سیر و سبزی‌های معطر را اضافه کرد.",
+    "variants": ["마늘과"]
+  },
+  {
+    "id": "b155",
+    "word": "허브",
+    "meaning": "گیاه معطر؛ سبزی معطر؛ هرب",
+    "romanization": "heobeu",
+    "example": "마늘과 허브를 넣었어요.",
+    "example_translation": "سیر و سبزی‌های معطر را اضافه کرد.",
+    "variants": ["허브를"]
+  },
+  {
+    "id": "b156",
+    "word": "재료",
+    "meaning": "مواد اولیه؛ مواد تشکیل‌دهنده",
+    "romanization": "jaeryo",
+    "example": "팬 안에서 재료들이 섞이면서 퍼지는 향을 맡고 있자...",
+    "example_translation": "وقتی بوی مواد که در داخل تابه با هم ترکیب می‌شدند و پخش می‌شدند را استشمام می‌کرد...",
+    "variants": ["재료들을", "재료들이"]
+  },
+  {
+    "id": "b157",
+    "word": "섞이다",
+    "meaning": "مخلوط شدن؛ ترکیب شدن",
+    "romanization": "seokkida",
+    "example": "팬 안에서 재료들이 섞이면서 퍼지는 향을 맡고 있자...",
+    "example_translation": "وقتی بوی مواد که در داخل تابه با هم ترکیب می‌شدند و پخش می‌شدند را استشمام می‌کرد...",
+    "variants": ["섞이면서"]
+  },
+  {
+    "id": "b158",
+    "word": "퍼지다",
+    "meaning": "پخش شدن؛ منتشر شدن",
+    "romanization": "peojida",
+    "example": "팬 안에서 재료들이 섞이면서 퍼지는 향을 맡고 있자...",
+    "example_translation": "وقتی بوی مواد که در داخل تابه با هم ترکیب می‌شدند و پخش می‌شدند را استشمام می‌کرد...",
+    "variants": ["퍼지는"]
+  },
+  {
+    "id": "b159",
+    "word": "향",
+    "meaning": "عطر؛ رایحه؛ بو",
+    "romanization": "hyang",
+    "example": "퍼지는 향을 맡고 있자...",
+    "example_translation": "در حالی که عطر در حال پخش شدن را می‌بویید...",
+    "variants": ["향을"]
+  },
+  {
+    "id": "b160",
+    "word": "맡다",
+    "meaning": "بوییدن؛ استشمام کردن",
+    "romanization": "matda",
+    "example": "퍼지는 향을 맡고 있자...",
+    "example_translation": "در حالی که عطر در حال پخش شدن را می‌بویید...",
+    "variants": ["맡고"]
+  },
+  {
+    "id": "b161",
+    "word": "단순히",
+    "meaning": "صرفاً؛ به‌سادگی؛ فقط",
+    "romanization": "dansunhi",
+    "example": "요리가 단순히 재료를 익히는 과정만은 아니라는 생각이 들었어요.",
+    "example_translation": "به این فکر افتاد که آشپزی صرفاً فرایند پختن مواد نیست.",
+    "variants": ["단순히"]
+  },
+  {
+    "id": "b162",
+    "word": "익다",
+    "meaning": "پخته شدن؛ رسیدن (میوه یا غذا)",
+    "romanization": "ikda",
+    "example": "너무 센 불에서는 겉만 익고 속은 제대로 익지 않을 수 있어요.",
+    "example_translation": "روی حرارت خیلی زیاد ممکن است فقط بیرون بپزد و داخلش خوب نپزد.",
+    "variants": ["익히는", "익지", "익고"]
+  },
+  {
+    "id": "b163",
+    "word": "과정",
+    "meaning": "فرایند؛ روند",
+    "romanization": "gwajeong",
+    "example": "재료를 익히는 과정만은 아니라는 생각이 들었어요.",
+    "example_translation": "به این فکر افتاد که فقط فرایند پختن مواد نیست.",
+    "variants": ["과정만은"]
+  },
+  {
+    "id": "b164",
+    "word": "불",
+    "meaning": "آتش؛ شعله؛ حرارت",
+    "romanization": "bul",
+    "example": "그녀는 고기를 넣고 불의 세기를 조절했어요.",
+    "example_translation": "او گوشت را اضافه کرد و شدت شعله را تنظیم کرد.",
+    "variants": ["불에서는", "불의"]
+  },
+  {
+    "id": "b165",
+    "word": "세기",
+    "meaning": "شدت؛ قدرت",
+    "romanization": "segi",
+    "example": "불의 세기를 조절했어요.",
+    "example_translation": "شدت شعله را تنظیم کرد.",
+    "variants": ["세기를"]
+  },
+  {
+    "id": "b166",
+    "word": "조절하다",
+    "meaning": "تنظیم کردن؛ کنترل کردن",
+    "romanization": "jojeolhada",
+    "example": "불의 세기를 조절했어요.",
+    "example_translation": "شدت شعله را تنظیم کرد.",
+    "variants": ["조절했어요", "조절했어요"]
+  },
+  {
+    "id": "b167",
+    "word": "세다",
+    "meaning": "قوی بودن؛ زیاد بودن (باد، حرارت یا ضربه)",
+    "romanization": "seda",
+    "example": "너무 센 불에서는 겉만 익고...",
+    "example_translation": "در حرارت خیلی زیاد فقط سطح بیرونی می‌پزد و...",
+    "variants": ["센"]
+  },
+  {
+    "id": "b168",
+    "word": "겉",
+    "meaning": "ظاهر؛ سطح بیرونی",
+    "romanization": "geot",
+    "example": "너무 센 불에서는 겉만 익고...",
+    "example_translation": "در حرارت خیلی زیاد فقط سطح بیرونی می‌پزد و...",
+    "variants": ["겉만"]
+  },
+  {
+    "id": "b169",
+    "word": "제대로",
+    "meaning": "به‌درستی؛ به‌خوبی؛ اصولی",
+    "romanization": "jedaero",
+    "example": "속은 제대로 익지 않을 수 있기 때문에...",
+    "example_translation": "چون ممکن است داخلش به‌خوبی نپزد...",
+    "variants": ["제대로"]
+  },
+  {
+    "id": "b170",
+    "word": "중간",
+    "meaning": "وسط؛ میانه",
+    "romanization": "junggan",
+    "example": "중간에 소스를 맛본 서윤은 잠시 고민하다가 소금을 조금 넣었어요.",
+    "example_translation": "در میانه کار، سئویون کمی از سس را چشید، لحظه‌ای فکر کرد و نمک ریخت.",
+    "variants": ["중간에"]
+  },
+  {
+    "id": "b171",
+    "word": "소스",
+    "meaning": "سس",
+    "romanization": "soseu",
+    "example": "중간에 소스를 맛본 서윤은...",
+    "example_translation": "در میانه کار، سئویون سس را...",
+    "variants": ["소스를"]
+  },
+  {
+    "id": "b172",
+    "word": "맛보다",
+    "meaning": "چشیدن؛ مزه کردن",
+    "romanization": "matboda",
+    "example": "중간에 소스를 맛본 서윤은...",
+    "example_translation": "در میانه کار، سئویون که سس را مزه کرده بود...",
+    "variants": ["맛본"]
+  },
+  {
+    "id": "b173",
+    "word": "소금",
+    "meaning": "نمک",
+    "romanization": "sogeum",
+    "example": "소금을 조금 넣었어요.",
+    "example_translation": "کمی نمک ریخت.",
+    "variants": ["소금은", "소금을"]
+  },
+  {
+    "id": "b174",
+    "word": "빼내다",
+    "meaning": "بیرون کشیدن؛ خارج کردن",
+    "romanization": "ppaenaeda",
+    "example": "한 번 넣은 소금은 다시 빼낼 수 없다는 생각이 들었어요.",
+    "example_translation": "به این فکر افتاد که نمکی که یک بار ریخته شده را نمی‌توان دوباره خارج کرد.",
+    "variants": ["빼낼"]
+  },
+  {
+    "id": "b175",
+    "word": "간",
+    "meaning": "نمک و چاشنی غذا؛ میزان نمک",
+    "romanization": "gan",
+    "example": "아주 조금씩 간을 조절했어요.",
+    "example_translation": "مزه و نمک غذا را خیلی کم‌کم تنظیم کرد.",
+    "variants": ["간을"]
+  },
+  {
+    "id": "b176",
+    "word": "거의",
+    "meaning": "تقریباً؛ نزدیک به",
+    "romanization": "geoui",
+    "example": "요리가 거의 완성될 무렵, 서윤은 접시에 음식을 조심스럽게 담았어요.",
+    "example_translation": "وقتی غذا تقریباً آماده می‌شد، سئویون با دقت آن را در بشقاب کشید.",
+    "variants": ["거의"]
+  },
+  {
+    "id": "b177",
+    "word": "완성되다",
+    "meaning": "کامل شدن؛ آماده شدن",
+    "romanization": "wanseongdoeda",
+    "example": "요리가 거의 완성될 무렵...",
+    "example_translation": "وقتی غذا تقریباً کامل می‌شد...",
+    "variants": ["완성될"]
+  },
+  {
+    "id": "b178",
+    "word": "무렵",
+    "meaning": "حدود؛ حوالی زمان",
+    "romanization": "muryeop",
+    "example": "요리가 거의 완성될 무렵...",
+    "example_translation": "حدود زمانی که غذا تقریباً آماده می‌شد...",
+    "variants": ["무렵"]
+  },
+  {
+    "id": "b179",
+    "word": "접시",
+    "meaning": "بشقاب",
+    "romanization": "jeopsi",
+    "example": "서윤은 접시에 음식을 조심스럽게 담았어요.",
+    "example_translation": "سئویون غذا را با دقت در بشقاب کشید.",
+    "variants": ["접시에"]
+  },
+  {
+    "id": "b180",
+    "word": "조심스럽다",
+    "meaning": "محتاطانه؛ با دقت و ملاحظه",
+    "romanization": "josimseureopda",
+    "example": "접시에 음식을 조심스럽게 담았어요.",
+    "example_translation": "غذا را با دقت و احتیاط در بشقاب کشید.",
+    "variants": ["조심스럽게"]
+  },
+  {
+    "id": "b181",
+    "word": "담다",
+    "meaning": "کشیدن (غذا در ظرف)؛ ریختن در ظرف",
+    "romanization": "damda",
+    "example": "접시에 음식을 조심스럽게 담았어요.",
+    "example_translation": "غذا را با احتیاط در بشقاب کشید.",
+    "variants": ["담았어요"]
+  },
+  {
+    "id": "b182",
+    "word": "완벽하다",
+    "meaning": "کامل و بی‌نقص بودن",
+    "romanization": "wanbyeokhada",
+    "example": "보기에는 완벽하지 않았지만...",
+    "example_translation": "در ظاهر بی‌نقص نبود، اما...",
+    "variants": ["완벽하지"]
+  },
+  {
+    "id": "b183",
+    "word": "완성하다",
+    "meaning": "تکمیل کردن؛ به پایان رساندن",
+    "romanization": "wanseonghada",
+    "example": "직접 맛을 만들어 가며 완성했다는 사실만으로도 뿌듯했어요.",
+    "example_translation": "همین که خودش طعم را ساخته و کامل کرده بود، حس رضایت داشت.",
+    "variants": ["완성했다는"]
+  },
+  {
+    "id": "b184",
+    "word": "사실",
+    "meaning": "حقیقت؛ واقعیت؛ موضوع",
+    "romanization": "sasil",
+    "example": "완성했다는 사실만으로도 뿌듯했어요.",
+    "example_translation": "همین واقعیت که آن را کامل کرده بود باعث رضایت بود.",
+    "variants": ["사실만으로도"]
+  },
+  {
+    "id": "b185",
+    "word": "뿌듯하다",
+    "meaning": "احساس غرور سالم و رضایت درونی داشتن",
+    "romanization": "ppudeuthada",
+    "example": "완성했다는 사실만으로도 뿌듯했어요.",
+    "example_translation": "همین که کاملش کرده بود، احساس رضایت و افتخار می‌کرد.",
+    "variants": ["뿌듯했어요"]
+  },
+  {
+    "id": "b186",
+    "word": "한입",
+    "meaning": "یک لقمه",
+    "romanization": "hanip",
+    "example": "한입 먹어 본 순간, 처음 예상했던 맛과는 조금 달랐어요.",
+    "example_translation": "لحظه‌ای که یک لقمه خورد، طعمش کمی با چیزی که اول انتظار داشت فرق داشت.",
+    "variants": ["한입"]
+  },
+  {
+    "id": "b187",
+    "word": "순간",
+    "meaning": "لحظه",
+    "romanization": "sungan",
+    "example": "한입 먹어 본 순간...",
+    "example_translation": "در همان لحظه که یک لقمه خورد...",
+    "variants": ["순간"]
+  },
+  {
+    "id": "b188",
+    "word": "처음",
+    "meaning": "ابتدا؛ اول؛ نخستین بار",
+    "romanization": "cheoeum",
+    "example": "처음 예상했던 맛과는 조금 달랐어요.",
+    "example_translation": "با طعمی که در ابتدا انتظار داشت کمی متفاوت بود.",
+    "variants": ["처음"]
+  },
+  {
+    "id": "b189",
+    "word": "예상하다",
+    "meaning": "پیش‌بینی کردن؛ انتظار داشتن",
+    "romanization": "yesanghada",
+    "example": "처음 예상했던 맛과는 조금 달랐어요.",
+    "example_translation": "با طعمی که در ابتدا پیش‌بینی کرده بود کمی فرق داشت.",
+    "variants": ["예상했던"]
+  },
+  {
+    "id": "b190",
+    "word": "차이",
+    "meaning": "تفاوت؛ اختلاف",
+    "romanization": "chai",
+    "example": "그런데 이상하게도 그 차이가 싫지 않았어요.",
+    "example_translation": "اما به شکل عجیبی از آن تفاوت بدش نمی‌آمد.",
+    "variants": ["차이가"]
+  },
+  {
+    "id": "b191",
+    "word": "싫다",
+    "meaning": "بد آمدن؛ ناخوشایند بودن؛ دوست نداشتن",
+    "romanization": "silta",
+    "example": "그 차이가 싫지 않았어요.",
+    "example_translation": "از آن تفاوت بدش نمی‌آمد.",
+    "variants": ["싫지"]
+  },
+  {
+    "id": "b192",
+    "word": "결국",
+    "meaning": "سرانجام؛ در نهایت؛ بالاخره",
+    "romanization": "gyeolguk",
+    "example": "요리도 결국 정답을 찾는 게 아니라...",
+    "example_translation": "آشپزی هم در نهایت پیدا کردن جواب درست نیست و...",
+    "variants": ["결국"]
+  },
+  {
+    "id": "b193",
+    "word": "정답",
+    "meaning": "پاسخ درست؛ جواب صحیح",
+    "romanization": "jeongdap",
+    "example": "정답을 찾는 게 아니라...",
+    "example_translation": "پیدا کردن جواب درست نیست و...",
+    "variants": ["정답을"]
+  },
+  {
+    "id": "b194",
+    "word": "찾아가다",
+    "meaning": "رفتن به دنبال چیزی؛ جستجو و یافتن تدریجی",
+    "romanization": "chajagada",
+    "example": "내가 원하는 맛을 찾아가는 과정이구나.",
+    "example_translation": "فرایندی است که در آن طعمی را که می‌خواهم پیدا می‌کنم.",
+    "variants": ["찾아가는"]
+  },
+  {
+    "id": "b195",
+    "word": "배",
+    "meaning": "شکم",
+    "romanization": "bae",
+    "example": "단순히 배를 채우기 위한 일이 아니라...",
+    "example_translation": "صرفاً کاری برای پر کردن شکم نیست و...",
+    "variants": ["배를"]
+  },
+  {
+    "id": "b196",
+    "word": "채우다",
+    "meaning": "پر کردن؛ سیر کردن",
+    "romanization": "chaeuda",
+    "example": "배를 채우기 위한 일이 아니라...",
+    "example_translation": "کاری برای سیر کردن شکم نیست و...",
+    "variants": ["채우기"]
+  },
+  {
+    "id": "b197",
+    "word": "위하다",
+    "meaning": "انجام دادن برای؛ به خاطر",
+    "romanization": "wihada",
+    "example": "배를 채우기 위한 일이 아니라...",
+    "example_translation": "کاری که صرفاً برای پر کردن شکم باشد نیست و...",
+    "variants": ["위한"]
+  },
+  {
+    "id": "b198",
+    "word": "감각",
+    "meaning": "حس؛ ادراک حسی",
+    "romanization": "gamgak",
+    "example": "자신의 감각과 취향을 표현하는 하나의 방법이 되었어요.",
+    "example_translation": "به یک روش برای بیان حس و سلیقه‌ی خودش تبدیل شد.",
+    "variants": ["감각과"]
+  },
+  {
+    "id": "b199",
+    "word": "취향",
+    "meaning": "سلیقه؛ ذائقه",
+    "romanization": "chwihyang",
+    "example": "자신의 감각과 취향을 표현하는 하나의 방법이 되었어요.",
+    "example_translation": "به یک روش برای بیان حس و سلیقه‌ی خودش تبدیل شد.",
+    "variants": ["취향을"]
+  },
+  {
+    "id": "b200",
+    "word": "방법",
+    "meaning": "روش؛ شیوه؛ راه",
+    "romanization": "bangbeop",
+    "example": "표현하는 하나의 방법이 되었어요.",
+    "example_translation": "به یک روش برای بیان کردن تبدیل شد.",
+    "variants": ["방법이"]
+  },
+  {
+    "id": "b201",
+    "word": "뒤",
+    "meaning": "بعد؛ پس از؛ پشت",
+    "romanization": "dwi",
+    "example": "하지만 수업이 끝난 뒤에도 혼자 도서관에서 공부하는 날이 많았어요.",
+    "example_translation": "اما حتی بعد از تمام شدن کلاس‌ها هم روزهای زیادی را تنها در کتابخانه درس می‌خواند.",
+    "variants": ["뒤에도", "뒤"]
+  },
+  {
+    "id": "b202",
+    "word": "혼자",
+    "meaning": "تنها؛ به‌تنهایی",
+    "romanization": "honja",
+    "example": "하지만 수업이 끝난 뒤에도 혼자 도서관에서 공부하는 날이 많았어요.",
+    "example_translation": "اما حتی بعد از تمام شدن کلاس‌ها هم روزهای زیادی را تنها در کتابخانه درس می‌خواند.",
+    "variants": ["혼자가", "혼자"]
+  },
+  {
+    "id": "b203",
+    "word": "의학",
+    "meaning": "پزشکی؛ علم طب",
+    "romanization": "uihak",
+    "example": "의학 공부는 생각보다 훨씬 방대했고, 다른 학생들도 각자 바쁜 것처럼 보였어요.",
+    "example_translation": "درس‌های پزشکی خیلی گسترده‌تر از چیزی بود که فکر می‌کرد و به نظر می‌رسید دانشجوهای دیگر هم هرکدام مشغول کارهای خودشان بودند.",
+    "variants": ["의학"]
+  },
+  {
+    "id": "b204",
+    "word": "생각",
+    "meaning": "فکر؛ تصور",
+    "romanization": "saenggak",
+    "example": "의학 공부는 생각보다 훨씬 방대했고...",
+    "example_translation": "درس‌های پزشکی خیلی گسترده‌تر از چیزی بود که فکر می‌کرد...",
+    "variants": ["생각보다", "생각이"]
+  },
+  {
+    "id": "b205",
+    "word": "훨씬",
+    "meaning": "خیلی بیشتر؛ به‌مراتب",
+    "romanization": "hwolssin",
+    "example": "의학 공부는 생각보다 훨씬 방대했고...",
+    "example_translation": "درس‌های پزشکی خیلی گسترده‌تر از چیزی بود که فکر می‌کرد...",
+    "variants": ["훨씬"]
+  },
+  {
+    "id": "b206",
+    "word": "방대하다",
+    "meaning": "گسترده و عظیم بودن؛ حجیم بودن",
+    "romanization": "bangdaehada",
+    "example": "의학 공부는 생각보다 훨씬 방대했고...",
+    "example_translation": "درس‌های پزشکی خیلی گسترده‌تر از چیزی بود که فکر می‌کرد...",
+    "variants": ["방대했고"]
+  },
+  {
+    "id": "b207",
+    "word": "학생",
+    "meaning": "دانشجو؛ دانش‌آموز",
+    "romanization": "haksaeng",
+    "example": "다른 학생들도 각자 바쁜 것처럼 보였어요.",
+    "example_translation": "دانشجوهای دیگر هم هرکدام مشغول کارهای خودشان بودند.",
+    "variants": ["학생들의", "학생들도"]
+  },
+  {
+    "id": "b208",
+    "word": "각자",
+    "meaning": "هرکدام؛ هرکس به‌طور جداگانه",
+    "romanization": "gakja",
+    "example": "다른 학생들도 각자 바쁜 것처럼 보였어요.",
+    "example_translation": "دانشجوهای دیگر هم هرکدام مشغول کارهای خودشان بودند.",
+    "variants": ["각자"]
+  },
+  {
+    "id": "b209",
+    "word": "바쁘다",
+    "meaning": "مشغول بودن؛ سرش شلوغ بودن",
+    "romanization": "bappeuda",
+    "example": "다른 학생들도 각자 바쁜 것처럼 보였어요.",
+    "example_translation": "دانشجوهای دیگر هم هرکدام مشغول کارهای خودشان بودند.",
+    "variants": ["바쁜"]
+  },
+  {
+    "id": "b210",
+    "word": "보이다",
+    "meaning": "به نظر رسیدن؛ دیده شدن",
+    "romanization": "boida",
+    "example": "다른 학생들도 각자 바쁜 것처럼 보였어요.",
+    "example_translation": "به نظر می‌رسید دانشجوهای دیگر هم مشغول کارهای خودشان بودند.",
+    "variants": ["보였어요"]
+  },
+  {
+    "id": "b211",
+    "word": "어느",
+    "meaning": "یک؛ فلان؛ کدام",
+    "romanization": "eoneu",
+    "example": "어느 날 점심시간, 민재는 혼자 식사를 하다가...",
+    "example_translation": "یک روز هنگام ناهار، مینجه در حالی که تنها غذا می‌خورد...",
+    "variants": ["어느"]
+  },
+  {
+    "id": "b212",
+    "word": "민재",
+    "meaning": "مینجه؛ اسم",
+    "romanization": "Minjae",
+    "example": "민재는 혼자 식사를 하다가...",
+    "example_translation": "مینجه در حالی که تنها غذا می‌خورد...",
+    "variants": ["민재예요", "민재는", "민재가", "민재도"]
+  },
+  {
+    "id": "b213",
+    "word": "식사",
+    "meaning": "وعده غذایی؛ غذا خوردن",
+    "romanization": "siksa",
+    "example": "민재는 혼자 식사를 하다가...",
+    "example_translation": "مینجه در حالی که تنها غذا می‌خورد...",
+    "variants": ["식사를"]
+  },
+  {
+    "id": "b214",
+    "word": "옆자리",
+    "meaning": "صندلی کناری؛ میز بغلی",
+    "romanization": "yeopjari",
+    "example": "옆자리에서 전공 이야기를 나누는 학생들의 대화를 듣게 되었어요.",
+    "example_translation": "صدای گفت‌وگوی دانشجوهایی را که در صندلی کناری درباره رشته‌شان صحبت می‌کردند، شنید.",
+    "variants": ["옆자리에서"]
+  },
+  {
+    "id": "b215",
+    "word": "전공",
+    "meaning": "رشته تحصیلی؛ تخصص دانشگاهی",
+    "romanization": "jeongong",
+    "example": "옆자리에서 전공 이야기를 나누는 학생들의 대화를 듣게 되었어요.",
+    "example_translation": "صدای گفت‌وگوی دانشجوهایی را که درباره رشته‌شان صحبت می‌کردند، شنید.",
+    "variants": ["전공"]
+  },
+  {
+    "id": "b216",
+    "word": "대화",
+    "meaning": "گفت‌وگو؛ مکالمه",
+    "romanization": "daehwa",
+    "example": "학생들의 대화를 듣게 되었어요.",
+    "example_translation": "گفت‌وگوی دانشجوها را شنید.",
+    "variants": ["대화를"]
+  },
+  {
+    "id": "b217",
+    "word": "해부학",
+    "meaning": "آناتومی؛ کالبدشناسی",
+    "romanization": "haebuhak",
+    "example": "“너희도 이번 해부학 과제 때문에 밤새웠어?”",
+    "example_translation": "«شما هم به خاطر تکلیف آناتومی این بار تا صبح بیدار موندید؟»",
+    "variants": ["해부학"]
+  },
+  {
+    "id": "b218",
+    "word": "과제",
+    "meaning": "تکلیف؛ پروژه درسی",
+    "romanization": "gwaje",
+    "example": "“너희도 이번 해부학 과제 때문에 밤새웠어?”",
+    "example_translation": "«شما هم به خاطر تکلیف آناتومی این بار تا صبح بیدار موندید؟»",
+    "variants": ["과제"]
+  },
+  {
+    "id": "b219",
+    "word": "밤새우다",
+    "meaning": "تا صبح بیدار ماندن؛ شب را بیدار ماندن",
+    "romanization": "bamsaeuda",
+    "example": "“너희도 이번 해부학 과제 때문에 밤새웠어?”",
+    "example_translation": "«شما هم به خاطر تکلیف آناتومی این بار تا صبح بیدار موندید؟»",
+    "variants": ["밤새웠어"]
+  },
+  {
+    "id": "b220",
+    "word": "무심코",
+    "meaning": "ناخودآگاه؛ بی‌اختیار؛ بدون قصد قبلی",
+    "romanization": "musimko",
+    "example": "민재가 무심코 그쪽을 바라보자, 한 남학생이 웃으며 말을 걸었어요.",
+    "example_translation": "وقتی مینجه ناخودآگاه به سمت آن‌ها نگاه کرد، یکی از پسرها با لبخند با او صحبت کرد.",
+    "variants": ["무심코"]
+  },
+  {
+    "id": "b221",
+    "word": "그쪽",
+    "meaning": "آن طرف؛ آن سمت",
+    "romanization": "geujjok",
+    "example": "민재가 무심코 그쪽을 바라보자...",
+    "example_translation": "وقتی مینجه ناخودآگاه به آن سمت نگاه کرد...",
+    "variants": ["그쪽을"]
+  },
+  {
+    "id": "b222",
+    "word": "남학생",
+    "meaning": "دانشجو یا دانش‌آموز پسر",
+    "romanization": "namhaksaeng",
+    "example": "한 남학생이 웃으며 말을 걸었어요.",
+    "example_translation": "یک دانشجوی پسر با لبخند سر صحبت را باز کرد.",
+    "variants": ["남학생이"]
+  },
+  {
+    "id": "b223",
+    "word": "걸다",
+    "meaning": "آویزان کردن؛ شروع کردن (در ترکیب 말을 걸다: سر صحبت را باز کردن)",
+    "romanization": "geolda",
+    "example": "한 남학생이 웃으며 말을 걸었어요.",
+    "example_translation": "یک دانشجوی پسر با لبخند سر صحبت را باز کرد.",
+    "variants": ["걸었어요"]
+  },
+  {
+    "id": "b224",
+    "word": "혹시",
+    "meaning": "احیاناً؛ شاید؛ مبادا",
+    "romanization": "hoksi",
+    "example": "“혹시 의대 1학년 맞죠?”",
+    "example_translation": "«احیاناً سال اول پزشکی هستی، درسته؟»",
+    "variants": ["혹시"]
+  },
+  {
+    "id": "b225",
+    "word": "의대",
+    "meaning": "دانشکده پزشکی",
+    "romanization": "uidae",
+    "example": "“혹시 의대 1학년 맞죠?”",
+    "example_translation": "«احیاناً سال اول پزشکی هستی، درسته؟»",
+    "variants": ["의대"]
+  },
+  {
+    "id": "b226",
+    "word": "학년",
+    "meaning": "سال تحصیلی؛ پایه تحصیلی",
+    "romanization": "hangnyeon",
+    "example": "“혹시 의대 1학년 맞죠?”",
+    "example_translation": "«احیاناً سال اول پزشکی هستی، درسته؟»",
+    "variants": ["1학년"]
+  },
+  {
+    "id": "b227",
+    "word": "여학생",
+    "meaning": "دانشجو یا دانش‌آموز دختر",
+    "romanization": "yeohaksaeng",
+    "example": "준호 옆에 있던 여학생도 자연스럽게 인사를 건넸어요.",
+    "example_translation": "دختری که کنار جونهو نشسته بود هم به‌طور طبیعی به او سلام کرد.",
+    "variants": ["여학생도"]
+  },
+  {
+    "id": "b228",
+    "word": "자연스럽다",
+    "meaning": "طبیعی و راحت بودن",
+    "romanization": "jayeonseureopda",
+    "example": "여학생도 자연스럽게 인사를 건넸어요.",
+    "example_translation": "دانشجوی دختر هم به‌طور طبیعی سلام کرد.",
+    "variants": ["자연스럽게"]
+  },
+  {
+    "id": "b229",
+    "word": "수아",
+    "meaning": "سوآ؛ اسم",
+    "romanization": "Sua",
+    "example": "“나는 수아야. 너 이름이 뭐야?”",
+    "example_translation": "«من سوآ هستم. اسمت چیه؟»",
+    "variants": ["수아야", "수아는", "수아가"]
+  },
+  {
+    "id": "b230",
+    "word": "어색하다",
+    "meaning": "معذب بودن؛ غیرطبیعی و خشک بودن",
+    "romanization": "eosaekhada",
+    "example": "처음에는 조금 어색했지만, 세 사람은 곧 공부 이야기를 시작했어요.",
+    "example_translation": "اولش کمی معذب بودند، اما سه نفر خیلی زود شروع کردند درباره درس و مطالعه صحبت کردن.",
+    "variants": ["어색했지만"]
+  },
+  {
+    "id": "b231",
+    "word": "곧",
+    "meaning": "به‌زودی؛ خیلی زود",
+    "romanization": "got",
+    "example": "세 사람은 곧 공부 이야기를 시작했어요.",
+    "example_translation": "سه نفر خیلی زود صحبت درباره درس را شروع کردند.",
+    "variants": ["곧"]
+  },
+  {
+    "id": "b232",
+    "word": "셋",
+    "meaning": "سه نفر؛ سه تا",
+    "romanization": "set",
+    "example": "알고 보니 셋은 의사가 되고 싶다는 공통된 목표를 가지고 있었어요.",
+    "example_translation": "بعد معلوم شد که هر سه هدف مشترکی داشتند: می‌خواستند پزشک شوند.",
+    "variants": ["셋은", "셋"]
+  },
+  {
+    "id": "b233",
+    "word": "의사",
+    "meaning": "پزشک؛ دکتر",
+    "romanization": "uisa",
+    "example": "셋은 의사가 되고 싶다는 공통된 목표를 가지고 있었어요.",
+    "example_translation": "هر سه هدف مشترکی داشتند که می‌خواستند پزشک شوند.",
+    "variants": ["의사가"]
+  },
+  {
+    "id": "b234",
+    "word": "공통되다",
+    "meaning": "مشترک بودن",
+    "romanization": "gongtongdoeda",
+    "example": "공통된 목표를 가지고 있었어요.",
+    "example_translation": "هدف مشترکی داشتند.",
+    "variants": ["공통된"]
+  },
+  {
+    "id": "b235",
+    "word": "가지다",
+    "meaning": "داشتن؛ دارا بودن",
+    "romanization": "gajida",
+    "example": "공통된 목표를 가지고 있었어요.",
+    "example_translation": "هدف مشترکی داشتند.",
+    "variants": ["가지고"]
+  },
+  {
+    "id": "b236",
+    "word": "응급의학과",
+    "meaning": "طب اورژانس؛ بخش پزشکی اورژانس",
+    "romanization": "eunggeubuihakgwa",
+    "example": "준호는 응급의학과 의사가 되고 싶었고, 수아는 소아과에 관심이 많았어요.",
+    "example_translation": "جونهو می‌خواست پزشک اورژانس شود و سوآ علاقه زیادی به تخصص اطفال داشت.",
+    "variants": ["응급의학과"]
+  },
+  {
+    "id": "b237",
+    "word": "소아과",
+    "meaning": "بخش اطفال؛ تخصص کودکان",
+    "romanization": "soagwa",
+    "example": "수아는 소아과에 관심이 많았어요.",
+    "example_translation": "سوآ علاقه زیادی به تخصص اطفال داشت.",
+    "variants": ["소아과에"]
+  },
+  {
+    "id": "b238",
+    "word": "아직",
+    "meaning": "هنوز",
+    "romanization": "ajik",
+    "example": "민재는 아직 구체적인 진료과를 정하지 않았지만...",
+    "example_translation": "مینجه هنوز تخصص مشخصی را انتخاب نکرده بود، اما...",
+    "variants": ["아직"]
+  },
+  {
+    "id": "b239",
+    "word": "구체적이다",
+    "meaning": "مشخص و دقیق بودن؛ عینی بودن",
+    "romanization": "guchejeogida",
+    "example": "민재는 아직 구체적인 진료과를 정하지 않았지만...",
+    "example_translation": "مینجه هنوز تخصص مشخصی را انتخاب نکرده بود، اما...",
+    "variants": ["구체적인"]
+  },
+  {
+    "id": "b240",
+    "word": "진료과",
+    "meaning": "بخش درمانی؛ رشته تخصصی پزشکی",
+    "romanization": "jillyogwa",
+    "example": "구체적인 진료과를 정하지 않았지만...",
+    "example_translation": "بخش درمانی مشخصی را تعیین نکرده بود، اما...",
+    "variants": ["진료과를"]
+  },
+  {
+    "id": "b241",
+    "word": "정하다",
+    "meaning": "تعیین کردن؛ مشخص کردن؛ انتخاب کردن",
+    "romanization": "jeonghada",
+    "example": "구체적인 진료과를 정하지 않았지만...",
+    "example_translation": "تخصص مشخصی را انتخاب نکرده بود، اما...",
+    "variants": ["정하지"]
+  },
+  {
+    "id": "b242",
+    "word": "환자",
+    "meaning": "بیمار؛ مریض",
+    "romanization": "hwanja",
+    "example": "환자가 힘든 순간에 믿고 의지할 수 있는 의사가 되고 싶었어요.",
+    "example_translation": "می‌خواست پزشکی باشد که بیماران بتوانند در لحظات سخت به او اعتماد کنند و به او تکیه داشته باشند.",
+    "variants": ["환자가"]
+  },
+  {
+    "id": "b243",
+    "word": "힘들다",
+    "meaning": "سخت و دشوار بودن",
+    "romanization": "himdeulda",
+    "example": "환자가 힘든 순간에 믿고 의지할 수 있는 의사가 되고 싶었어요.",
+    "example_translation": "می‌خواست پزشکی باشد که بیماران در لحظات سخت به او اعتماد کنند.",
+    "variants": ["힘든"]
+  },
+  {
+    "id": "b244",
+    "word": "믿다",
+    "meaning": "اعتماد کردن؛ باور داشتن",
+    "romanization": "mitda",
+    "example": "믿고 의지할 수 있는 의사가 되고 싶었어요.",
+    "example_translation": "می‌خواست پزشکی باشد که بتوانند به او اعتماد و تکیه کنند.",
+    "variants": ["믿고"]
+  },
+  {
+    "id": "b245",
+    "word": "의지하다",
+    "meaning": "تکیه کردن؛ متکی بودن",
+    "romanization": "uijihada",
+    "example": "믿고 의지할 수 있는 의사가 되고 싶었어요.",
+    "example_translation": "می‌خواست پزشکی باشد که بتوانند به او تکیه کنند.",
+    "variants": ["의지할"]
+  },
+  {
+    "id": "b246",
+    "word": "신기하다",
+    "meaning": "جالب و شگفت‌انگیز بودن",
+    "romanization": "singihada",
+    "example": "“신기하다. 우리 셋 다 이유는 다른데 결국 같은 곳을 보고 있네.”",
+    "example_translation": "«جالبه. دلیل هر سه‌مون متفاوته، ولی در نهایت داریم به یک سمت نگاه می‌کنیم.»",
+    "variants": ["신기하다"]
+  },
+  {
+    "id": "b247",
+    "word": "곳",
+    "meaning": "جا؛ مکان؛ سمت",
+    "romanization": "got",
+    "example": "결국 같은 곳을 보고 있네.",
+    "example_translation": "در نهایت داریم به یک جا نگاه می‌کنیم.",
+    "variants": ["곳을"]
+  },
+  {
+    "id": "b248",
+    "word": "고개",
+    "meaning": "سر",
+    "romanization": "gogae",
+    "example": "민재도 웃으며 고개를 끄덕였어요.",
+    "example_translation": "مینجه هم با لبخند سرش را تکان داد.",
+    "variants": ["고개를"]
+  },
+  {
+    "id": "b249",
+    "word": "끄덕이다",
+    "meaning": "سر تکان دادن (به نشانه تأیید)",
+    "romanization": "kkeudeogida",
+    "example": "민재도 웃으며 고개를 끄덕였어요.",
+    "example_translation": "مینجه هم با لبخند سرش را تکان داد.",
+    "variants": ["끄덕였어요"]
+  },
+  {
+    "id": "b250",
+    "word": "어렵다",
+    "meaning": "سخت و دشوار بودن",
+    "romanization": "eoryeopda",
+    "example": "이해하기 어려운 내용이 나오면 서로 설명해 주고...",
+    "example_translation": "وقتی مطالب سخت و دشوار پیش می‌آمد، برای هم توضیح می‌دادند...",
+    "variants": ["어려운"]
+  },
+  {
+    "id": "b251",
+    "word": "서로",
+    "meaning": "یکدیگر؛ با هم",
+    "romanization": "seoro",
+    "example": "서로 설명해 주고, 시험 기간에는 도서관에 모여 늦게까지 공부했어요.",
+    "example_translation": "برای هم توضیح می‌دادند و در دوران امتحانات در کتابخانه جمع می‌شدند و تا دیروقت درس می‌خواندند.",
+    "variants": ["서로"]
+  },
+  {
+    "id": "b252",
+    "word": "설명하다",
+    "meaning": "توضیح دادن؛ شرح دادن",
+    "romanization": "seolmyeonghada",
+    "example": "서로 설명해 주고...",
+    "example_translation": "برای هم توضیح می‌دادند...",
+    "variants": ["설명해"]
+  },
+  {
+    "id": "b253",
+    "word": "기간",
+    "meaning": "دوره؛ بازه زمانی",
+    "romanization": "gigan",
+    "example": "시험 기간에는 도서관에 모여 늦게까지 공부했어요.",
+    "example_translation": "در دوران امتحانات در کتابخانه جمع می‌شدند و تا دیروقت درس می‌خواندند.",
+    "variants": ["기간에는"]
+  },
+  {
+    "id": "b254",
+    "word": "모이다",
+    "meaning": "جمع شدن؛ گرد هم آمدن",
+    "romanization": "moida",
+    "example": "도서관에 모여 늦게까지 공부했어요.",
+    "example_translation": "در کتابخانه جمع می‌شدند و تا دیروقت درس می‌خواندند.",
+    "variants": ["모여"]
+  },
+  {
+    "id": "b255",
+    "word": "막막하다",
+    "meaning": "سردرگم و مبهم بودن؛ درمانده شدن از دشواری",
+    "romanization": "mangmakhada",
+    "example": "혼자 공부할 때는 막막하게 느껴졌던 것들이...",
+    "example_translation": "چیزهایی که هنگام تنهایی در مطالعه گیج‌کننده و سخت به نظر می‌رسیدند...",
+    "variants": ["막막하게"]
+  },
+  {
+    "id": "b256",
+    "word": "느껴지다",
+    "meaning": "احساس شدن؛ به نظر رسیدن",
+    "romanization": "neukkyeojida",
+    "example": "막막하게 느껴졌던 것들이 함께 이야기하다 보니 조금씩 정리되기 시작했어요.",
+    "example_translation": "چیزهایی که سخت احساس می‌شدند، وقتی با هم صحبت می‌کردند کم‌کم مرتب شدند.",
+    "variants": ["느껴졌던"]
+  },
+  {
+    "id": "b257",
+    "word": "정리되다",
+    "meaning": "مرتب شدن؛ منظم و روشن شدن",
+    "romanization": "jeongnidoeda",
+    "example": "조금씩 정리되기 시작했어요.",
+    "example_translation": "کم‌کم شروع به مرتب و روشن شدن کرد.",
+    "variants": ["정리되기"]
+  },
+  {
+    "id": "b258",
+    "word": "방향",
+    "meaning": "جهت؛ مسیر؛ سو",
+    "romanization": "banghyang",
+    "example": "나와 같은 방향을 바라보는 사람들이 있었구나.",
+    "example_translation": "آدم‌هایی هم بودند که به همان جهتی که من نگاه می‌کنم، نگاه می‌کنند.",
+    "variants": ["방향을"]
+  },
+  {
+    "id": "b259",
+    "word": "대학교",
+    "meaning": "دانشگاه",
+    "romanization": "daehakgyo",
+    "example": "대학교에 들어온 뒤 처음으로 민재는 이곳에서 자신이 혼자가 아니라는 생각이 들었어요.",
+    "example_translation": "مینجه برای اولین بار از وقتی وارد دانشگاه شده بود، احساس کرد که در اینجا تنها نیست.",
+    "variants": ["대학교에"]
+  },
+  {
+    "id": "b260",
+    "word": "이곳",
+    "meaning": "اینجا؛ این مکان",
+    "romanization": "igot",
+    "example": "이곳에서 자신이 혼자가 아니라는 생각이 들었어요.",
+    "example_translation": "در این مکان احساس کرد که تنها نیست.",
+    "variants": ["이곳에서"]
+  },
+  {
+    "id": "b261",
+    "word": "민서",
+    "meaning": "مینسو؛ اسم",
+    "romanization": "Minseo",
+    "example": "민서는 아침부터 계속 시계를 확인했어요.",
+    "example_translation": "مینسو از صبح مدام ساعت را نگاه می‌کرد.",
+    "variants": ["민서에게는", "민서가", "민서는"]
+  },
+  {
+    "id": "b262",
+    "word": "계속",
+    "meaning": "مدام؛ پیوسته؛ ادامه دادن",
+    "romanization": "gyesok",
+    "example": "민서는 아침부터 계속 시계를 확인했어요.",
+    "example_translation": "مینسو از صبح مدام ساعت را نگاه می‌کرد.",
+    "variants": ["계속"]
+  },
+  {
+    "id": "b263",
+    "word": "시계",
+    "meaning": "ساعت (مچی یا دیواری)",
+    "romanization": "sigye",
+    "example": "민서는 아침부터 계속 시계를 확인했어요.",
+    "example_translation": "مینسو از صبح مدام ساعت را نگاه می‌کرد.",
+    "variants": ["시계를"]
+  },
+  {
+    "id": "b264",
+    "word": "확인하다",
+    "meaning": "بررسی کردن؛ چک کردن؛ تأیید کردن",
+    "romanization": "hwaginhada",
+    "example": "민서는 아침부터 계속 시계를 확인했어요.",
+    "example_translation": "مینسو از صبح مدام ساعت را نگاه می‌کرد.",
+    "variants": ["확인했어요"]
+  },
+  {
+    "id": "b265",
+    "word": "동안",
+    "meaning": "مدت زمان؛ در طول",
+    "romanization": "dongan",
+    "example": "오늘은 몇 년 동안 기다려 온 특별한 날이었기 때문이에요.",
+    "example_translation": "چون امروز روز خاصی بود که سال‌ها منتظرش مانده بود.",
+    "variants": ["동안"]
+  },
+  {
+    "id": "b266",
+    "word": "기다리다",
+    "meaning": "منتظر ماندن؛ چشم‌به‌راه بودن",
+    "romanization": "gidarida",
+    "example": "오늘은 몇 년 동안 기다려 온 특별한 날이었기 때문이에요.",
+    "example_translation": "چون امروز روز خاصی بود که سال‌ها منتظرش مانده بود.",
+    "variants": ["기다려"]
+  },
+  {
+    "id": "b267",
+    "word": "특별하다",
+    "meaning": "خاص و ویژه بودن",
+    "romanization": "teukbyeolhada",
+    "example": "오늘은 몇 년 동안 기다려 온 특별한 날이었기 때문이에요.",
+    "example_translation": "چون امروز روز خاصی بود که سال‌ها منتظرش مانده بود.",
+    "variants": ["특별한"]
+  },
+  {
+    "id": "b268",
+    "word": "방탄소년단",
+    "meaning": "بی‌تی‌اس / بنگتن سونیوندان (گروه موسیقی کره‌ای)",
+    "romanization": "Bangtansonyeondan",
+    "example": "바로 방탄소년단의 콘서트가 열리는 날이었어요.",
+    "example_translation": "امروز همان روزی بود که کنسرت بنگتن برگزار می‌شد.",
+    "variants": ["방탄소년단의"]
+  },
+  {
+    "id": "b269",
+    "word": "콘서트",
+    "meaning": "کنسرت",
+    "romanization": "konseoteu",
+    "example": "바로 방탄소년단의 콘서트가 열리는 날이었어요.",
+    "example_translation": "امروز همان روزی بود که کنسرت بنگتن برگزار می‌شد.",
+    "variants": ["콘서트가", "콘서트는"]
+  },
+  {
+    "id": "b270",
+    "word": "열리다",
+    "meaning": "برگزار شدن؛ باز شدن",
+    "romanization": "yeollida",
+    "example": "바로 방탄소년단의 콘서트가 열리는 날이었어요.",
+    "example_translation": "امروز همان روزی بود که کنسرت بنگتن برگزار می‌شد.",
+    "variants": ["열리는"]
+  },
+  {
+    "id": "b271",
+    "word": "어리다",
+    "meaning": "خردسال و کم‌سن بودن؛ جوان بودن",
+    "romanization": "eorida",
+    "example": "민서는 어릴 때부터 음악을 좋아했어요.",
+    "example_translation": "مینسو از کودکی موسیقی را دوست داشت.",
+    "variants": ["어릴"]
+  },
+  {
+    "id": "b272",
+    "word": "때",
+    "meaning": "زمان؛ وقت؛ هنگام",
+    "romanization": "ttae",
+    "example": "민서는 어릴 때부터 음악을 좋아했어요.",
+    "example_translation": "مینسو از کودکی موسیقی را دوست داشت.",
+    "variants": ["때부터"]
+  },
+  {
+    "id": "b273",
+    "word": "음악",
+    "meaning": "موسیقی",
+    "romanization": "eumak",
+    "example": "민서는 어릴 때부터 음악을 좋아했어요.",
+    "example_translation": "مینسو از کودکی موسیقی را دوست داشت.",
+    "variants": ["음악을", "음악이", "음악"]
+  },
+  {
+    "id": "b274",
+    "word": "노래",
+    "meaning": "آهنگ؛ آواز",
+    "romanization": "norae",
+    "example": "힘든 일이 있을 때마다 방탄소년단의 노래를 들으며 위로를 받았어요.",
+    "example_translation": "هر وقت اتفاق سختی می‌افتاد، با گوش دادن به آهنگ‌های بنگتن آرامش می‌گرفت.",
+    "variants": ["노래를", "노래와"]
+  },
+  {
+    "id": "b275",
+    "word": "위로",
+    "meaning": "دلگرمی؛ تسلی؛ آرامش روحی",
+    "romanization": "wiro",
+    "example": "노래를 들으며 위로를 받았어요.",
+    "example_translation": "با گوش دادن به آهنگ‌ها آرامش و دلگرمی می‌گرفت.",
+    "variants": ["위로를"]
+  },
+  {
+    "id": "b276",
+    "word": "특히",
+    "meaning": "به‌ویژه؛ مخصوصاً",
+    "romanization": "teukhi",
+    "example": "특히 윤기와 호석의 음악과 이야기는 그녀에게 큰 힘이 되었어요.",
+    "example_translation": "مخصوصاً موسیقی و داستان‌های یونگی و هوسوک برایش قدرت زیادی ایجاد می‌کرد.",
+    "variants": ["특히"]
+  },
+  {
+    "id": "b277",
+    "word": "윤기",
+    "meaning": "یونگی؛ اسم",
+    "romanization": "Yungi",
+    "example": "특히 윤기와 호석의 음악과 이야기는 그녀에게 큰 힘이 되었어요.",
+    "example_translation": "مخصوصاً موسیقی و داستان‌های یونگی و هوسوک برایش قدرت زیادی ایجاد می‌کرد.",
+    "variants": ["윤기의", "윤기와"]
+  },
+  {
+    "id": "b278",
+    "word": "호석",
+    "meaning": "هوسوک؛ اسم",
+    "romanization": "Hoseok",
+    "example": "윤기와 호석의 음악과 이야기는 그녀에게 큰 힘이 되었어요.",
+    "example_translation": "موسیقی و داستان‌های یونگی و هوسوک برایش قدرت زیادی ایجاد می‌کرد.",
+    "variants": ["호석의"]
+  },
+  {
+    "id": "b279",
+    "word": "힘",
+    "meaning": "قدرت؛ نیرو؛ دلگرمی",
+    "romanization": "him",
+    "example": "그녀에게 큰 힘이 되었어요.",
+    "example_translation": "برایش قدرت زیادی شد.",
+    "variants": ["힘이"]
+  },
+  {
+    "id": "b280",
+    "word": "진심",
+    "meaning": "صمیمیت؛ صداقت قلبی",
+    "romanization": "jinsim",
+    "example": "윤기의 진심 어린 가사와 호석의 밝은 에너지는...",
+    "example_translation": "متن‌های صادقانه یونگی و انرژی روشن هوسوک...",
+    "variants": ["진심"]
+  },
+  {
+    "id": "b281",
+    "word": "어리다",
+    "meaning": "آمیخته بودن با احساس؛ سرشار بودن (در ترکیب 진심 어린: صادقانه و صمیمانه)",
+    "romanization": "eorida",
+    "example": "윤기의 진심 어린 가사...",
+    "example_translation": "متن‌های صادقانه یونگی...",
+    "variants": ["어린"]
+  },
+  {
+    "id": "b282",
+    "word": "가사",
+    "meaning": "متن ترانه؛ شعر آهنگ",
+    "romanization": "gasa",
+    "example": "윤기의 진심 어린 가사와...",
+    "example_translation": "متن‌های صادقانه یونگی و...",
+    "variants": ["가사와"]
+  },
+  {
+    "id": "b283",
+    "word": "밝다",
+    "meaning": "روشن بودن؛ شاد و مثبت بودن",
+    "romanization": "bakda",
+    "example": "호석의 밝은 에너지는...",
+    "example_translation": "انرژی روشن و مثبت هوسوک...",
+    "variants": ["밝은"]
+  },
+  {
+    "id": "b284",
+    "word": "에너지",
+    "meaning": "انرژی",
+    "romanization": "eneoji",
+    "example": "호석의 밝은 에너지는...",
+    "example_translation": "انرژی روشن و مثبت هوسوک...",
+    "variants": ["에너지는"]
+  },
+  {
+    "id": "b285",
+    "word": "지나가다",
+    "meaning": "گذشتن؛ عبور کردن (از زمان یا موقعیت)",
+    "romanization": "jinagada",
+    "example": "민서가 힘든 순간을 지나갈 수 있도록 도와줬어요.",
+    "example_translation": "به مینسو کمک می‌کرد تا از لحظات سخت عبور کند.",
+    "variants": ["지나갈"]
+  },
+  {
+    "id": "b286",
+    "word": "돕다",
+    "meaning": "کمک کردن؛ یاری رساندن",
+    "romanization": "dopda",
+    "example": "민서가 힘든 순간을 지나갈 수 있도록 도와줬어요.",
+    "example_translation": "به مینسو کمک می‌کرد تا از لحظات سخت عبور کند.",
+    "variants": ["도와줬어요"]
+  },
+  {
+    "id": "b287",
+    "word": "가수",
+    "meaning": "خواننده",
+    "romanization": "gasu",
+    "example": "단순히 좋아하는 가수를 보러 가는 날이 아니었어요.",
+    "example_translation": "فقط روزی برای رفتن به دیدن خواننده موردعلاقه‌اش نبود.",
+    "variants": ["가수를"]
+  },
+  {
+    "id": "b288",
+    "word": "고마움",
+    "meaning": "سپاسگزاری؛ قدردانی",
+    "romanization": "gomaum",
+    "example": "자신의 시간을 함께해 준 음악에게 고마움을 표현하는 날이었어요.",
+    "example_translation": "روزی بود که قدردانی‌اش را به موسیقی‌ای که همراهش بوده بیان می‌کرد.",
+    "variants": ["고마움을"]
+  },
+  {
+    "id": "b289",
+    "word": "콘서트장",
+    "meaning": "محل برگزاری کنسرت؛ سالن کنسرت",
+    "romanization": "konseoteujang",
+    "example": "콘서트장에 도착하자 이미 많은 팬들이 모여 있었어요.",
+    "example_translation": "وقتی به محل کنسرت رسید، طرفداران زیادی از قبل جمع شده بودند.",
+    "variants": ["콘서트장에"]
+  },
+  {
+    "id": "b290",
+    "word": "팬",
+    "meaning": "طرفدار؛ هوادار",
+    "romanization": "paen",
+    "example": "이미 많은 팬들이 모여 있었어요.",
+    "example_translation": "تعداد زیادی از طرفداران از قبل جمع شده بودند.",
+    "variants": ["팬들이", "팬들의"]
+  },
+  {
+    "id": "b291",
+    "word": "주변",
+    "meaning": "اطراف؛ پیرامون",
+    "romanization": "jubyeon",
+    "example": "민서는 주변을 바라보며 미소를 지었어요.",
+    "example_translation": "مینسو به اطراف نگاه کرد و لبخند زد.",
+    "variants": ["주변을"]
+  },
+  {
+    "id": "b292",
+    "word": "공연",
+    "meaning": "اجرا؛ نمایش زنده",
+    "romanization": "gongyeon",
+    "example": "공연이 시작되기 전, 민서는 자신이 준비해 온 작은 편지를 꺼냈어요.",
+    "example_translation": "قبل از شروع اجرا، مینسو نامه کوچکی را که آماده کرده بود بیرون آورد.",
+    "variants": ["공연이"]
+  },
+  {
+    "id": "b293",
+    "word": "전",
+    "meaning": "قبل؛ پیش از",
+    "romanization": "jeon",
+    "example": "공연이 시작되기 전...",
+    "example_translation": "قبل از شروع اجرا...",
+    "variants": ["전"]
+  },
+  {
+    "id": "b294",
+    "word": "준비하다",
+    "meaning": "آماده کردن؛ تدارک دیدن",
+    "romanization": "junbihada",
+    "example": "자신이 준비해 온 작은 편지를 꺼냈어요.",
+    "example_translation": "نامه کوچکی را که آماده کرده بود بیرون آورد.",
+    "variants": ["준비해"]
+  },
+  {
+    "id": "b295",
+    "word": "물론",
+    "meaning": "البته؛ بی‌تردید",
+    "romanization": "mullon",
+    "example": "물론 그 편지가 직접 전달될 가능성은 없다는 것을 알고 있었어요.",
+    "example_translation": "البته می‌دانست که احتمال رسیدن مستقیم آن نامه وجود ندارد.",
+    "variants": ["물론"]
+  },
+  {
+    "id": "b296",
+    "word": "전달되다",
+    "meaning": "رسانده شدن؛ منتقل شدن",
+    "romanization": "jeondaldoeda",
+    "example": "그 편지가 직접 전달될 가능성은 없다는 것을 알고 있었어요.",
+    "example_translation": "می‌دانست احتمال اینکه آن نامه مستقیم برسد وجود ندارد.",
+    "variants": ["전달될"]
+  },
+  {
+    "id": "b297",
+    "word": "가능성",
+    "meaning": "احتمال؛ امکان‌پذیری",
+    "romanization": "ganeungseong",
+    "example": "전달될 가능성은 없다는 것을 알고 있었어요.",
+    "example_translation": "می‌دانست احتمال رسیدن آن وجود ندارد.",
+    "variants": ["가능성은"]
+  },
+  {
+    "id": "b298",
+    "word": "담다",
+    "meaning": "گنجاندن؛ در خود داشتن (احساس یا معنا)",
+    "romanization": "damda",
+    "example": "마음을 담아 쓰는 것만으로도 충분히 의미가 있다고 생각했어요.",
+    "example_translation": "فکر می‌کرد همین که با تمام دل می‌نویسد به اندازه کافی معنا دارد.",
+    "variants": ["담아"]
+  },
+  {
+    "id": "b299",
+    "word": "충분히",
+    "meaning": "به‌اندازه کافی؛ به حد کافی",
+    "romanization": "chungbunhi",
+    "example": "충분히 의미가 있다고 생각했어요.",
+    "example_translation": "فکر می‌کرد به اندازه کافی معنا دارد.",
+    "variants": ["충분히"]
+  },
+  {
+    "id": "b300",
+    "word": "의미",
+    "meaning": "معنا؛ مفهوم؛ اهمیت",
+    "romanization": "uimi",
+    "example": "충분히 의미가 있다고 생각했어요.",
+    "example_translation": "فکر می‌کرد به اندازه کافی معنا دارد.",
+    "variants": ["의미가"]
+  },
+  {
+    "id": "b301",
+    "word": "공연장",
+    "meaning": "سالن اجرا؛ محل کنسرت",
+    "romanization": "gongyeonjang",
+    "example": "잠시 후, 공연장의 불이 꺼졌어요.",
+    "example_translation": "کمی بعد، چراغ‌های سالن خاموش شدند.",
+    "variants": ["공연장의"]
+  },
+  {
+    "id": "b302",
+    "word": "꺼지다",
+    "meaning": "خاموش شدن (چراغ، آتش یا صفحه)",
+    "romanization": "kkeojida",
+    "example": "잠시 후, 공연장의 불이 꺼졌어요.",
+    "example_translation": "کمی بعد، چراغ‌های سالن خاموش شدند.",
+    "variants": ["꺼졌어요"]
+  },
+  {
+    "id": "b303",
+    "word": "함성",
+    "meaning": "فریاد شادی و تشویق؛ همهمه پرشور تماشاگران",
+    "romanization": "hamseong",
+    "example": "팬들의 함성이 커지고, 무대 위에 빛이 켜졌어요.",
+    "example_translation": "صدای تشویق طرفداران بلندتر شد و نور روی صحنه روشن شد.",
+    "variants": ["함성이"]
+  },
+  {
+    "id": "b304",
+    "word": "무대",
+    "meaning": "صحنه (نمایش، کنسرت یا سخنرانی)",
+    "romanization": "mudae",
+    "example": "무대 위에 빛이 켜졌어요.",
+    "example_translation": "نور روی صحنه روشن شد.",
+    "variants": ["무대", "무대에서"]
+  },
+  {
+    "id": "b305",
+    "word": "빛",
+    "meaning": "نور؛ پرتو",
+    "romanization": "bit",
+    "example": "무대 위에 빛이 켜졌어요.",
+    "example_translation": "نور روی صحنه روشن شد.",
+    "variants": ["빛이"]
+  },
+  {
+    "id": "b306",
+    "word": "켜지다",
+    "meaning": "روشن شدن (چراغ یا نور)",
+    "romanization": "kyeojida",
+    "example": "무대 위에 빛이 켜졌어요.",
+    "example_translation": "نور روی صحنه روشن شد.",
+    "variants": ["켜졌어요"]
+  },
+  {
+    "id": "b307",
+    "word": "숨",
+    "meaning": "نفس",
+    "romanization": "sum",
+    "example": "민서는 숨을 멈춘 채 무대를 바라봤어요.",
+    "example_translation": "مینسو نفسش را حبس کرد و به صحنه نگاه کرد.",
+    "variants": ["숨을"]
+  },
+  {
+    "id": "b308",
+    "word": "멈추다",
+    "meaning": "متوقف کردن؛ نگه داشتن",
+    "romanization": "meomchuda",
+    "example": "민서는 숨을 멈춘 채 무대를 바라봤어요.",
+    "example_translation": "مینسو نفسش را حبس کرد و به صحنه نگاه کرد.",
+    "variants": ["멈춘"]
+  },
+  {
+    "id": "b309",
+    "word": "이어지다",
+    "meaning": "ادامه یافتن؛ پیوسته بودن",
+    "romanization": "ieojida",
+    "example": "그 순간, 몇 년 동안 이어진 추억들이 떠올랐어요.",
+    "example_translation": "در آن لحظه، خاطراتی که طی چند سال ادامه یافته بودند به یادش آمد.",
+    "variants": ["이어진"]
+  },
+  {
+    "id": "b310",
+    "word": "추억",
+    "meaning": "خاطره",
+    "romanization": "chueok",
+    "example": "그 순간, 몇 년 동안 이어진 추억들이 떠올랐어요.",
+    "example_translation": "در آن لحظه، خاطراتی که طی چند سال جمع شده بودند به یادش آمد.",
+    "variants": ["추억들이"]
+  },
+  {
+    "id": "b311",
+    "word": "떠오르다",
+    "meaning": "به ذهن آمدن؛ زنده شدن (خاطره یا فکر)",
+    "romanization": "tteoreuda",
+    "example": "그 순간, 몇 년 동안 이어진 추억들이 떠올랐어요.",
+    "example_translation": "در آن لحظه، خاطراتی که طی چند سال جمع شده بودند در ذهنش زنده شدند.",
+    "variants": ["떠올랐어요"]
+  },
+  {
+    "id": "b312",
+    "word": "울다",
+    "meaning": "گریه کردن",
+    "romanization": "ulda",
+    "example": "힘들었던 날들, 혼자 울었던 순간들...",
+    "example_translation": "روزهای سخت، لحظاتی که تنها گریه کرده بود...",
+    "variants": ["울었던"]
+  },
+  {
+    "id": "b313",
+    "word": "덕분",
+    "meaning": "لطف؛ به برکت یا به لطف چیزی",
+    "romanization": "deokbun",
+    "example": "그리고 음악 덕분에 다시 웃었던 시간들.",
+    "example_translation": "و زمان‌هایی که به لطف موسیقی دوباره خندیده بود.",
+    "variants": ["덕분에"]
+  },
+  {
+    "id": "b314",
+    "word": "느끼다",
+    "meaning": "احساس کردن؛ درک کردن",
+    "romanization": "neukkida",
+    "example": "“내가 이 음악을 좋아했던 이유를 오늘 다시 느끼고 있어.”",
+    "example_translation": "«امروز دوباره دلیل دوست داشتن این موسیقی را احساس می‌کنم.»",
+    "variants": ["느끼고"]
+  },
+  {
+    "id": "b315",
+    "word": "누구보다",
+    "meaning": "بیش از هر کسی؛ بیش از دیگران",
+    "romanization": "nuguboda",
+    "example": "민서는 누구보다 행복한 미소를 지었어요.",
+    "example_translation": "مینسو لبخندی زد که از هر کسی خوشحال‌تر بود.",
+    "variants": ["누구보다"]
+  }
+]
