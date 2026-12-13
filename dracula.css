@@ -286,7 +286,7 @@ body {
   direction: ltr;
   text-align: left;
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
-  font-size: 30px;
+  font-size: 40px;
 }
 
 .persian {
@@ -338,11 +338,12 @@ body {
     gap: 18px;
     flex-wrap: wrap;
     justify-content: center;
+    size: 30px;
   }
 
   .audio-btn button {
     padding: 13px 22px;
-    font-size: 1.05rem;
+    font-size: 30px;
     border-radius: 12px;
     min-height: 48px;
   }

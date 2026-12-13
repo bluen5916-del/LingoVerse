@@ -1,6 +1,10 @@
 
 document.addEventListener("DOMContentLoaded", async function () {
 
+    /* ==========================
+       LOAD VOCABULARY
+    ========================== */
+
     const script = document.querySelector("script[data-vocab]");
     if (!script) return;
 
@@ -17,6 +21,10 @@ document.addEventListener("DOMContentLoaded", async function () {
 
         vocabulary = await response.json();
 
+        if (!Array.isArray(vocabulary)) {
+            throw new Error("Vocabulary data must be an array.");
+        }
+
     } catch (error) {
         console.error("Vocabulary Error:", error);
         return;
@@ -27,17 +35,26 @@ document.addEventListener("DOMContentLoaded", async function () {
     ========================== */
 
     const wordMap = new Map();
+    const itemMap = new Map();
 
     vocabulary.forEach(item => {
 
+        if (!item || !item.word || !item.id) return;
+
+        itemMap.set(String(item.id), item);
+
         const variants = [
             item.word,
-            ...(item.variants || [])
+            ...(Array.isArray(item.variants) ? item.variants : [])
         ];
 
         variants.forEach(variant => {
 
-            const key = variant.toLowerCase();
+            if (typeof variant !== "string") return;
+
+            const key = variant.trim().toLowerCase();
+
+            if (!key) return;
 
             if (wordMap.has(key)) {
                 console.warn("Duplicate vocabulary variant:", key);
@@ -63,8 +80,8 @@ document.addEventListener("DOMContentLoaded", async function () {
         word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
     const pattern = new RegExp(
-        `\\b(${words.map(escapeRegex).join("|")})\\b`,
-        "gi"
+        `(?<![\\p{L}\\p{N}_])(${words.map(escapeRegex).join("|")})(?![\\p{L}\\p{N}_])`,
+        "giu"
     );
 
     /* ==========================
@@ -75,7 +92,23 @@ document.addEventListener("DOMContentLoaded", async function () {
 
         const walker = document.createTreeWalker(
             paragraph,
-            NodeFilter.SHOW_TEXT
+            NodeFilter.SHOW_TEXT,
+            {
+                acceptNode(node) {
+
+                    if (!node.textContent.trim()) {
+                        return NodeFilter.FILTER_REJECT;
+                    }
+
+                    if (node.parentElement.closest(
+                        ".ev-word, script, style, button, .ev-popup"
+                    )) {
+                        return NodeFilter.FILTER_REJECT;
+                    }
+
+                    return NodeFilter.FILTER_ACCEPT;
+                }
+            }
         );
 
         const textNodes = [];
@@ -87,6 +120,8 @@ document.addEventListener("DOMContentLoaded", async function () {
         textNodes.forEach(node => {
 
             const text = node.textContent;
+
+            pattern.lastIndex = 0;
 
             if (!pattern.test(text)) {
                 pattern.lastIndex = 0;
@@ -109,6 +144,10 @@ document.addEventListener("DOMContentLoaded", async function () {
 
                 const item = wordMap.get(foundWord.toLowerCase());
 
+                if (!item) {
+                    return match;
+                }
+
                 const span = document.createElement("span");
 
                 span.className = "ev-word";
@@ -116,6 +155,10 @@ document.addEventListener("DOMContentLoaded", async function () {
                 span.textContent = match;
                 span.tabIndex = 0;
                 span.setAttribute("role", "button");
+                span.setAttribute(
+                    "aria-label",
+                    `${match}: ${item.meaning || ""}`
+                );
 
                 fragment.appendChild(span);
 
@@ -141,9 +184,12 @@ document.addEventListener("DOMContentLoaded", async function () {
     const popup = document.createElement("div");
 
     popup.className = "ev-popup";
+    popup.setAttribute("role", "dialog");
+    popup.setAttribute("aria-label", "Vocabulary definition");
+    popup.setAttribute("aria-hidden", "true");
 
     popup.innerHTML = `
-        <button class="ev-close" aria-label="Close">&times;</button>
+        <button class="ev-close" type="button" aria-label="Close">&times;</button>
         <h3 class="ev-word-title"></h3>
         <p class="ev-meaning"></p>
         <p class="ev-pronunciation"></p>
@@ -166,6 +212,8 @@ document.addEventListener("DOMContentLoaded", async function () {
 
     function showPopup(item) {
 
+        if (!item) return;
+
         title.textContent = item.word || "";
         meaning.textContent = item.meaning || "";
         pronunciation.textContent = item.pronunciation || "";
@@ -173,10 +221,17 @@ document.addEventListener("DOMContentLoaded", async function () {
         translation.textContent = item.example_translation || "";
 
         popup.classList.add("active");
+        popup.setAttribute("aria-hidden", "false");
     }
 
+    /* ==========================
+       CLOSE POPUP
+    ========================== */
+
     function closePopup() {
+
         popup.classList.remove("active");
+        popup.setAttribute("aria-hidden", "true");
     }
 
     /* ==========================
@@ -185,20 +240,27 @@ document.addEventListener("DOMContentLoaded", async function () {
 
     document.addEventListener("click", function (event) {
 
-        const word = event.target.closest(".ev-word");
+        const target = event.target;
+
+        if (!(target instanceof Element)) return;
+
+        const word = target.closest(".ev-word");
 
         if (word) {
 
-            const item = vocabulary.find(
-                entry => entry.id === word.dataset.wordId
-            );
+            const item = itemMap.get(word.dataset.wordId);
 
             if (item) showPopup(item);
 
             return;
         }
 
-        if (!popup.contains(event.target)) {
+        if (target.closest(".ev-close")) {
+            closePopup();
+            return;
+        }
+
+        if (!popup.contains(target)) {
             closePopup();
         }
 
@@ -210,17 +272,25 @@ document.addEventListener("DOMContentLoaded", async function () {
 
     document.addEventListener("keydown", function (event) {
 
-        const word = event.target.closest(".ev-word");
+        const target = event.target;
 
-        if (word && (event.key === "Enter" || event.key === " ")) {
+        if (target instanceof Element) {
 
-            event.preventDefault();
+            const word = target.closest(".ev-word");
 
-            const item = vocabulary.find(
-                entry => entry.id === word.dataset.wordId
-            );
+            if (word && (
+                event.key === "Enter" ||
+                event.key === " "
+            )) {
 
-            if (item) showPopup(item);
+                event.preventDefault();
+
+                const item = itemMap.get(word.dataset.wordId);
+
+                if (item) showPopup(item);
+
+                return;
+            }
         }
 
         if (event.key === "Escape") {

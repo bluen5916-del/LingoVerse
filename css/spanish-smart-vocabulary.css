@@ -96,7 +96,7 @@
 
 @media (max-width: 600px) {
 
-    .kv-popup {
+    .sv-popup {
         position: fixed;
 
         width: calc(100% - 20px);
@@ -116,17 +116,17 @@
             0 15px 45px rgba(0, 0, 0, 0.5);
     }
 
-    .kv-word-title {
+    .sv-word-title {
         font-size: 34px;
         margin-bottom: 22px;
         line-height: 1.5;
     }
 
-    .kv-meaning,
-    .kv-romanization,
-    .kv-pronunciation,
-    .kv-example,
-    .kv-translation {
+    .sv-meaning,
+    .sv-romanization,
+    .sv-pronunciation,
+    .sv-example,
+    .sv-translation {
         font-size: 19px;
         line-height: 2;
         padding: 17px;
@@ -134,12 +134,12 @@
         border-radius: 13px;
     }
 
-    .kv-example {
+    .sv-example {
         font-size: 19px;
         line-height: 1.9;
     }
 
-    .kv-close {
+    .sv-close {
         top: 10px;
         right: 12px;
         font-size: 34px;
@@ -155,22 +155,61 @@
 
 @media (max-width: 380px) {
 
-    .kv-popup {
+    .sv-popup {
         width: calc(100% - 14px);
         bottom: 25px;
         padding: 40px 19px 27px;
     }
 
-    .kv-word-title {
+    .sv-word-title {
         font-size: 30px;
     }
 
-    .kv-meaning,
-    .kv-romanization,
-    .kv-pronunciation,
+    .sv-meaning,
+    .sv-romanization,
+    .sv-pronunciation,
     .kv-example,
     .kv-translation {
         font-size: 17px;
         padding: 14px;
     }
+
+/* Fix popup visibility and mobile positioning */
+
+.sv-popup[hidden] {
+    display: none !important;
+}
+
+.sv-popup.sv-open {
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .sv-popup {
+        position: fixed !important;
+
+        left: 50% !important;
+        right: auto !important;
+
+        bottom: 55px !important;
+        top: auto !important;
+
+        width: calc(100% - 16px) !important;
+        max-width: none !important;
+
+        max-height: 85dvh !important;
+        overflow-y: auto !important;
+
+        box-sizing: border-box !important;
+
+        padding: 55px 25px 35px !important;
+
+        transform: translateX(-50%) !important;
+    }
+
+    .sv-popup.sv-open {
+        display: block;
+    }
+}
+
 }

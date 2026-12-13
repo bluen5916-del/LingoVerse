@@ -5,9 +5,7 @@
 
 document.addEventListener("DOMContentLoaded", async () => {
 
-    const script = document.querySelector(
-        'script[data-vocab]'
-    );
+    const script = document.querySelector('script[data-vocab]');
 
     if (!script) return;
 
@@ -75,6 +73,8 @@ document.addEventListener("DOMContentLoaded", async () => {
                     const start = match.index;
                     const item = wordMap.get(matchedWord);
 
+                    if (!item) return;
+
                     fragment.append(
                         document.createTextNode(
                             text.slice(lastIndex, start)
@@ -116,7 +116,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
 
 /* =====================================
-   VOCABULARY POPUP
+   KOREAN VOCABULARY POPUP
 ===================================== */
 
 function createKoreanVocabularyPopup(vocabulary) {
@@ -124,6 +124,9 @@ function createKoreanVocabularyPopup(vocabulary) {
     const popup = document.createElement("div");
 
     popup.className = "kv-popup";
+
+    popup.setAttribute("role", "dialog");
+    popup.setAttribute("aria-label", "معنی و تلفظ لغت");
 
     popup.innerHTML = `
         <button class="kv-close" aria-label="بستن">×</button>
@@ -146,6 +149,7 @@ function createKoreanVocabularyPopup(vocabulary) {
     const romanization = popup.querySelector(".kv-romanization");
     const example = popup.querySelector(".kv-example");
     const translation = popup.querySelector(".kv-translation");
+    const closeButton = popup.querySelector(".kv-close");
 
     function closePopup() {
         popup.classList.remove("active");
@@ -154,7 +158,10 @@ function createKoreanVocabularyPopup(vocabulary) {
     function showWord(item) {
 
         title.textContent = item.word || "";
-        meaning.textContent = "معنی: " + (item.meaning || "");
+
+        meaning.textContent =
+            "معنی: " + (item.meaning || "");
+
         romanization.textContent =
             "Romanization: " + (item.romanization || "");
 
@@ -172,11 +179,13 @@ function createKoreanVocabularyPopup(vocabulary) {
         const word = event.target.closest(".kv-word");
 
         if (word) {
+
             const item = vocabulary.find(
                 entry => entry.id === word.dataset.wordId
             );
 
             if (item) showWord(item);
+
             return;
         }
 
@@ -193,6 +202,7 @@ function createKoreanVocabularyPopup(vocabulary) {
         const word = event.target.closest(".kv-word");
 
         if (word && (event.key === "Enter" || event.key === " ")) {
+
             event.preventDefault();
 
             const item = vocabulary.find(
@@ -206,4 +216,6 @@ function createKoreanVocabularyPopup(vocabulary) {
             closePopup();
         }
     });
+
+    closeButton.addEventListener("click", closePopup);
 }

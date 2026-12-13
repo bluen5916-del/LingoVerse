@@ -1,8 +1,6 @@
 
 document.addEventListener("DOMContentLoaded", async () => {
-    const script = document.querySelector(
-        'script[data-vocab]'
-    );
+    const script = document.querySelector('script[data-vocab]');
 
     if (!script) return;
 
@@ -20,6 +18,8 @@ document.addEventListener("DOMContentLoaded", async () => {
         const wordMap = new Map();
 
         vocabulary.forEach(item => {
+            if (!item.word || !Array.isArray(item.variants)) return;
+
             item.variants.forEach(variant => {
                 wordMap.set(variant.toLowerCase(), item);
             });
@@ -27,6 +27,8 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         const variants = [...wordMap.keys()]
             .sort((a, b) => b.length - a.length);
+
+        if (!variants.length) return;
 
         const escapeRegex = word =>
             word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -62,6 +64,8 @@ document.addEventListener("DOMContentLoaded", async () => {
                     const start = match.index;
                     const item = wordMap.get(matchedWord.toLowerCase());
 
+                    if (!item) return;
+
                     fragment.append(
                         document.createTextNode(
                             text.slice(lastIndex, start)
@@ -69,6 +73,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                     );
 
                     const span = document.createElement("span");
+
                     span.className = "sv-word";
                     span.dataset.wordId = item.id;
                     span.textContent = matchedWord;
@@ -101,10 +106,12 @@ document.addEventListener("DOMContentLoaded", async () => {
 
 
 function createVocabularyPopup(vocabulary) {
+
     const popup = document.createElement("div");
 
     popup.className = "sv-popup";
     popup.hidden = true;
+
     popup.setAttribute("role", "dialog");
     popup.setAttribute("aria-label", "معنی و تلفظ لغت");
 
@@ -121,6 +128,7 @@ function createVocabularyPopup(vocabulary) {
     document.body.append(popup);
 
     function showWord(id) {
+
         const item = vocabulary.find(word => word.id === id);
         if (!item) return;
 
@@ -140,21 +148,31 @@ function createVocabularyPopup(vocabulary) {
             "ترجمه: " + item.example_translation;
 
         popup.hidden = false;
+        popup.classList.add("sv-open");
+
+    }
+
+    function closePopup() {
+        popup.hidden = true;
+        popup.classList.remove("sv-open");
     }
 
     document.addEventListener("click", event => {
+
         const word = event.target.closest(".sv-word");
 
         if (word) {
             showWord(word.dataset.wordId);
-        } else if (
-            !event.target.closest(".sv-popup")
-        ) {
-            popup.hidden = true;
+            return;
+        }
+
+        if (!event.target.closest(".sv-popup")) {
+            closePopup();
         }
     });
 
     document.addEventListener("keydown", event => {
+
         const word = event.target.closest(".sv-word");
 
         if (
@@ -166,12 +184,12 @@ function createVocabularyPopup(vocabulary) {
         }
 
         if (event.key === "Escape") {
-            popup.hidden = true;
+            closePopup();
         }
     });
 
     popup.querySelector(".sv-close").addEventListener(
         "click",
-        () => popup.hidden = true
+        closePopup
     );
 }
