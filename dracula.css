@@ -45,8 +45,8 @@ body {
   position: fixed;
   top: 0;
   left: 0;
-  width: 0%;
-  height: 4px;
+  width: 1%;
+  height: 6px;
   z-index: 2300;
   background: linear-gradient(90deg, var(--accent-purple), var(--accent-cyan));
   box-shadow: 0 0 12px rgba(34, 211, 238, 0.7);
@@ -293,56 +293,66 @@ body {
   direction: rtl;
   text-align: right;
   font-family: "Vazir", "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
-  font-size: 30px;
+  font-size: 40px;
 }
 
 .spanish {
   direction: ltr;
   text-align: left;
   font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
-  font-size: 30px;
+  font-size: 40px;
 }
 
 .korean {
   direction: ltr;
   text-align: left;
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
-  font-size: 30px;
+  font-size: 40px;
 }
+/* ==========================
+   RESPONSIVE - MOBILE
+========================== */
 
-/* ریسپانسیو موبایل */
 @media (max-width: 600px) {
+
   body {
-    padding-top: 94px;
+    padding-top: 110px;
   }
 
   .hamburger {
-    top: 14px;
-    left: 12px;
-    width: 44px;
-    height: 44px;
-    font-size: 26px;
+    top: 16px;
+    left: 14px;
+    width: 50px;
+    height: 50px;
+    font-size: 30px;
   }
 
   .title {
     left: calc(50% + 24px);
     width: calc(100% - 76px);
-    padding: 12px 16px;
-    font-size: 1.3rem;
+    padding: 16px 18px;
+    font-size: 1.65rem;
   }
 
   .audio-btn {
-    gap: 15px;
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 
   .audio-btn button {
-    padding: 10px 18px;
-    font-size: 0.95rem;
+    padding: 13px 22px;
+    font-size: 1.05rem;
+    border-radius: 12px;
+    min-height: 48px;
   }
 
   .mtn-content {
-    margin: 16px 12px 48px;
-    padding: 18px 14px;
-    border-radius: 10px;
+    margin: 20px 14px 55px;
+    padding: 24px 20px;
+    border-radius: 14px;
+    font-size: 1.05rem;
+    line-height: 1.9;
   }
+
 }

@@ -90,14 +90,87 @@
         transform: translate(-50%, 0);
     }
 }
+/* ==========================
+   LARGE MOBILE KOREAN POPUP
+========================== */
 
 @media (max-width: 600px) {
-    .sv-popup {
-        bottom: 12px;
-        padding: 20px;
+
+    .kv-popup {
+        position: fixed;
+
+        width: calc(100% - 20px);
+        max-width: none;
+
+        bottom: 35px;
+        max-height: 88dvh;
+
+        padding: 42px 25px 32px;
+        border-radius: 24px;
+
+        overflow-y: auto;
+        overscroll-behavior: contain;
+
+        box-shadow:
+            0 0 25px rgba(240, 250, 96, 0.425),
+            0 15px 45px rgba(0, 0, 0, 0.5);
     }
 
-    .sv-word-title {
-        font-size: 22px;
+    .kv-word-title {
+        font-size: 34px;
+        margin-bottom: 22px;
+        line-height: 1.5;
+    }
+
+    .kv-meaning,
+    .kv-romanization,
+    .kv-pronunciation,
+    .kv-example,
+    .kv-translation {
+        font-size: 19px;
+        line-height: 2;
+        padding: 17px;
+        margin: 16px 0;
+        border-radius: 13px;
+    }
+
+    .kv-example {
+        font-size: 19px;
+        line-height: 1.9;
+    }
+
+    .kv-close {
+        top: 10px;
+        right: 12px;
+        font-size: 34px;
+        width: 44px;
+        height: 44px;
+    }
+}
+
+
+/* ==========================
+   EXTRA SMALL PHONES
+========================== */
+
+@media (max-width: 380px) {
+
+    .kv-popup {
+        width: calc(100% - 14px);
+        bottom: 25px;
+        padding: 40px 19px 27px;
+    }
+
+    .kv-word-title {
+        font-size: 30px;
+    }
+
+    .kv-meaning,
+    .kv-romanization,
+    .kv-pronunciation,
+    .kv-example,
+    .kv-translation {
+        font-size: 17px;
+        padding: 14px;
     }
 }
