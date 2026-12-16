@@ -1,4 +1,3 @@
-
 /* =====================================
    LINGOVERSE - KOREAN SMART VOCABULARY
 ===================================== */
@@ -20,22 +19,22 @@
     outline: none;
 }
 
-/* پنجره واژه‌نامه */
+/* پنجره واژه‌نامه (حالت دسکتاپ) */
 .kv-popup {
     position: fixed;
     left: 50%;
     bottom: 25px;
     transform: translate(-50%, 20px);
 
-    width: min(90%, 380px);
+    width: min(90%, 420px);
     padding: 24px;
+    box-sizing: border-box;
 
     background: #111827;
     color: #f9fafb;
 
     border: 1px solid rgba(181, 96, 250, 0.5);
     border-radius: 18px;
-
     box-shadow:
         0 0 15px rgba(100, 59, 246, 0.15),
         0 10px 35px rgba(0, 0, 0, 0.4);
@@ -57,31 +56,18 @@
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
-    transform: translateX(-50%) translateY(0);
+    transform: translate(-50%, 0);
 }
 
 /* عنوان کلمه کره‌ای */
 .kv-word-title {
     color: #d65b9f;
-    font-size: 30px;
+    font-size: 36px;
     font-weight: 800;
     text-align: center;
     margin: 0 0 15px;
     font-family: sans-serif;
 }
-.kv-example {
-    background: rgba(72, 4, 160, 0.774);
-    border-left: 3px solid #9d43f1;
-
-    padding: 12px;
-    border-radius: 8px;
-
-    color: #dbeafe;
-    font-size: 15px;
-    line-height: 1.6;
-    margin: 12px 0;
-}
-
 
 /* بخش‌های اطلاعات */
 .kv-meaning,
@@ -90,12 +76,22 @@
 .kv-example,
 .kv-translation {
     margin: 10px 0;
-    padding: 11px 13px;
-    border-radius: 10px;
+    padding: 12px 14px;
+    border-radius: 12px;
     background: #111827;
-    line-height: 1.8;
-    font-size: 15px;
+    line-height: 1.7;
+    font-size: 20px;
     overflow-wrap: anywhere;
+}
+
+/* استایل اختصاصی مثال کره‌ای */
+.kv-example {
+    background: rgba(72, 4, 160, 0.774);
+    border-left: 3px solid #9d43f1;
+    color: #dbeafe;
+    direction: ltr;
+    text-align: left;
+    font-family: sans-serif;
 }
 
 /* برچسب اطلاعات */
@@ -103,14 +99,7 @@
     color: #9b32c5;
 }
 
-/* مثال کره‌ای */
-.kv-example {
-    direction: ltr;
-    text-align: left;
-    font-family: sans-serif;
-}
-
-/* ترجمه فارسی */
+/* بخش‌های فارسی و تلفظ */
 .kv-translation,
 .kv-meaning,
 .kv-pronunciation {
@@ -118,17 +107,23 @@
     text-align: right;
 }
 
+.kv-romanization {
+    direction: ltr;
+    text-align: left;
+}
+
 /* دکمه بستن */
 .kv-close {
     position: absolute;
-    top: 10px;
-    right: 13px;
+    top: 12px;
+    right: 14px;
 
     border: none;
     background: transparent;
     color: #bd4d8b;
 
-    font-size: 23px;
+    font-size: 32px;
+    line-height: 1;
     cursor: pointer;
     transition: color 0.2s ease;
 }
@@ -138,49 +133,46 @@
 }
 
 /* =====================================
-   KOREAN POPUP - LARGE MOBILE DESIGN
+   KOREAN POPUP - LARGE CENTERED MOBILE
 ===================================== */
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
 
     .kv-popup {
-        position: fixed !important;
-
+        /* قرارگیری دقیق در مرکز عمودی و افقی صفحه */
+        top: 50% !important;
         left: 50% !important;
+        bottom: auto !important;
         right: auto !important;
-        top: auto !important;
 
-        bottom: 55px !important;
+        /* انیمیشن باز شدن از مرکز */
+        transform: translate(-50%, -45%) scale(0.95);
 
-        transform: translate(-50%, 20px);
+        /* بزرگ و تمام‌عرض با حاشیه استاندارد */
+        width: 94vw !important;
+        max-width: 500px !important;
+        min-height: 55vh;
+        max-height: 85dvh;
 
-        width: calc(100% - 16px) !important;
-        max-width: none !important;
-
-        max-height: 88dvh;
-
-        padding: 55px 25px 35px !important;
-
-        box-sizing: border-box;
-
-        border-radius: 25px;
+        padding: 52px 22px 28px !important;
+        border-radius: 26px;
 
         overflow-y: auto;
         overscroll-behavior: contain;
 
         box-shadow:
-            0 0 30px rgba(181, 96, 250, 0.3),
-            0 15px 50px rgba(0, 0, 0, 0.55);
+            0 0 35px rgba(181, 96, 250, 0.35),
+            0 20px 60px rgba(0, 0, 0, 0.75);
     }
 
     .kv-popup.active {
-        transform: translate(-50%, 0);
+        transform: translate(-50%, -50%) scale(1) !important;
     }
 
     .kv-word-title {
-        font-size: 39px !important;
-        line-height: 1.6;
-        margin-bottom: 30px;
+        font-size: 42px !important;
+        line-height: 1.4;
+        margin-bottom: 24px;
     }
 
     .kv-meaning,
@@ -188,46 +180,43 @@
     .kv-pronunciation,
     .kv-example,
     .kv-translation {
-        font-size: 21px !important;
-        line-height: 2.1;
-
-        padding: 20px !important;
-        margin: 20px 0 !important;
-
-        border-radius: 15px;
-        overflow-wrap: anywhere;
+        font-size: 22px !important;
+        line-height: 1.9;
+        padding: 16px 18px !important;
+        margin: 14px 0 !important;
+        border-radius: 16px;
     }
 
     .kv-example {
-        font-size: 21px !important;
+        font-size: 24px !important;
     }
 
     .kv-close {
-        top: 10px;
-        right: 12px;
-
-        font-size: 38px;
+        top: 14px;
+        right: 16px;
+        font-size: 40px;
         width: 48px;
         height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
 }
 
-
 /* =====================================
-   EXTRA SMALL PHONES
+   EXTRA SMALL PHONES (گوشی‌های کوچک‌تر)
 ===================================== */
 
 @media (max-width: 380px) {
 
     .kv-popup {
-        width: calc(100% - 12px) !important;
-        bottom: 40px !important;
-
-        padding: 50px 18px 30px !important;
+        width: 95vw !important;
+        padding: 46px 16px 22px !important;
     }
 
     .kv-word-title {
-        font-size: 34px !important;
+        font-size: 36px !important;
+        margin-bottom: 18px;
     }
 
     .kv-meaning,
@@ -236,6 +225,11 @@
     .kv-example,
     .kv-translation {
         font-size: 19px !important;
-        padding: 16px !important;
+        padding: 14px !important;
+        margin: 10px 0 !important;
+    }
+
+    .kv-example {
+        font-size: 21px !important;
     }
 }

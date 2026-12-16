@@ -1,4 +1,3 @@
-
 /* Highlighted vocabulary */
 
 .sv-word {
@@ -16,7 +15,7 @@
     outline: none;
 }
 
-/* Vocabulary popup */
+/* Vocabulary popup (Desktop) */
 
 .sv-popup {
     position: fixed;
@@ -24,8 +23,9 @@
     left: 50%;
     bottom: 24px;
     transform: translateX(-50%);
-    width: min(390px, calc(100% - 28px));
+    width: min(420px, calc(100% - 28px));
     padding: 24px;
+    box-sizing: border-box;
     border: 1px solid rgba(255, 238, 165, 0.4);
     border-radius: 20px;
     background: rgba(18, 15, 35, 0.96);
@@ -36,24 +36,33 @@
 }
 
 .sv-popup[hidden] {
-    display: none;
+    display: none !important;
+}
+
+.sv-popup.sv-open {
+    display: block;
 }
 
 .sv-word-title {
     color: #ffe7a5;
-    font-size: 25px;
+    font-size: 26px;
     margin: 0 0 15px;
+    text-align: center;
 }
 
 .sv-popup p {
     line-height: 1.8;
-    font-size: 15px;
+    font-size: 16px;
     overflow-wrap: anywhere;
 }
 
 .sv-meaning {
     font-weight: bold;
     color: #ffffff;
+}
+
+.sv-romanization {
+    color: #e6d5ff;
 }
 
 .sv-pronunciation {
@@ -75,7 +84,8 @@
     background: transparent;
     border: none;
     color: white;
-    font-size: 25px;
+    font-size: 26px;
+    line-height: 1;
     cursor: pointer;
 }
 
@@ -90,36 +100,48 @@
         transform: translate(-50%, 0);
     }
 }
+
 /* ==========================
-   LARGE MOBILE KOREAN POPUP
+   LARGE CENTERED MOBILE POPUP
 ========================== */
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
 
     .sv-popup {
-        position: fixed;
+        position: fixed !important;
+        top: 50% !important;
+        left: 50% !important;
+        right: auto !important;
+        bottom: auto !important;
 
-        width: calc(100% - 20px);
-        max-width: none;
+        width: 94vw !important;
+        max-width: 500px !important;
+        min-height: 52vh;
+        max-height: 85dvh !important;
 
-        bottom: 35px;
-        max-height: 88dvh;
+        padding: 50px 22px 30px !important;
+        border-radius: 26px;
+        box-sizing: border-box !important;
 
-        padding: 42px 25px 32px;
-        border-radius: 24px;
-
-        overflow-y: auto;
+        overflow-y: auto !important;
         overscroll-behavior: contain;
 
+        transform: translate(-50%, -50%) !important;
+        animation: svAppearMobile 0.2s ease;
+
         box-shadow:
-            0 0 25px rgba(240, 250, 96, 0.425),
-            0 15px 45px rgba(0, 0, 0, 0.5);
+            0 0 30px rgba(240, 250, 96, 0.35),
+            0 18px 50px rgba(0, 0, 0, 0.65);
+    }
+
+    .sv-popup.sv-open {
+        display: block;
     }
 
     .sv-word-title {
-        font-size: 34px;
+        font-size: 36px;
         margin-bottom: 22px;
-        line-height: 1.5;
+        line-height: 1.45;
     }
 
     .sv-meaning,
@@ -127,27 +149,43 @@
     .sv-pronunciation,
     .sv-example,
     .sv-translation {
-        font-size: 19px;
-        line-height: 2;
-        padding: 17px;
-        margin: 16px 0;
-        border-radius: 13px;
+        display: block;
+        font-size: 20px;
+        line-height: 1.95;
+        padding: 16px 18px;
+        margin: 14px 0;
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.04);
     }
 
     .sv-example {
-        font-size: 19px;
+        font-size: 21px;
         line-height: 1.9;
     }
 
     .sv-close {
-        top: 10px;
-        right: 12px;
-        font-size: 34px;
-        width: 44px;
-        height: 44px;
+        top: 12px;
+        right: 14px;
+        font-size: 36px;
+        width: 46px;
+        height: 46px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    @keyframes svAppearMobile {
+        from {
+            opacity: 0;
+            transform: translate(-50%, -45%) scale(0.95);
+        }
+
+        to {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
     }
 }
-
 
 /* ==========================
    EXTRA SMALL PHONES
@@ -156,60 +194,22 @@
 @media (max-width: 380px) {
 
     .sv-popup {
-        width: calc(100% - 14px);
-        bottom: 25px;
-        padding: 40px 19px 27px;
+        width: 95vw !important;
+        padding: 46px 16px 24px !important;
     }
 
     .sv-word-title {
-        font-size: 30px;
+        font-size: 31px;
+        margin-bottom: 18px;
     }
 
     .sv-meaning,
     .sv-romanization,
     .sv-pronunciation,
-    .kv-example,
-    .kv-translation {
-        font-size: 17px;
+    .sv-example,
+    .sv-translation {
+        font-size: 18px;
         padding: 14px;
+        margin: 10px 0;
     }
-
-/* Fix popup visibility and mobile positioning */
-
-.sv-popup[hidden] {
-    display: none !important;
-}
-
-.sv-popup.sv-open {
-    display: block;
-}
-
-@media (max-width: 600px) {
-    .sv-popup {
-        position: fixed !important;
-
-        left: 50% !important;
-        right: auto !important;
-
-        bottom: 55px !important;
-        top: auto !important;
-
-        width: calc(100% - 16px) !important;
-        max-width: none !important;
-
-        max-height: 85dvh !important;
-        overflow-y: auto !important;
-
-        box-sizing: border-box !important;
-
-        padding: 55px 25px 35px !important;
-
-        transform: translateX(-50%) !important;
-    }
-
-    .sv-popup.sv-open {
-        display: block;
-    }
-}
-
 }
